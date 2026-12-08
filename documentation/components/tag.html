@@ -1,0 +1,258 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="robots" content="noindex" />
+    <title>JM Admin - Component: Tag</title>
+    <link href="../../dist/css/theme.v2.0.min.css" rel="stylesheet" />
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="mask-icon" href="../images/logo.svg" color="#000000">
+    <!-- Component: Tooltip -->
+    <link rel="stylesheet" href="../../dist/css/components/tooltip.v1.0.min.css" />
+    <!-- Syntax highlighting: Prism -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" />
+</head>
+<body>
+
+    <!-- Component: Side navigation -->
+    <input type="checkbox" id="side-navigation" onkeydown="if (event.keyCode == 13) this.click();" />
+    <nav>
+        <label for="side-navigation" role="button" class="icon-clear"></label>
+        <a class="icon-visibility current" href="../index.html">Documentation</a>
+        <hr />
+        <h5>GitHub</h5>
+        <a class="icon-launch" href="https://github.com/JohnModig/JM-Admin.Template">Repository</a>
+        <a class="icon-shield" href="https://github.com/JohnModig/">The creator</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <!-- Component: Side navigation (trigger button) -->
+            <label for="side-navigation" role="button" class="icon-menu"></label>
+
+            <a href="../index.html" class="image">
+                <img alt="Logotype"
+                     src="../images/logo.svg"
+                     style="height: 2rem;" />
+            </a>
+        </div>
+        <div>
+            <!-- Breadcrumbs -->
+            <a href="../index.html">JM Admin</a>
+            <span>/</span>
+            <a href="index.html">Components</a>
+            <span>/</span>
+            <a href="">Tag</a>
+        </div>
+        <div>
+            <a href="" class="image">
+                <img alt="User" class="round"
+                     src="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32"
+                     srcset="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32 1x,
+                            https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=64 2x">
+            </a>
+        </div>
+        <!-- Component: Horizontal tabs -->
+        <div class="horizontal-tabs">
+            <nav>
+                <details>
+                    <summary class="icon-lightbulb">Example pages</summary>
+                    <nav>
+                        <a href="../example-pages/data.html">Data</a>
+                        <a href="../example-pages/login.html">Login</a>
+                        <a href="../example-pages/cards.html">Cards</a>
+                        <a href="../example-pages/headlines.html">Headlines</a>
+                    </nav>
+                </details>
+                <a href="index.html" class="icon-bookmark current">Components</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template/releases/latest" class="icon-download">Download</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template" class="icon-code">Source code</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+    <main class="navigation-content">
+        <aside>
+            <nav>
+
+                <a class="icon-help" href="index.html">Overview</a>
+
+                <hr />
+
+                <details>
+                    <summary><h5>Layout</h5></summary>
+                    <a class="icon-bookmark" href="layout.html">Main layout</a>
+                    <a class="icon-bookmark" href="align.html">Align</a>
+                    <a class="icon-bookmark" href="breakpoints.html">Breakpoints</a>
+                    <a class="icon-bookmark" href="flex-grid.html">Flex grid</a>
+                    <hr />
+                </details>
+
+                <details open>
+                    <summary><h5>Typing and formatting</h5></summary>
+                    <a class="icon-bookmark" href="typography.html">Typography</a>
+                    <a class="icon-bookmark" href="icons.html">Icons</a>
+                    <a class="icon-bookmark" href="badge.html">Badge</a>
+                    <a class="icon-bookmark current" href="tag.html">Tag</a>
+                    <a class="icon-bookmark" href="alert.html">Alert</a>
+                    <a class="icon-bookmark" href="loader.html">Loader</a>
+                    <a class="icon-bookmark" href="tooltip.html">Tooltip</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Containers</h5></summary>
+                    <a class="icon-bookmark" href="content-section.html">Content section</a>
+                    <a class="icon-bookmark" href="details.html">Details</a>
+                    <a class="icon-bookmark" href="dialog.html">Dialog</a>
+                    <a class="icon-bookmark" href="slider.html">Slider</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Data presentation</h5></summary>
+                    <a class="icon-bookmark" href="data-table.html">Data table</a>
+                    <a class="icon-bookmark" href="data-table-bulk-actions.html">Data table bulk actions</a>
+                    <a class="icon-bookmark" href="data-table-bulk-details.html">Data table bulk details</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Navigation</h5></summary>
+                    <a class="icon-bookmark" href="top-header.html">Top header</a>
+                    <a class="icon-bookmark" href="side-navigation.html">Side navigation</a>
+                    <a class="icon-bookmark" href="horizontal-tabs.html">Horizontal tabs</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form labels</h5></summary>
+                    <a class="icon-bookmark" href="vertical-labels.html">Vertical labels</a>
+                    <a class="icon-bookmark" href="horizontal-labels.html">Horizontal labels</a>
+                    <a class="icon-bookmark" href="overlay-labels.html">Overlay labels</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form feedback</h5></summary>
+                    <a class="icon-bookmark" href="validation.html">Validation</a>
+                    <a class="icon-bookmark" href="change.html">Change</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements</h5></summary>
+                    <a class="icon-bookmark" href="form.html">Basic form elements</a>
+                    <a class="icon-bookmark" href="extended-textareas.html">Extended textareas</a>
+                    <a class="icon-bookmark" href="number-textbox.html">Number textbox</a>
+                    <a class="icon-bookmark" href="advanced-input-box.html">Advanced input box</a>
+                    <a class="icon-bookmark" href="datetime-range.html">DateTime range</a>
+                    <a class="icon-bookmark" href="media-editor.html">Media editor</a>
+                    <a class="icon-bookmark" href="xml-editor.html">XML editor</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements for API</h5></summary>
+                    <a class="icon-bookmark" href="lookup-editor.html">Lookup editor</a>
+					<a class="icon-bookmark" href="calendar-selector.html">Calendar selector</a>
+                </details>
+            </nav>
+        </aside>
+        <article>
+            <h2>Tag</h2>
+            <p>
+                A small label or link. This component is usually used to flag or indicate a status to a subject.
+            </p>
+
+            <section class="content">
+                <header class="align header"><h5 class="icon-info">Features</h5><h5><sup class="alert info" tabindex="0" data-tooltip="This component is included in the theme stylesheet." data-tooltip-options="wrap right">Included</sup></h5></header>
+                <ul>
+                    <li>Can be text (<code class="language-html">&lt;span&gt;</code>) or a link (<code class="language-html">&lt;a&gt;</code>).</li>
+                    <li>Can have an icon, via the <a href="icons.html">Icons</a> component (<code class="language-html">class=&quot;icon-</code>&hellip;).</li>
+                    <li>Can be in highlighted color (<code class="language-html">class=&quot;highlighted&quot;</code>).</li>
+                    <li>Supports <a href="alert.html">alert</a> colors.</li>
+                    <li>Supports <a href="tooltip.html">tooltip</a>.</li>
+                </ul>
+            </section>
+            <section class="content">
+                <header><h5 class="icon-check">Implementation</h5></header>
+                <ul>
+                    <li>Set the <code class="language-html">class="tag"</code> attribute of the Html tag.</li>
+                </ul>
+            </section>
+            <h3>Examples</h3>
+            <p>
+                Variants: Text only, icon and text, icon only.
+            </p>
+            <p class="comment icon-info">View source for Html code.</p>
+            <!-- Examples: Text -->
+            <h5>Text:</h5>
+            <section>
+                <!-- Text only -->
+                <span class="tag">favorite</span>
+                <!-- Icon and text -->
+                <span class="tag icon-star">favorite</span>
+                <!-- Icon only -->
+                <span class="tag icon-star"></span>
+            </section>
+            <!-- Examples: Link -->
+            <h5>Link:</h5>
+            <section>
+                <!-- Text only -->
+                <a href="" class="tag">favorite</a>
+                <!-- Icon and text -->
+                <a href="" class="tag icon-star">favorite</a>
+                <!-- Icon only -->
+                <a href="" class="tag icon-star"></a>
+            </section>
+            <!-- Examples: Highlighted text -->
+            <h5>Highlighted text:</h5>
+            <section>
+                <!-- Text only -->
+                <span class="tag highlighted">favorite</span>
+                <!-- Icon and text -->
+                <span class="tag highlighted icon-star">favorite</span>
+                <!-- Icon only -->
+                <span class="tag highlighted icon-star"></span>
+            </section>
+            <!-- Examples: Highlighted link -->
+            <h5>Highlighted link:</h5>
+            <section>
+                <!-- Text only -->
+                <a href="" class="tag highlighted">favorite</a>
+                <!-- Icon and text -->
+                <a href="" class="tag highlighted icon-star">favorite</a>
+                <!-- Icon only -->
+                <a href="" class="tag highlighted icon-star"></a>
+            </section>
+            <hr />
+            <p class="comment icon-lightbulb">For more colored variants, see <a href="alert.html">Alert</a>.</p>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="../index.html" class="image">
+            <img alt="Logotype"
+                 src="../images/logo.svg"
+                 style="height: 1.25rem; opacity: 0.6;" />
+            JM Admin
+        </a>
+        <span>Copyright &copy; 2026 <a href="https://github.com/JohnModig/">John Modig</a></span>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>
+    </footer>
+
+    <!--Component: Horizontal tabs -->
+    <script src="../../dist/javascript/horizontal-tabs.v1.0.min.js"></script>
+
+    <!-- Syntax highlighting: Prism -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+
+</body>
+</html>

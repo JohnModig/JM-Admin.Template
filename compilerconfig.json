@@ -1,26 +1,50 @@
 ﻿[
   {
-    "outputFile": "dist/css/theme.css",
+    "outputFile": "dist/css/theme.v2.0.css",
     "inputFile": "src/theme.scss"
-    },
+  },
   {
-    "outputFile": "dist/css/components/choices.css",
+    "outputFile": "dist/css/components/choices.v1.1.css",
     "inputFile": "src/components/_choices.scss"
   },
   {
-    "outputFile": "dist/css/components/dialog.css",
+    "outputFile": "dist/css/components/dialog.v1.0.css",
     "inputFile": "src/components/_dialog.scss"
   },
   {
-    "outputFile": "dist/css/components/tooltip.css",
+    "outputFile": "dist/css/components/tooltip.v1.0.css",
     "inputFile": "src/components/_tooltip.scss"
   },
   {
-    "outputFile": "dist/css/components/slider.css",
+    "outputFile": "dist/css/components/slider.v1.0.css",
     "inputFile": "src/components/_slider.scss"
   },
   {
-    "outputFile": "dist/css/components/data-table.bulk-actions.css",
+    "outputFile": "dist/css/components/data-table.bulk-actions.v1.0.css",
     "inputFile": "src/components/_data-table.bulk-actions.scss"
+  },
+  {
+    "outputFile": "dist/css/components/data-table.bulk-details.v1.1.css",
+    "inputFile": "src/components/_data-table.bulk-details.scss"
+  },
+  {
+    "outputFile": "dist/css/components/datetime-range.v2.0.css",
+    "inputFile": "src/components/_datetime-range.scss"
+  },
+  {
+    "outputFile": "dist/css/components/media-editor.v1.1.css",
+    "inputFile": "src/components/_media-editor.scss"
+  },
+  {
+    "outputFile": "dist/css/components/xml-editor.v1.1.css",
+    "inputFile": "src/components/_xml-editor.scss"
+  },
+  {
+    "outputFile": "dist/css/components/calendar-selector.v3.0.css",
+    "inputFile": "src/components/_calendar-selector.scss"
+  },
+  {
+    "outputFile": "dist/css/components/lookup-editor.v3.0.css",
+    "inputFile": "src/components/_lookup-editor.scss"
   }
 ]

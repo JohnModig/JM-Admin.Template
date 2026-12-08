@@ -1,0 +1,30 @@
+/*---------------------------------------------------------------------------*\
+    
+    Lookup editor
+
+    Optional component.
+
+    Enhanced user interface for searching, displaying and selecting data from 
+    an API.
+
+\*---------------------------------------------------------------------------*/
+
+dialog.lookup-editor {
+    /* Data table */
+    div.data div.item:not(.headings) > div {
+        cursor: pointer;
+        outline: none;
+
+        &:focus {
+            background-color: var(--color-tag-background);
+
+            & ~ div {
+                background-color: var(--color-tag-background);
+            }
+        }
+    }
+
+    div .data div.item:not(.headings):hover > div {
+        background-color: var(--color-tag-background);
+    }
+}

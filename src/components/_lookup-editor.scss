@@ -1,0 +1,146 @@
+/*---------------------------------------------------------------------------*\
+    
+    Lookup editor
+
+    Optional component.
+
+    Enhanced user interface for searching, displaying and selecting data from 
+    an API.
+
+\*---------------------------------------------------------------------------*/
+
+// Colors
+@use "../includes/colors";
+
+dialog.lookup-editor {
+    /* Data table */
+    div.data div.item:not(.headings) > div {
+        cursor: pointer;
+        outline: none;
+
+        &:focus {
+            background-color: var(--color-tag-background);
+
+            & ~ div {
+                background-color: var(--color-tag-background);
+            }
+        }
+    }
+
+    div .data div.item:not(.headings):hover > div {
+        background-color: var(--color-tag-background);
+    }
+}
+// Text element for <select multiple>
+span.lookup-editor {
+    // Same style as <input type="text">
+    display: inline-flex;
+    color: var(--color-text);
+    padding: calc(var(--padding-buttons) * 0.8571) var(--padding-buttons);
+    font-family: var(--font-body);
+    font-size: .875rem;
+    font-weight: normal;
+    line-height: 1.1rem;
+    background-color: var(--color-header-background);
+    border-radius: var(--border-radius-button);
+    border: var(--border-light);
+    vertical-align: middle;
+    column-gap: var(--padding-buttons);
+    margin: 0;
+    box-sizing: border-box;
+    text-align: left;
+    max-width: 100%;
+    flex-shrink: 0;
+    width: 200px;
+    min-width: 12ch;
+    min-height: calc((var(--padding-buttons) * 0.8571) + (var(--padding-buttons) * 0.8571) + 1px + 1.1rem);
+    flex-wrap: wrap;
+    row-gap: var(--padding-buttons);
+
+    &.wide {
+        width: 18rem;
+    }
+
+    &.full-width {
+        width: 100%;
+    }
+
+    &:focus {
+        background-color: white;
+        border-color: transparent;
+        box-shadow: var(--box-shadow-medium);
+        outline: var(--outline-buttons);
+        outline-offset: -0.5px; // Needed to be consistent in Firefox
+    }
+
+    &:hover {
+        box-shadow: var(--box-shadow-medium);
+    }
+
+    &[placeholder]:empty:after {
+        content: attr(placeholder);
+        color: var(--color-text-semi-transparent);
+        opacity: 1;
+        font-size: inherit;
+        font-weight: normal;
+    }
+
+    &.input-validation-error {
+        border-color: #{transparentize(colors.$color-error, 0.5)};
+        background-color: #{transparentize(colors.$color-error, 0.95)} !important;
+        outline-color: #{transparentize(colors.$color-error, 0.1)};
+
+        & > a.tag {
+            background-color: #{transparentize(colors.$color-error, 0.95)};
+            border-color: #{transparentize(colors.$color-error, 0.5)};
+            color: colors.$color-error;
+
+            &:hover, &:focus {
+                background-color: colors.$color-error;
+                color: white;
+            }
+        }
+    }
+
+    & > a.tag {
+        background-color: var(--color-tag-background);
+        border: 1px solid var(--color-link);
+        color: var(--color-link);
+
+        &:hover, &:focus {
+            background-color: var(--color-link);
+            color: white;
+        }
+    }
+}
+// Component in dark content section
+section.content.dark span.lookup-editor {
+    background-color: white !important;
+}
+// Wrapping label
+label:has(>span.lookup-editor) {
+    position: relative;
+    display: inline-flex;
+    align-items: flex-start;
+    cursor: text;
+    vertical-align: top;
+    // Details "context menu"
+    & + details {
+        position: absolute;
+        font-size: .875rem; // Same as input
+        line-height: 1.1rem; // Same as input
+        margin: 0;
+        transform: translate(calc(-100% - var(--padding-buttons)), var(--padding-buttons));
+        z-index: 2;
+
+        & > nav {
+            right: calc(var(--padding-buttons)*-1);
+        }
+    }
+}
+label > span.lookup-editor {
+    padding-right: calc(var(--padding-buttons) * 2 + 1em);
+}
+label:has(>span.lookup-editor.full-width) {
+    width: 100%;
+}

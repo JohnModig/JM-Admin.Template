@@ -1,0 +1,36 @@
+/*---------------------------------------------------------------------------*\
+    
+    Data table bulk details (add-on)
+
+    Extended functionality to component: Data table
+
+\*---------------------------------------------------------------------------*/
+
+label.bulk-details {
+    cursor: pointer;
+
+    input[type=checkbox] {
+        // Tri state
+        &.partly:not(:checked) {
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -960 960 960' width='24' height='24' fill='%2324292f'><rect fill='%2324292f' x='230' y='-530' width='500' height='100' /></svg>");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: 1em;
+        }
+    }
+}
+
+// Data table without header
+div.data:has(section>label.bulk-details) {
+    div.item:first-of-type > * {
+        border-top: var(--border-light);
+
+        &:first-child {
+            border-top-left-radius: var(--border-radius-button);
+        }
+
+        &:last-child {
+            border-top-right-radius: var(--border-radius-button);
+        }
+    }
+}

@@ -6,13 +6,13 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <meta name="robots" content="noindex" />
     <title>JM Admin - Documentation</title>
-    <link href="../dist/css/theme.min.css" rel="stylesheet" />
+    <link href="../dist/css/theme.v2.0.min.css" rel="stylesheet" />
     <link rel="icon" href="images/logo.svg">
     <link rel="mask-icon" href="images/logo.svg" color="#000000">
 </head>
 <body>
 
-	<!-- Optional component: Side navigation -->
+	<!-- Component: Side navigation -->
     <input type="checkbox" id="side-navigation" onkeydown="if (event.keyCode == 13) this.click();" />
     <nav>
         <label for="side-navigation" role="button" class="icon-clear"></label>
@@ -22,14 +22,13 @@
         <a class="icon-launch" href="https://github.com/JohnModig/JM-Admin.Template">Repository</a>
         <a class="icon-shield" href="https://github.com/JohnModig/">The creator</a>
     </nav>
-    <!-- End component -->
 
 	<!-- Header -->
     <header>
         <div>
-            <!-- Optional component: Side navigation (trigger button) -->
+            <!-- Component: Side navigation (trigger button) -->
             <label for="side-navigation" role="button" class="icon-menu"></label>
-            <!-- End component -->
+
             <a href="index.html" class="image">
                 <img alt="Logotype"
                      src="images/logo.svg"
@@ -48,24 +47,24 @@
                             https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=64 2x">
             </a>
         </div>
-    	<!-- Optional component: Horizontal tabs -->
+    	<!-- Component: Horizontal tabs -->
 		<div class="horizontal-tabs">
 	        <nav>
 	            <details>
 	                <summary class="icon-lightbulb">Example pages</summary>
 	                <nav>
-	                    <a href="example-page-data.html">Data</a>
-	                    <a href="example-page-login.html">Login</a>
-						<a href="example-page-cards.html">Cards</a>
-						<a href="example-page-headlines.html">Headlines</a>
+	                    <a href="example-pages/data.html">Data</a>
+	                    <a href="example-pages/login.html">Login</a>
+						<a href="example-pages/cards.html">Cards</a>
+						<a href="example-pages/headlines.html">Headlines</a>
 	                </nav>
 	            </details>
-	            <a href="components.html" class="icon-bookmark">Components</a>
+	            <a href="components/index.html" class="icon-bookmark">Components</a>
 	            <a href="https://github.com/JohnModig/JM-Admin.Template/releases/latest" class="icon-download">Download</a>
 	            <a href="https://github.com/JohnModig/JM-Admin.Template" class="icon-code">Source code</a>
 	        </nav>
 		</div>
-		<!-- End component -->
+
 	</header>
 	
     <!-- Main -->
@@ -76,7 +75,7 @@
         <section class="badges">
             <span class="badge icon-timer">Fast</span>
             <span class="badge icon-explore">Light-weight</span>
-            <a class="badge icon-bookmark" href="components.html">Component-based</a>
+            <a class="badge icon-bookmark" href="components/index.html">Component-based</a>
         </section>
         <article>
             <p>
@@ -92,10 +91,12 @@
                     <li>Styling is heavily influenced by <a href="https://github.com/">GitHub.com</a>.</li>
                     <li>Made to be as fast and light-weight as possible (the full theme CSS file is around 10KB minified and gzipped).</li>
                     <li>Easy to adjust to new projects.</li>
-                    <li><a href="components.html">Component-based</a> &ndash; only use what you need.</li>
+                    <li><a href="components/index.html">Component-based</a> &ndash; use only what you need.</li>
+                    <li>Globalized &ndash; can be used in any language or culture.</li>
+                    <li>Well-documented &ndash; <a href="components/index.html">37 component groups</a> with detailed documentation and examples.</li>
                     <li>Uses modern CSS (e.g. variables, grid, functions, level 4 selectors).</li>
                     <li>CSS <em>mostly</em> &ndash; javascript is rarely used and only for progressive enhancement.</li>
-                    <li>Aims to use plain unbloated Html with only a few CSS classes.</li>
+                    <li>Aims to use plain unbloated Html with only a few CSS classes (<em>class-light</em>).</li>
                 </ul>
             </section>
         </article>
@@ -104,9 +105,9 @@
             <p class="icon-person">For web developers.</p>
             <p class="icon-import_contacts">Programming languages: Html, CSS, Javascript.</p>
             <h4>Demo</h4>
-            <p class="icon-lightbulb">View some <a href="example-page-data.html">example pages</a>.</p>
+            <p class="icon-lightbulb">View some <a href="example-pages/data.html">example pages</a>.</p>
             <h4>Documentation</h4>
-            <p class="icon-bookmark">Read about <a href="components.html">the components</a>.</p>
+            <p class="icon-bookmark">Read about <a href="components/index.html">the components</a>.</p>
         </aside>
     </main>
 
@@ -118,13 +119,12 @@
 				style="height: 1.25rem; opacity: 0.6;" />
 			JM Admin
 		</a>
-		<span>Copyright &copy; 2024 <a href="https://github.com/JohnModig/">John Modig</a></span>
+        <span>Copyright &copy; 2026 <a href="https://github.com/JohnModig/">John Modig</a></span>
 		<a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>
 	</footer>
 
-	<!--Optional component: Horizontal tabs -->
-    <script src="../dist/javascript/horizontal-tabs.min.js"></script>
-    <!-- End component -->
+	<!--Component: Horizontal tabs -->
+    <script src="../dist/javascript/horizontal-tabs.v1.0.min.js"></script>
 
 </body>
 </html>

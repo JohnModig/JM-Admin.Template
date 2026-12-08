@@ -1,0 +1,436 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="robots" content="noindex" />
+    <title>JM Admin - Component: Datetime range</title>
+    <link href="../../dist/css/theme.v2.0.min.css" rel="stylesheet" />
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="mask-icon" href="../images/logo.svg" color="#000000">
+    <!-- Component: Datetime range -->
+    <link href="../../dist/css/components/datetime-range.v2.0.min.css" rel="stylesheet" />
+    <!-- Component: Tooltip -->
+    <link rel="stylesheet" href="../../dist/css/components/tooltip.v1.0.min.css" />
+    <!-- Syntax highlighting: Prism -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" />
+</head>
+<body>
+
+    <!-- Component: Side navigation -->
+    <input type="checkbox" id="side-navigation" onkeydown="if (event.keyCode == 13) this.click();" />
+    <nav>
+        <label for="side-navigation" role="button" class="icon-clear"></label>
+        <a class="icon-visibility current" href="../index.html">Documentation</a>
+        <hr />
+        <h5>GitHub</h5>
+        <a class="icon-launch" href="https://github.com/JohnModig/JM-Admin.Template">Repository</a>
+        <a class="icon-shield" href="https://github.com/JohnModig/">The creator</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <!-- Component: Side navigation (trigger button) -->
+            <label for="side-navigation" role="button" class="icon-menu"></label>
+
+            <a href="../index.html" class="image">
+                <img alt="Logotype"
+                     src="../images/logo.svg"
+                     style="height: 2rem;" />
+            </a>
+        </div>
+        <div>
+            <!-- Breadcrumbs -->
+            <a href="../index.html">JM Admin</a>
+            <span>/</span>
+            <a href="index.html">Components</a>
+            <span>/</span>
+            <a href="">Datetime range</a>
+        </div>
+        <div>
+            <a href="" class="image">
+                <img alt="User" class="round"
+                     src="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32"
+                     srcset="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32 1x,
+                            https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=64 2x">
+            </a>
+        </div>
+        <!-- Component: Horizontal tabs -->
+        <div class="horizontal-tabs">
+            <nav>
+                <details>
+                    <summary class="icon-lightbulb">Example pages</summary>
+                    <nav>
+                        <a href="../example-pages/data.html">Data</a>
+                        <a href="../example-pages/login.html">Login</a>
+                        <a href="../example-pages/cards.html">Cards</a>
+                        <a href="../example-pages/headlines.html">Headlines</a>
+                    </nav>
+                </details>
+                <a href="index.html" class="icon-bookmark current">Components</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template/releases/latest" class="icon-download">Download</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template" class="icon-code">Source code</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+    <main class="navigation-content">
+        <aside>
+            <nav>
+
+                <a class="icon-help" href="index.html">Overview</a>
+
+                <hr />
+
+                <details>
+                    <summary><h5>Layout</h5></summary>
+                    <a class="icon-bookmark" href="layout.html">Main layout</a>
+                    <a class="icon-bookmark" href="align.html">Align</a>
+                    <a class="icon-bookmark" href="breakpoints.html">Breakpoints</a>
+                    <a class="icon-bookmark" href="flex-grid.html">Flex grid</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Typing and formatting</h5></summary>
+                    <a class="icon-bookmark" href="typography.html">Typography</a>
+                    <a class="icon-bookmark" href="icons.html">Icons</a>
+                    <a class="icon-bookmark" href="badge.html">Badge</a>
+                    <a class="icon-bookmark" href="tag.html">Tag</a>
+                    <a class="icon-bookmark" href="alert.html">Alert</a>
+                    <a class="icon-bookmark" href="loader.html">Loader</a>
+                    <a class="icon-bookmark" href="tooltip.html">Tooltip</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Containers</h5></summary>
+                    <a class="icon-bookmark" href="content-section.html">Content section</a>
+                    <a class="icon-bookmark" href="details.html">Details</a>
+                    <a class="icon-bookmark" href="dialog.html">Dialog</a>
+                    <a class="icon-bookmark" href="slider.html">Slider</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Data presentation</h5></summary>
+                    <a class="icon-bookmark" href="data-table.html">Data table</a>
+                    <a class="icon-bookmark" href="data-table-bulk-actions.html">Data table bulk actions</a>
+                    <a class="icon-bookmark" href="data-table-bulk-details.html">Data table bulk details</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Navigation</h5></summary>
+                    <a class="icon-bookmark" href="top-header.html">Top header</a>
+                    <a class="icon-bookmark" href="side-navigation.html">Side navigation</a>
+                    <a class="icon-bookmark" href="horizontal-tabs.html">Horizontal tabs</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form labels</h5></summary>
+                    <a class="icon-bookmark" href="vertical-labels.html">Vertical labels</a>
+                    <a class="icon-bookmark" href="horizontal-labels.html">Horizontal labels</a>
+                    <a class="icon-bookmark" href="overlay-labels.html">Overlay labels</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form feedback</h5></summary>
+                    <a class="icon-bookmark" href="validation.html">Validation</a>
+                    <a class="icon-bookmark" href="change.html">Change</a>
+                    <hr />
+                </details>
+
+                <details open>
+                    <summary><h5>Form elements</h5></summary>
+                    <a class="icon-bookmark" href="form.html">Basic form elements</a>
+                    <a class="icon-bookmark" href="extended-textareas.html">Extended textareas</a>
+                    <a class="icon-bookmark" href="number-textbox.html">Number textbox</a>
+                    <a class="icon-bookmark" href="advanced-input-box.html">Advanced input box</a>
+                    <a class="icon-bookmark current" href="datetime-range.html">DateTime range</a>
+                    <a class="icon-bookmark" href="media-editor.html">Media editor</a>
+                    <a class="icon-bookmark" href="xml-editor.html">XML editor</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements for API</h5></summary>
+                    <a class="icon-bookmark" href="lookup-editor.html">Lookup editor</a>
+					<a class="icon-bookmark" href="calendar-selector.html">Calendar selector</a>
+                </details>
+            </nav>
+        </aside>
+        <article>
+            <h2>Datetime range</h2>
+            <p>
+                Progressive enhancement for a range of two dates and/or time input fields.
+            </p>
+            <section class="content">
+                <header class="align header"><h5 class="icon-info">Features</h5><h5><sup class="alert info" tabindex="0" data-tooltip="This component is optional and implemented via separate files." data-tooltip-options="wrap right">Optional</sup></h5></header>
+                <ul>
+                    <li>Show / hide end date (or time).</li>
+                    <li>Reset end date.</li>
+                    <li>Range control: Ensure that end date is not earlier than start date.</li>
+                    <li>Display range as readable text.</li>
+                    <li>Supported input types: <code>date</code>, <code>datetime-local</code>, <code>time</code> <span class="comment">(end)</span>.</li>
+                    <li>Option to enable manual entry with parsing of text.</li>
+                    <li>Supports <a href="validation.html">validation</a> component.</li>
+                    <li>Supported server side validation: <a href="https://msdn.microsoft.com/en-us/library/system.componentmodel.dataannotations(v=vs.110).aspx">.NET DataAnnotation</a> attribute <code class="language-csharp">[Required]</code>.</li>
+                </ul>
+            </section>
+            <section class="content">
+                <header class="align header"><h5 class="icon-check">Implementation</h5><h5><sup tabindex="0" data-tooltip="Version" data-tooltip-options="right">v2.0</sup></h5></header>
+                <ul>
+                    <li>Include the compiled css file in the Html: <code class="language-html">&lt;link href=&quot;/css/components/datetime-range.v2.0.min.css&quot; rel=&quot;stylesheet&quot; /&gt;</code></li>
+                    <li>Include the compiled javascript file in the Html: <code class="language-html">&lt;script src=&quot;/javascript/datetime-range.v2.0.min.js&quot;&gt;&lt;/script&gt;</code></li>
+                </ul>
+                <p class="icon-lightbulb thin">Optional:</p>
+                <ul>
+                    <li>Add the <code class="language-html">data-range-manual</code> attribute to the wrapper element to enable manual entry. <sup><a href="#manual-entry-examples">Read more</a></sup></li>
+                </ul>
+                <hr />
+                <h5>Advanced</h5>
+                <p>
+                    Set globalization format:
+                </p>
+                <p>
+                    <code class="language-javascript">dateTimeRange.settings.locale = "en-GB";
+dateTimeRange.settings.timeOptions = { hour: "2-digit", minute: "2-digit" };
+dateTimeRange.settings.text = { endDate: "End date", endTime: "End time", enterManually: "Enter manually" };</code>
+                </p>
+                <p class="comment icon-lightbulb">The <code>timeOptions</code> variable is an object with <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#date-time_component_options">date-time component options</a>.</p>
+            </section>
+
+            <h3>Examples</h3>
+
+            <!-- JavaScript alert -->
+            <noscript><section class="content alert warning"><header><h5 class="icon-warning">JavaScript is disabled</h5></header><p>Enable JavaScript to see this component.</p></section><div></div></noscript>
+            
+            <p class="comment icon-info">View source for Html code.</p>
+            
+            <hr />
+            
+            <p>
+                Two datetime fields:
+            </p>
+
+            <section class="align datetime-range">
+                <!-- Property: Start -->
+                <p><input type="datetime-local" /></p>
+                <!-- Property: End -->
+                <p><input type="datetime-local" /></p>
+            </section>
+
+            <p>
+                Two date fields:
+            </p>
+
+            <section class="align datetime-range">
+                <!-- Property: Start -->
+                <p><input type="date" /></p>
+                <!-- Property: End -->
+                <p><input type="date" /></p>
+            </section>
+
+            <p>
+                Datetime field and time field:
+            </p>
+
+            <section class="align datetime-range">
+                <!-- Property: Start -->
+                <p><input type="datetime-local" /></p>
+                <!-- Property: End -->
+                <p><input type="time" /></p>
+            </section>
+
+            <p>
+                Datetime field <code class="language-csharp">[Required]</code> and time field:
+            </p>
+
+            <section class="align datetime-range">
+                <!-- Property: Start -->
+                <p><input type="datetime-local" id="inputValidationTest1" name="inputValidationTest1" data-val="true" data-val-required="This field is required." /><span class="field-validation-valid" data-valmsg-for="inputValidationTest1" data-valmsg-replace="true"></span></p>
+                <!-- Property: End -->
+                <p><input type="time" /></p>
+            </section>
+
+            <p>
+                Two datetime fields with values:
+            </p>
+
+            <section class="align datetime-range">
+                <!-- Property: Start -->
+                <p><input type="datetime-local" value="2026-01-01T18:00" /></p>
+                <!-- Property: End -->
+                <p><input type="datetime-local" value="2026-01-01T23:00" /></p>
+            </section>
+
+            <hr />
+
+            <h4><a name="manual-entry-examples"></a>Manual entry examples</h4>
+
+            <p>
+                Manual entry allows users to input free-form text, which is then parsed into a range of dates and times. This may be quicker to some users, rather than selecting values from dropdowns or calendars.
+            </p>
+
+            <details ontoggle="getHelpText()">
+                <summary><p class="icon-help">Parsing examples</p></summary>
+                <section class="content dark">
+                    <section id="manualEntryHelp"></section>
+                    <noscript><p class="icon-warning">Javascript is disabled. Enable Javascript to see examples of parsing.</p><p></p></noscript>
+                    <p class="comment">Flexibility:</p>
+                    <ul class="small light">
+                        <li class="no-margin-bottom">All components are optional (start, end, year, month and day, hour, minute).</li>
+                        <li class="no-margin-bottom">Separator for date components (the character between year, month and day) can be a hyphen <code>-</code>, slash <code>/</code>, or back slash <code>\</code>.</li>
+                        <li class="no-margin-bottom">Separator for time components (the character between hour and minute) can be a colon <code>:</code> or comma <code>,</code>.</li>
+                        <li class="no-margin-bottom">Separator for start and end dates (hyphen <code>-</code>), can be used with or without spaces.</li>
+                        <li class="no-margin-bottom">Time can be entered in 24-hour format, or in 12-hour format with AM/PM designators (case insensitive).</li>
+                        <li class="no-margin-bottom">Year can be specified at the beginning or at the end of the date string.</li>
+                    </ul>
+                </section>
+            </details>
+
+            <p>
+                Two datetime fields:
+            </p>
+
+            <section class="align datetime-range" data-range-manual>
+                <!-- Property: Start -->
+                <p><input type="datetime-local" /></p>
+                <!-- Property: End -->
+                <p><input type="datetime-local" /></p>
+            </section>
+
+            <p>
+                Two date fields:
+            </p>
+
+            <section class="align datetime-range" data-range-manual>
+                <!-- Property: Start -->
+                <p><input type="date" /></p>
+                <!-- Property: End -->
+                <p><input type="date" /></p>
+            </section>
+
+            <p>
+                Datetime field and time field:
+            </p>
+
+            <section class="align datetime-range" data-range-manual>
+                <!-- Property: Start -->
+                <p><input type="datetime-local" /></p>
+                <!-- Property: End -->
+                <p><input type="time" /></p>
+            </section>
+
+            <hr />
+
+            <h4>Language examples</h4>
+
+            <ul>
+                <li><a href="">English</a> <span class="comment">(default)</span></li>
+                <li><a href="?language=en-US">US English</a></li>
+                <li><a href="?language=sv-SE">Swedish</a></li>
+            </ul>
+
+            <p class="comment icon-lightbulb">The globalization settings applies to all component elements.</p>
+
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="../index.html" class="image">
+            <img alt="Logotype"
+                 src="../images/logo.svg"
+                 style="height: 1.25rem; opacity: 0.6;" />
+            JM Admin
+        </a>
+        <span>Copyright &copy; 2026 <a href="https://github.com/JohnModig/">John Modig</a></span>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>
+    </footer>
+
+    <!--Component: Datetime range -->
+    <script src="../../dist/javascript/datetime-range.v2.0.min.js"></script>
+    <!-- Examples -->
+    <script>
+        // Settings according to the selected language
+        const language = new URL(location.href).searchParams.get('language');
+        let languageList = document.querySelector("main article > ul");
+        let langaugeListItem = languageList.children[0];
+        switch (language) {
+            case "en-US":
+                dateTimeRange.settings.locale = "en-US";
+                langaugeListItem = languageList.children[1];
+                break;
+            case "sv-SE":
+                dateTimeRange.settings.locale = "sv-SE";
+                dateTimeRange.settings.text = { endDate: "Slutdatum", endTime: "Sluttid", enterManually: "Ange manuellt" };
+                langaugeListItem = languageList.children[2];
+                document.getElementById("inputValidationTest1").setAttribute("data-val-required", "Det här är obligatoriskt.");
+                break;
+        }
+        langaugeListItem.insertAdjacentHTML('beforeend', ' <span class="icon-check"></span>');
+        // Help text for manual entry
+        const getHelpText = () => {
+            const el = document.getElementById("manualEntryHelp");
+            if (el.textContent !== "") {
+                return;
+            }
+            if (!dateTimeRange.parser.formatString) {
+                dateTimeRange.parser.getFormat();
+            }
+            const examples = [
+                ["9 - 10", "Two times within the same day (current date)"],
+                ["21 - 1:30", "Two times stretching to the next day (the end time is earlier than the start time)"],
+                ["1/2 - 3/4", "Two dates within the same year (current year)"],
+                ["3/4 - 1/2", "Two dates, stretching to the next year (the end date is earlier than the start date)"],
+                ["1/2", "One date only (current year), no end date"],
+                ["1/2 9 - 10", "One date (current year), two times within the same day"],
+                ["1/2 21 - 1:30", "One date (current year), two times stretching to the next day (the end time is earlier than the start time)"],
+                ["2022-1-2 9-10", "One date, one year, two times within the same day, different separator"],
+                ["1/2 9:30 - 3/4", "Two dates, one time (current year)"],
+                ["3/4 9:30 - 1/2", "Two dates, one time, stretching to the next year (the end date is earlier than the start date)"],
+                ["1/2 - 3/4 2022", "Two dates, one year"],
+                ["1/2/2022, 9:30 - 3/4/2022, 21:30", "Two full dates and times, year in the end"],
+                ["2022/1/2, 9:30 - 2022/3/4, 21:30", "Two full dates and times, year in the beginning"],
+                ["9 - 10 pm", "Two times within the same day, one 12 hour format designator for both"],
+                ["9 am - 10 pm", "Two times within the same day, different 12 hour format designators"]
+            ];
+            const exampleHtml = (example) => {
+                const parsed = dateTimeRange.parser.tryParse(example[0]);
+                return `<div class="item small"><div data-collapse="Text"><code>${example[0]}</code></div><div data-collapse="Parsed start">${parsed === null ? '<span class="thin">Invalid</span>' : parsed.start.toLocaleDateString(dateTimeRange.settings.locale, dateTimeRange.settings.timeOptions)}</div><div data-collapse="Parsed end">${parsed.end === null ? '<span class="thin">(none)</span>' : parsed.end.toLocaleDateString(dateTimeRange.settings.locale, dateTimeRange.settings.timeOptions)}</div><div class="light">${example[1]}</div></div>`;
+            };
+            el.innerHTML = `<div class="data list"><div class="item"><div>Locale</div><div><code>${dateTimeRange.settings.locale}</code></div></div><div class="item"><div>Format</div><div><code>${dateTimeRange.parser.formatString}</code></div></div></div>` +
+                `<div class="data list collapse"><div class="item headings small"><div>Text</div><div>Parsed start</div><div>Parsed end</div><div>Comment</div></div>` +
+                `${examples.map(example => exampleHtml(example)).join('')}` +
+                '</div>';
+        }
+    </script>
+
+    <!-- Component: Validation -->
+    <script src="../../dist/javascript/validation.v1.0.min.js"></script>
+    <script>
+        window.addEventListener("load", (event) => {
+            let els = document.querySelectorAll(validation.settings.elementsSelector);
+            for (var el of els) {
+                validation.elements.validate(el);
+            }
+        });
+    </script>
+
+    <!-- Component: Horizontal tabs -->
+    <script src="../../dist/javascript/horizontal-tabs.v1.0.min.js"></script>
+
+    <!-- Syntax highlighting: Prism -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <!-- Syntax highlighting: Prism autoloader -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+</body>
+</html>

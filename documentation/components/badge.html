@@ -1,0 +1,375 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="robots" content="noindex" />
+    <title>JM Admin - Component: Badge</title>
+    <link href="../../dist/css/theme.v2.0.min.css" rel="stylesheet" />
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="mask-icon" href="../images/logo.svg" color="#000000">
+    <style>
+        /* Alternatives */
+        :root {
+            --alternatives-size: 24px;
+        }
+        section.alternatives {
+            display: flex;
+            flex-wrap: wrap;
+            grid-column-gap: var(--padding-container-horizontal);
+            grid-row-gap: var(--margin-paragraph-bottom);
+        }
+        section.alternatives p {
+            display: inline-flex;
+            margin: 0;
+            text-align: center;
+            flex-direction: column;
+            width: 20ch;
+        }
+        section.alternatives p:before {
+            display: block;
+            margin: 0 0 0.5rem 0;
+            text-align: center;
+            font-size: var(--alternatives-size);
+        }
+        section.alternatives p code {
+            display: inline-flex;
+            flex-flow: wrap;
+            height: 2.5em;
+            line-height: 1em;
+            font-size: 11px;
+            justify-content: center;
+            align-content: center;
+            white-space: pre-wrap !important;
+        }
+    </style>
+    <!-- Component: Tooltip -->
+    <link rel="stylesheet" href="../../dist/css/components/tooltip.v1.0.min.css" />
+    <!-- Syntax highlighting: Prism -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" />
+</head>
+<body>
+
+    <!-- Component: Side navigation -->
+    <input type="checkbox" id="side-navigation" onkeydown="if (event.keyCode == 13) this.click();" />
+    <nav>
+        <label for="side-navigation" role="button" class="icon-clear"></label>
+        <a class="icon-visibility current" href="../index.html">Documentation</a>
+        <hr />
+        <h5>GitHub</h5>
+        <a class="icon-launch" href="https://github.com/JohnModig/JM-Admin.Template">Repository</a>
+        <a class="icon-shield" href="https://github.com/JohnModig/">The creator</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <!-- Component: Side navigation (trigger button) -->
+            <label for="side-navigation" role="button" class="icon-menu"></label>
+
+            <a href="../index.html" class="image">
+                <img alt="Logotype"
+                     src="../images/logo.svg"
+                     style="height: 2rem;" />
+            </a>
+        </div>
+        <div>
+            <!-- Breadcrumbs -->
+            <a href="../index.html">JM Admin</a>
+            <span>/</span>
+            <a href="index.html">Components</a>
+            <span>/</span>
+            <a href="">Badge</a>
+        </div>
+        <div>
+            <a href="" class="image">
+                <img alt="User" class="round"
+                     src="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32"
+                     srcset="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32 1x,
+                            https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=64 2x">
+            </a>
+        </div>
+        <!-- Component: Horizontal tabs -->
+        <div class="horizontal-tabs">
+            <nav>
+                <details>
+                    <summary class="icon-lightbulb">Example pages</summary>
+                    <nav>
+                        <a href="../example-pages/data.html">Data</a>
+                        <a href="../example-pages/login.html">Login</a>
+                        <a href="../example-pages/cards.html">Cards</a>
+                        <a href="../example-pages/headlines.html">Headlines</a>
+                    </nav>
+                </details>
+                <a href="index.html" class="icon-bookmark current">Components</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template/releases/latest" class="icon-download">Download</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template" class="icon-code">Source code</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+    <main class="navigation-content">
+        <aside>
+            <nav>
+
+                <a class="icon-help" href="index.html">Overview</a>
+
+                <hr />
+
+                <details>
+                    <summary><h5>Layout</h5></summary>
+                    <a class="icon-bookmark" href="layout.html">Main layout</a>
+                    <a class="icon-bookmark" href="align.html">Align</a>
+                    <a class="icon-bookmark" href="breakpoints.html">Breakpoints</a>
+                    <a class="icon-bookmark" href="flex-grid.html">Flex grid</a>
+                    <hr />
+                </details>
+
+                <details open>
+                    <summary><h5>Typing and formatting</h5></summary>
+                    <a class="icon-bookmark" href="typography.html">Typography</a>
+                    <a class="icon-bookmark" href="icons.html">Icons</a>
+                    <a class="icon-bookmark current" href="badge.html">Badge</a>
+                    <a class="icon-bookmark" href="tag.html">Tag</a>
+                    <a class="icon-bookmark" href="alert.html">Alert</a>
+                    <a class="icon-bookmark" href="loader.html">Loader</a>
+                    <a class="icon-bookmark" href="tooltip.html">Tooltip</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Containers</h5></summary>
+                    <a class="icon-bookmark" href="content-section.html">Content section</a>
+                    <a class="icon-bookmark" href="details.html">Details</a>
+                    <a class="icon-bookmark" href="dialog.html">Dialog</a>
+                    <a class="icon-bookmark" href="slider.html">Slider</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Data presentation</h5></summary>
+                    <a class="icon-bookmark" href="data-table.html">Data table</a>
+                    <a class="icon-bookmark" href="data-table-bulk-actions.html">Data table bulk actions</a>
+                    <a class="icon-bookmark" href="data-table-bulk-details.html">Data table bulk details</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Navigation</h5></summary>
+                    <a class="icon-bookmark" href="top-header.html">Top header</a>
+                    <a class="icon-bookmark" href="side-navigation.html">Side navigation</a>
+                    <a class="icon-bookmark" href="horizontal-tabs.html">Horizontal tabs</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form labels</h5></summary>
+                    <a class="icon-bookmark" href="vertical-labels.html">Vertical labels</a>
+                    <a class="icon-bookmark" href="horizontal-labels.html">Horizontal labels</a>
+                    <a class="icon-bookmark" href="overlay-labels.html">Overlay labels</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form feedback</h5></summary>
+                    <a class="icon-bookmark" href="validation.html">Validation</a>
+                    <a class="icon-bookmark" href="change.html">Change</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements</h5></summary>
+                    <a class="icon-bookmark" href="form.html">Basic form elements</a>
+                    <a class="icon-bookmark" href="extended-textareas.html">Extended textareas</a>
+                    <a class="icon-bookmark" href="number-textbox.html">Number textbox</a>
+                    <a class="icon-bookmark" href="advanced-input-box.html">Advanced input box</a>
+                    <a class="icon-bookmark" href="datetime-range.html">DateTime range</a>
+                    <a class="icon-bookmark" href="media-editor.html">Media editor</a>
+                    <a class="icon-bookmark" href="xml-editor.html">XML editor</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements for API</h5></summary>
+                    <a class="icon-bookmark" href="lookup-editor.html">Lookup editor</a>
+					<a class="icon-bookmark" href="calendar-selector.html">Calendar selector</a>
+                </details>
+            </nav>
+        </aside>
+        <article>
+            <h2>Badge</h2>
+            <p>
+                A block style label, link or navigation. This component is usually used to indicate a status, notification or event related to the current page.
+            </p>
+
+            <section class="content">
+                <header class="align header"><h5 class="icon-info">Features</h5><h5><sup class="alert info" tabindex="0" data-tooltip="This component is included in the theme stylesheet." data-tooltip-options="wrap right">Included</sup></h5></header>
+                <ul>
+                    <li>Can be text (<code class="language-html">&lt;span&gt;</code>), a link (<code class="language-html">&lt;a&gt;</code>) or grouped links (<code class="language-html">&lt;details&gt;</code>), displayed in a dropdown menu.</li>
+                    <li>Can have an icon, via the <a href="icons.html">Icons</a> component (<code class="language-html">class=&quot;icon-</code>&hellip;).</li>
+                    <li>Can include a separate label (<code class="language-html">&lt;label&gt;</code>), usually used to display values.</li>
+                    <li>Can include a separate link (<code class="language-html">&lt;a&gt;</code>), usually used for removal, help or other related actions.</li>
+                    <li>Can include a separate notification text (<code class="language-html">&lt;span class=&quot;notification&quot;&gt;</code>).</li>
+                    <li>Can be text only, icon only or both. All variants works with the optional label, link and notification text.</li>
+                    <li>Supports <a href="alert.html">alert</a> colors.</li>
+                    <li>CSS only, no Javascript. Opening/closing of the dropdown menu works with keyboard, mouse and touch.</li>
+                </ul>
+            </section>
+            <section class="content">
+                <header><h5 class="icon-check">Implementation</h5></header>
+                <ul>
+                    <li>Set the <code class="language-html">class="badge"</code> attribute of the Html tag.</li>
+                </ul>
+            </section>
+            <h3>Examples</h3>
+            <p>
+                Variants: Icon only, text only, icon and text, icon only with label, icon and text with label.
+            </p>
+            <p class="comment icon-info">View source for Html code.</p>
+            <!-- Examples: Text -->
+            <h5>Text:</h5>
+            <section class="badges">
+                <!-- Icon only -->
+                <span class="badge icon-language"></span>
+                <!-- Text only -->
+                <span class="badge">Html</span>
+                <!-- Icon and text -->
+                <span class="badge icon-language">Html</span>
+                <!-- Icon only with label -->
+                <span class="badge icon-language"><label>Html</label></span>
+                <!-- Icon and text with label -->
+                <span class="badge icon-language">Language<label>Html</label></span>
+            </section>
+            <!-- Examples: Text with inline link -->
+            <h5>Text with inline link:</h5>
+            <section class="badges">
+                <!-- Icon only -->
+                <span class="badge icon-language"><a href="">3</a></span>
+                <!-- Text only -->
+                <span class="badge">Html<a href="" class="icon-clear"></a></span>
+                <!-- Icon and text -->
+                <span class="badge icon-language">Html<a href="" class="icon-clear"></a></span>
+                <!-- Icon only with label -->
+                <span class="badge icon-language"><label>Html</label><a href="" class="icon-clear"></a></span>
+                <!-- Icon and text with label -->
+                <span class="badge icon-language">Language<label>Html</label><a href="" class="icon-clear"></a></span>
+            </section>
+            <!-- Examples: Links -->
+            <h5>Link:</h5>
+            <section class="badges">
+                <!-- Icon only -->
+                <a href="" class="badge icon-language"></a>
+                <!-- Text only -->
+                <a href="" class="badge">Html</a>
+                <!-- Icon and text -->
+                <a href="" class="badge icon-language">Html</a>
+                <!-- Icon only with label -->
+                <a href="" class="badge icon-language"><label>Html</label></a>
+                <!-- Icon and text with label -->
+                <a href="" class="badge icon-language">Language<label>Html</label></a>
+            </section>
+            <!-- Examples: Links with notification text -->
+            <h5>Link with notification text:</h5>
+            <section class="badges">
+                <!-- Icon only -->
+                <a href="" class="badge icon-language"><span class="notification">3</span></a>
+                <!-- Text only -->
+                <a href="" class="badge">Html<span class="notification">3</span></a>
+                <!-- Icon and text -->
+                <a href="" class="badge icon-language">Html<span class="notification">3</span></a>
+                <!-- Icon only with label -->
+                <a href="" class="badge icon-language"><label>Html</label><span class="notification">3</span></a>
+                <!-- Icon and text with label -->
+                <a href="" class="badge icon-language">Language<label>Html</label><span class="notification">3</span></a>
+            </section>
+            <!-- Examples: Grouped links -->
+            <h5>Grouped links:</h5>
+            <section class="badges">
+                <!-- Empty: used for context menu -->
+                <details class="badge">
+                    <summary></summary>
+                    <nav>
+                        <a href="">Html</a>
+                        <a href="">Scss</a>
+                        <a href="">Javascript</a>
+                    </nav>
+                </details>
+                <!-- Icon only -->
+                <details class="badge">
+                    <summary class="icon-language"></summary>
+                    <nav>
+                        <a href="">Html</a>
+                        <a href="">Scss</a>
+                        <a href="">Javascript</a>
+                    </nav>
+                </details>
+                <!-- Text only -->
+                <details class="badge">
+                    <summary>Language</summary>
+                    <nav>
+                        <a href="">Html</a>
+                        <a href="">Scss</a>
+                        <a href="">Javascript</a>
+                    </nav>
+                </details>
+                <!-- Icon and text -->
+                <details class="badge">
+                    <summary class="icon-language">Language</summary>
+                    <nav>
+                        <a href="">Html</a>
+                        <a href="">Scss</a>
+                        <a href="">Javascript</a>
+                    </nav>
+                </details>
+                <!-- Icon only with label -->
+                <details class="badge">
+                    <summary class="icon-language"><label>Html</label></summary>
+                    <nav>
+                        <a href="">Html</a>
+                        <a href="">Scss</a>
+                        <a href="">Javascript</a>
+                    </nav>
+                </details>
+                <!-- Icon and text with label -->
+                <details class="badge">
+                    <summary class="icon-language">Language<label>Html</label></summary>
+                    <nav>
+                        <a href="">Html</a>
+                        <a href="">Scss</a>
+                        <a href="">Javascript</a>
+                    </nav>
+                </details>
+            </section>
+            <hr />
+            <p class="comment icon-lightbulb">For colored variants, see <a href="alert.html">Alert</a>.</p>
+            <hr />
+            <h4>Wrapper element</h4>
+            <p>
+                To add vertical space between multiple adjacent badges, place them in a <code class="language-html">&lt;section class=&quot;badges&quot;&gt;</code> element.
+            </p>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="../index.html" class="image">
+            <img alt="Logotype"
+                 src="../images/logo.svg"
+                 style="height: 1.25rem; opacity: 0.6;" />
+            JM Admin
+        </a>
+        <span>Copyright &copy; 2026 <a href="https://github.com/JohnModig/">John Modig</a></span>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>
+    </footer>
+
+    <!--Component: Horizontal tabs -->
+    <script src="../../dist/javascript/horizontal-tabs.v1.0.min.js"></script>
+
+    <!-- Syntax highlighting: Prism -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,947 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="robots" content="noindex" />
+    <title>JM Admin - Component: Data table</title>
+    <link href="../../dist/css/theme.v2.0.min.css" rel="stylesheet" />
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="mask-icon" href="../images/logo.svg" color="#000000">
+    <!-- Component: Tooltip -->
+    <link rel="stylesheet" href="../../dist/css/components/tooltip.v1.0.min.css" />
+    <!-- Syntax highlighting: Prism -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" />
+</head>
+<body>
+
+    <!-- Component: Side navigation -->
+    <input type="checkbox" id="side-navigation" onkeydown="if (event.keyCode == 13) this.click();" />
+    <nav>
+        <label for="side-navigation" role="button" class="icon-clear"></label>
+        <a class="icon-visibility current" href="../index.html">Documentation</a>
+        <hr />
+        <h5>GitHub</h5>
+        <a class="icon-launch" href="https://github.com/JohnModig/JM-Admin.Template">Repository</a>
+        <a class="icon-shield" href="https://github.com/JohnModig/">The creator</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <!-- Component: Side navigation (trigger button) -->
+            <label for="side-navigation" role="button" class="icon-menu"></label>
+
+            <a href="../index.html" class="image">
+                <img alt="Logotype"
+                     src="../images/logo.svg"
+                     style="height: 2rem;" />
+            </a>
+        </div>
+        <div>
+            <!-- Breadcrumbs -->
+            <a href="../index.html">JM Admin</a>
+            <span>/</span>
+            <a href="index.html">Components</a>
+            <span>/</span>
+            <a href="">Data table</a>
+        </div>
+        <div>
+            <a href="" class="image">
+                <img alt="User" class="round"
+                     src="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32"
+                     srcset="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32 1x,
+                            https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=64 2x">
+            </a>
+        </div>
+        <!-- Component: Horizontal tabs -->
+        <div class="horizontal-tabs">
+            <nav>
+                <details>
+                    <summary class="icon-lightbulb">Example pages</summary>
+                    <nav>
+                        <a href="../example-pages/data.html">Data</a>
+                        <a href="../example-pages/login.html">Login</a>
+                        <a href="../example-pages/cards.html">Cards</a>
+                        <a href="../example-pages/headlines.html">Headlines</a>
+                    </nav>
+                </details>
+                <a href="index.html" class="icon-bookmark current">Components</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template/releases/latest" class="icon-download">Download</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template" class="icon-code">Source code</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+    <main class="navigation-content">
+        <aside>
+            <nav>
+
+                <a class="icon-help" href="index.html">Overview</a>
+
+                <hr />
+
+                <details>
+                    <summary><h5>Layout</h5></summary>
+                    <a class="icon-bookmark" href="layout.html">Main layout</a>
+                    <a class="icon-bookmark" href="align.html">Align</a>
+                    <a class="icon-bookmark" href="breakpoints.html">Breakpoints</a>
+                    <a class="icon-bookmark" href="flex-grid.html">Flex grid</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Typing and formatting</h5></summary>
+                    <a class="icon-bookmark" href="typography.html">Typography</a>
+                    <a class="icon-bookmark" href="icons.html">Icons</a>
+                    <a class="icon-bookmark" href="badge.html">Badge</a>
+                    <a class="icon-bookmark" href="tag.html">Tag</a>
+                    <a class="icon-bookmark" href="alert.html">Alert</a>
+                    <a class="icon-bookmark" href="loader.html">Loader</a>
+                    <a class="icon-bookmark" href="tooltip.html">Tooltip</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Containers</h5></summary>
+                    <a class="icon-bookmark" href="content-section.html">Content section</a>
+                    <a class="icon-bookmark" href="details.html">Details</a>
+                    <a class="icon-bookmark" href="dialog.html">Dialog</a>
+                    <a class="icon-bookmark" href="slider.html">Slider</a>
+                    <hr />
+                </details>
+
+                <details open>
+                    <summary><h5>Data presentation</h5></summary>
+                    <a class="icon-bookmark current" href="data-table.html">Data table</a>
+                    <a class="icon-bookmark" href="data-table-bulk-actions.html">Data table bulk actions</a>
+                    <a class="icon-bookmark" href="data-table-bulk-details.html">Data table bulk details</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Navigation</h5></summary>
+                    <a class="icon-bookmark" href="top-header.html">Top header</a>
+                    <a class="icon-bookmark" href="side-navigation.html">Side navigation</a>
+                    <a class="icon-bookmark" href="horizontal-tabs.html">Horizontal tabs</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form labels</h5></summary>
+                    <a class="icon-bookmark" href="vertical-labels.html">Vertical labels</a>
+                    <a class="icon-bookmark" href="horizontal-labels.html">Horizontal labels</a>
+                    <a class="icon-bookmark" href="overlay-labels.html">Overlay labels</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form feedback</h5></summary>
+                    <a class="icon-bookmark" href="validation.html">Validation</a>
+                    <a class="icon-bookmark" href="change.html">Change</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements</h5></summary>
+                    <a class="icon-bookmark" href="form.html">Basic form elements</a>
+                    <a class="icon-bookmark" href="extended-textareas.html">Extended textareas</a>
+                    <a class="icon-bookmark" href="number-textbox.html">Number textbox</a>
+                    <a class="icon-bookmark" href="advanced-input-box.html">Advanced input box</a>
+                    <a class="icon-bookmark" href="datetime-range.html">DateTime range</a>
+                    <a class="icon-bookmark" href="media-editor.html">Media editor</a>
+                    <a class="icon-bookmark" href="xml-editor.html">XML editor</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements for API</h5></summary>
+                    <a class="icon-bookmark" href="lookup-editor.html">Lookup editor</a>
+					<a class="icon-bookmark" href="calendar-selector.html">Calendar selector</a>
+                </details>
+            </nav>
+        </aside>
+        <article>
+            <h2>Data table</h2>
+            <p>
+                Display sets of data across rows and columns.
+            </p>
+
+            <section class="content">
+                <header class="align header"><h5 class="icon-info">Features</h5><h5><sup class="alert info" tabindex="0" data-tooltip="The style for this component is included in the theme stylesheet. Some functionality is optional and implemented via a separate script file." data-tooltip-options="wrap right">Style included</sup></h5></header>
+                <ul>
+                    <li>CSS only, based on <code class="language-css">grid</code> layout.</li>
+                    <li>The columns are automatically configured. They can be adjusted to fit the content.</li>
+                    <li>One column is for <em>key</em> (e.g. name), and is called the <code>key column</code>. Other columns are for <em>values</em> (e.g. date) or <em>related data</em> (e.g. link).</li>
+                    <li>The key column takes up remaining space. Other columns can only be as wide as their content.</li>
+                    <li>The first column is the key column by default. Another column can be set as the key column instead. <sup><a href="#example-key-column">Example</a></sup></li>
+                    <li>Javascript for progressive enhancement. <sup><a href="#implementation" onclick="document.querySelector('#implementation details').setAttribute('open', '');">Note</a></sup></li>
+                    <li>This component can be extended with more functionality via add-ons: <a href="data-table-bulk-actions.html">Bulk actions</a> or <a href="data-table-bulk-details.html">bulk details</a>.</li>
+                </ul>
+            </section>
+            <section class="content" id="implementation">
+                <header class="align header"><h5 class="icon-check">Implementation</h5><h5><sup tabindex="0" data-tooltip="Version" data-tooltip-options="right">v1.0</sup></h5></header>
+                <ul>
+                    <li>Set the <code class="language-html">class="data"</code> attribute of the <code class="language-html">&lt;div&gt;</code> tag.</li>
+                    <li>Include the compiled javascript file in the Html: <code class="language-html">&lt;script src=&quot;/javascript/data-table.v1.0.min.js&quot;&gt;&lt;/script&gt;</code></li>
+                </ul>
+                <details>
+                    <summary><p class="small icon-help">What does the script do?</p></summary>
+                    <p>
+                        The javascript file adds progressive enhancement for the component. It supports multiple components, so the script is only needed once on each page.
+                    </p>
+                    <p>
+                        The component works without javascript, but the javascript adds the some additional functionality and style:
+                    </p>
+                    <h5>
+                        Data tables
+                    </h5>
+                    <ul>
+                        <li>Add inline style (explicit number of columns) on data table to create a robust design and prevent layout problems (e.g. if the header overflows).</li>
+                    </ul>
+                    <h5>
+                        Context menues (<code class="language-html">&lt;details&gt;</code>)
+                    </h5>
+                    <ul>
+                        <li>Only one menu in the data table can be opened at the same time.</li>
+                        <li>Menues are opened on hover (besides click).</li>
+                        <li>Generates a menu for sorting on small screens (on collapsible data tables with headings). <sup><a href="#example-collapse">Example</a></sup></li>
+                    </ul>
+                </details>
+            </section>
+            <h3>Examples</h3>
+            <!-- JavaScript alert -->
+            <noscript><section class="content alert warning"><header><h5 class="icon-warning">JavaScript is disabled</h5></header><p>Enable JavaScript to see the full functionality of this component.</p></section><div></div></noscript>
+            <p class="comment icon-info">View source for Html code.</p>
+            <hr />
+            <!-- Example: Default -->
+            <h5>Default data table</h5>
+            <p>
+                Full width.
+            </p>
+            <div class="data">
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                    <div>A2</div>
+                    <div>A3</div>
+                    <div>A4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div>B2</div>
+                    <div>B3</div>
+                    <div>B4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div>C2</div>
+                    <div>C3</div>
+                    <div>C4</div>
+                </div>
+            </div>
+            <!-- Example: Heading cells -->
+            <h5>Headings</h5>
+            <p>
+                For column descriptions. Can contain links and indications for sorting.
+            </p>
+            <div class="data">
+                <!-- Headings -->
+                <div class="item headings">
+                    <div><a href="">Key</a></div>
+                    <div><a href="">Value</a></div>
+                    <div><a href="" class="icon-arrow_downward">Number</a></div>
+                    <div><a href="">Date</a></div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                    <div>A2</div>
+                    <div class="sorted">A3</div>
+                    <div>A4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div>B2</div>
+                    <div class="sorted">B3</div>
+                    <div>B4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div>C2</div>
+                    <div class="sorted">C3</div>
+                    <div>C4</div>
+                </div>
+            </div>
+            <!-- Example: Header -->
+            <h5>Header</h5>
+            <p>
+                The header spans all columns.
+            </p>
+            <div class="data">
+                <!-- Header-->
+                <header><h5>Header</h5></header>
+                <!-- Headings -->
+                <div class="item headings">
+                    <div><a href="">Key</a></div>
+                    <div><a href="">Value</a></div>
+                    <div><a href="" class="icon-arrow_downward">Number</a></div>
+                    <div><a href="">Date</a></div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                    <div>A2</div>
+                    <div class="sorted">A3</div>
+                    <div>A4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div>B2</div>
+                    <div class="sorted">B3</div>
+                    <div>B4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div>C2</div>
+                    <div class="sorted">C3</div>
+                    <div>C4</div>
+                </div>
+            </div>
+            <!-- Example: Header with links -->
+            <h5>Header with links</h5>
+            <p>
+                <a href="align.html">Right aligned links</a>, single and <a href="details.html">grouped links</a>, with <a href="icons.html">icons</a>.
+            </p>
+            <div class="data">
+                <!-- Header-->
+                <header class="align header">
+                    <h5>Header</h5>
+                    <a href="" class="icon-add">Add</a>
+                    <details>
+                        <summary></summary>
+                        <nav>
+                            <a href="">Link&nbsp;1</a>
+                            <a href="">Link&nbsp;2</a>
+                            <a href="">Link&nbsp;3</a>
+                        </nav>
+                    </details>
+                </header>
+                <!-- Headings -->
+                <div class="item headings">
+                    <div><a href="">Key</a></div>
+                    <div><a href="">Value</a></div>
+                    <div><a href="" class="icon-arrow_downward">Number</a></div>
+                    <div><a href="">Date</a></div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                    <div>A2</div>
+                    <div class="sorted">A3</div>
+                    <div>A4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div>B2</div>
+                    <div class="sorted">B3</div>
+                    <div>B4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div>C2</div>
+                    <div class="sorted">C3</div>
+                    <div>C4</div>
+                </div>
+            </div>
+            <!-- Example: Pagination -->
+            <h5>Pagination</h5>
+            <p>Influenced by <a href="https://m2.material.io/components/data-tables">Material Design</a>.</p>
+            <div class="data">
+                <!-- Header-->
+                <header><h5>Header</h5></header>
+                <!-- Headings -->
+                <div class="item headings">
+                    <div><a href="">Key</a></div>
+                    <div><a href="">Value</a></div>
+                    <div><a href="" class="icon-arrow_downward">Number</a></div>
+                    <div><a href="">Date</a></div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                    <div>A2</div>
+                    <div class="sorted">A3</div>
+                    <div>A4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div>B2</div>
+                    <div class="sorted">B3</div>
+                    <div>B4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div>C2</div>
+                    <div class="sorted">C3</div>
+                    <div>C4</div>
+                </div>
+            </div>
+            <!-- Pagination -->
+            <section class="align pagination">
+                <p class="small">1-3 of 16</p>
+                <span class="icon-first_page semi-transparent"></span>
+                <span class="icon-keyboard_arrow_left semi-transparent"></span>
+                <a href="" class="icon-keyboard_arrow_right"></a>
+                <a href="" class="icon-last_page"></a>
+            </section>
+            <!-- Example: Text size and color -->
+            <h5>Text size and color</h5>
+            <p>Columns can be displayed in smaller sizes and/or lighter color (for lesser important properties).</p>
+            <div class="data">
+                <!-- Header-->
+                <header><h5>Header</h5></header>
+                <!-- Headings -->
+                <div class="item headings">
+                    <div><a href="">Key</a></div>
+                    <div><a href="">Value</a></div>
+                    <div><a href="" class="icon-arrow_downward">Number</a></div>
+                    <div><a href="">Date</a></div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                    <div>A2</div>
+                    <div class="sorted small">A3 small</div>
+                    <div class="small light">A4 small light</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div>B2</div>
+                    <div class="sorted small">B3</div>
+                    <div class="small light">B4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div>C2</div>
+                    <div class="sorted small">C3</div>
+                    <div class="small light">C4</div>
+                </div>
+            </div>
+            <!-- Example: Text alignment -->
+            <h5>Text alignment</h5>
+            <p>Numbers are usually aligned right.</p>
+            <div class="data">
+                <!-- Header-->
+                <header><h5>Header</h5></header>
+                <!-- Headings -->
+                <div class="item headings">
+                    <div><a href="">Key</a></div>
+                    <div class="text-center"><a href="">Value</a></div>
+                    <div class="text-right"><a href="" class="icon-arrow_downward">Number</a></div>
+                    <div class="text-right"><a href="">Date</a></div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                    <div class="text-center">A2 center</div>
+                    <div class="sorted text-right">A3 right</div>
+                    <div class="text-right">A4 right</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div class="text-center">B2</div>
+                    <div class="sorted text-right">B3</div>
+                    <div class="text-right">B4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div class="text-center">C2</div>
+                    <div class="sorted text-right">C3</div>
+                    <div class="text-right">C4</div>
+                </div>
+            </div>
+            <!-- Example: Context menu -->
+            <h5>Context menu</h5>
+            <p>For action links.</p>
+            <div class="data">
+                <!-- Header-->
+                <header><h5>Header</h5></header>
+                <!-- Headings -->
+                <div class="item headings">
+                    <div><a href="">Key</a></div>
+                    <div><a href="" class="icon-arrow_downward">Value</a></div>
+                    <div class="text-right"><a href="">Number</a></div>
+                    <div class="text-right"><a href="">Date</a></div>
+                    <div></div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                    <div class="sorted">A2</div>
+                    <div class="text-right">A3</div>
+                    <div class="text-right">A4</div>
+                    <details>
+                        <summary></summary>
+                        <nav>
+                            <a href="">View</a>
+                            <a href="">Edit</a>
+                            <a href="">Delete</a>
+                        </nav>
+                    </details>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div class="sorted">B2</div>
+                    <div class="text-right">B3</div>
+                    <div class="text-right">B4</div>
+                    <details>
+                        <summary></summary>
+                        <nav>
+                            <a href="">View</a>
+                            <a href="">Edit</a>
+                            <a href="">Delete</a>
+                        </nav>
+                    </details>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div class="sorted">C2</div>
+                    <div class="text-right">C3</div>
+                    <div class="text-right">C4</div>
+                    <details>
+                        <summary></summary>
+                        <nav>
+                            <a href="">View</a>
+                            <a href="">Edit</a>
+                            <a href="">Delete</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+            <!-- Example: Collapse -->
+            <h5><a id="example-collapse"></a>Collapse</h5>
+            <p>
+                On small screens:
+            </p>
+            <ul>
+                <li>Columns collapse to full width rows.</li>
+                <li>Headings are hidden.</li>
+                <li>Headings are replaced with a menu in the header for sorting <sup>(via <a href="#implementation" onclick="document.querySelector('#implementation details').setAttribute('open', '');">Javascript</a>)</sup>.</li>
+                <li>If the data table doesn't have a header, the sorting menu for small screens will be placed above the data table.</li>
+                <li>All elements are left aligned.</li>
+                <li>Context menues are positioned in upper right corner.</li>
+                <li>A text label can be added to a cell via the <code class="language-html">data-collapse</code> attribute.</li>
+            </ul>
+            <div class="data collapse">
+                <!-- Header-->
+                <header><h5>Header</h5></header>
+                <!-- Headings -->
+                <div class="item headings">
+                    <div><a href="">Key</a></div>
+                    <div><a href="" class="icon-arrow_downward">Value</a></div>
+                    <div class="text-right"><a href="">Number</a></div>
+                    <div class="text-right"><a href="">Date</a></div>
+                    <div></div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                    <div class="sorted" data-collapse="Value">A2</div>
+                    <div class="text-right" data-collapse="Number">A3</div>
+                    <div class="text-right" data-collapse="Date">A4</div>
+                    <details>
+                        <summary></summary>
+                        <nav>
+                            <a href="">View</a>
+                            <a href="">Edit</a>
+                            <a href="">Delete</a>
+                        </nav>
+                    </details>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div class="sorted" data-collapse="Value">B2</div>
+                    <div class="text-right" data-collapse="Number">B3</div>
+                    <div class="text-right" data-collapse="Date">B4</div>
+                    <details>
+                        <summary></summary>
+                        <nav>
+                            <a href="">View</a>
+                            <a href="">Edit</a>
+                            <a href="">Delete</a>
+                        </nav>
+                    </details>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div class="sorted" data-collapse="Value">C2</div>
+                    <div class="text-right" data-collapse="Number">C3</div>
+                    <div class="text-right" data-collapse="Date">C4</div>
+                    <details>
+                        <summary></summary>
+                        <nav>
+                            <a href="">View</a>
+                            <a href="">Edit</a>
+                            <a href="">Delete</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+            <!-- Example: Collapse without header -->
+            <h5>Collapse without header</h5>
+            <div class="data collapse">
+                <!-- Headings -->
+                <div class="item headings">
+                    <div><a href="">Key</a></div>
+                    <div><a href="" class="icon-arrow_downward">Value</a></div>
+                    <div class="text-right"><a href="">Number</a></div>
+                    <div class="text-right"><a href="">Date</a></div>
+                    <div></div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                    <div class="sorted" data-collapse="Value">A2</div>
+                    <div class="text-right" data-collapse="Number">A3</div>
+                    <div class="text-right" data-collapse="Date">A4</div>
+                    <details>
+                        <summary></summary>
+                        <nav>
+                            <a href="">View</a>
+                            <a href="">Edit</a>
+                            <a href="">Delete</a>
+                        </nav>
+                    </details>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div class="sorted" data-collapse="Value">B2</div>
+                    <div class="text-right" data-collapse="Number">B3</div>
+                    <div class="text-right" data-collapse="Date">B4</div>
+                    <details>
+                        <summary></summary>
+                        <nav>
+                            <a href="">View</a>
+                            <a href="">Edit</a>
+                            <a href="">Delete</a>
+                        </nav>
+                    </details>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div class="sorted" data-collapse="Value">C2</div>
+                    <div class="text-right" data-collapse="Number">C3</div>
+                    <div class="text-right" data-collapse="Date">C4</div>
+                    <details>
+                        <summary></summary>
+                        <nav>
+                            <a href="">View</a>
+                            <a href="">Edit</a>
+                            <a href="">Delete</a>
+                        </nav>
+                    </details>
+                </div>
+            </div>
+
+            <!-- Example: Data list -->
+            <h5>Data list</h5>
+            <p>
+                For simpler and shorter content, such as time tables or price lists.
+                Not full width. All columns can only be as wide as their content.
+                A data list can have the same options (headings, header etc) as for other data tables.
+            </p>
+            <div class="data list">
+                <!-- Headings -->
+                <div class="item headings">
+                    <div>Key</div>
+                    <div>Value</div>
+                    <div>Number</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                    <div>A2</div>
+                    <div>A3</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div>B2</div>
+                    <div>B3</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div>C2</div>
+                    <div>C3</div>
+                </div>
+            </div>
+
+            <!-- Example: Single column data list -->
+            <h5>Single column data list</h5>
+            <p>
+                For simple lists. The key column is the only column and takes up all space.
+            </p>
+            <div class="data list">
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                </div>
+            </div>
+
+            <!-- Example: Change key column -->
+            <h5><a id="example-key-column"></a>Change key column</h5>
+            <p>
+                Column number 1 (the first column) is the key column by default. Another column can be set as the key column instead. <span class="comment">(Column 3)</span>
+            </p>
+            <div class="data change-key-column" style="--key-column: 3;">
+                <!-- Header-->
+                <header><h5>Header</h5></header>
+                <!-- Headings -->
+                <div class="item headings">
+                    <div><a href="">Value</a></div>
+                    <div><a href="">Date</a></div>
+                    <div><a href="">Key</a></div>
+                    <div class="text-right"><a href="">Number</a></div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>A1</div>
+                    <div>A2</div>
+                    <div>Cell A3</div>
+                    <div class="text-right">A4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>B1</div>
+                    <div>B2</div>
+                    <div>Cell B3</div>
+                    <div class="text-right">B4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>C2</div>
+                    <div>C2</div>
+                    <div>Cell C3</div>
+                    <div class="text-right">C4</div>
+                </div>
+            </div>
+            <!-- Example: Key column minimum width -->
+            <h5>Key column minimum width</h5>
+            <p>Set a different minimum width to the key column. By default it is the same as the minimum width of its content.</p>
+            <div class="data" style="--key-column-min-width: 50%;">
+                <!-- Header-->
+                <header><h5>Header</h5></header>
+                <!-- Headings -->
+                <div class="item headings">
+                    <div><a href="">Key</a></div>
+                    <div class="text-center"><a href="">Value</a></div>
+                    <div class="text-right"><a href="">Number</a></div>
+                    <div class="text-right"><a href="">Date</a></div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell A1 long long text with many words text to display the effect</div>
+                    <div class="text-center" data-collapse="Value">A2 center long text to display the effect</div>
+                    <div class="text-right" data-collapse="Number">A3 right long text to display the effect</div>
+                    <div class="text-right" data-collapse="Date">A4 right long text to display the effect</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell B1</div>
+                    <div class="text-center" data-collapse="Value">B2</div>
+                    <div class="text-right" data-collapse="Number">B3</div>
+                    <div class="text-right" data-collapse="Date">B4</div>
+                </div>
+                <!-- Item -->
+                <div class="item">
+                    <div>Cell C1</div>
+                    <div class="text-center" data-collapse="Value">C2</div>
+                    <div class="text-right" data-collapse="Number">C3</div>
+                    <div class="text-right" data-collapse="Date">C4</div>
+                </div>
+            </div>
+            <!-- Example: Key column overflow -->
+            <h5>Key column overflow</h5>
+            <p>
+                The key column can manage strings that are wider than the column (e.g. long words, urls or user input) in different ways:
+            </p>
+            <ul>
+                <li>Overflow (default)</li>
+                <li>Clip with ellipsis (<code>&hellip;</code>)</li>
+                <li>Break and wrap to a new line</li>
+            </ul>
+            <p class="comment icon-info">Only overflowing strings will be affected. All text will wrap normally on breaking spaces (e.g. space or hyphen).</p>
+            <p class="comment icon-lightbulb">The width of the data tables below have been limited to show the effect.</p>
+            <section style="max-width: 37ch;">
+                <div class="data clip-key-column-overflow">
+                    <!-- Header-->
+                    <header><h5>Clip with ellipsis</h5></header>
+                    <!-- Headings -->
+                    <div class="item headings">
+                        <div><a href="">Key</a></div>
+                        <div><a href="">Value</a></div>
+                        <div><a href="">Number</a></div>
+                        <div><a href="">Date</a></div>
+                    </div>
+                    <!-- Item -->
+                    <div class="item">
+                        <div>Supercalifragilisticexpialidocious</div>
+                        <div>A2</div>
+                        <div>A3</div>
+                        <div>A4</div>
+                    </div>
+                    <!-- Item -->
+                    <div class="item">
+                        <div>A long word: Supercalifragilisticexpialidocious</div>
+                        <div>B2</div>
+                        <div>B3</div>
+                        <div>B4</div>
+                    </div>
+                </div>
+            </section>
+            <section style="max-width: 37ch;">
+                <div class="data break-key-column-overflow">
+                    <!-- Header-->
+                    <header><h5>Break and wrap</h5></header>
+                    <!-- Headings -->
+                    <div class="item headings">
+                        <div><a href="">Key</a></div>
+                        <div><a href="">Value</a></div>
+                        <div><a href="">Number</a></div>
+                        <div><a href="">Date</a></div>
+                    </div>
+                    <!-- Item -->
+                    <div class="item">
+                        <div>Supercalifragilisticexpialidocious</div>
+                        <div>A2</div>
+                        <div>A3</div>
+                        <div>A4</div>
+                    </div>
+                    <!-- Item -->
+                    <div class="item">
+                        <div>A long word: Supercalifragilisticexpialidocious</div>
+                        <div>B2</div>
+                        <div>B3</div>
+                        <div>B4</div>
+                    </div>
+                </div>
+            </section>
+            <section style="max-width: 37ch;">
+                <div class="data break-key-column-overflow change-key-column" style="--key-column: 3;">
+                    <!-- Header-->
+                    <header><h5>Break and wrap with changed key column <span class="comment">(3)</span></h5></header>
+                    <!-- Headings -->
+                    <div class="item headings">
+                        <div><a href="">Value</a></div>
+                        <div><a href="">Number</a></div>
+                        <div><a href="">Key</a></div>
+                        <div><a href="">Date</a></div>
+                    </div>
+                    <!-- Item -->
+                    <div class="item">
+                        <div>A1</div>
+                        <div>A2</div>
+                        <div class="key-column">Supercalifragilisticexpialidocious</div>
+                        <div>A4</div>
+                    </div>
+                    <!-- Item -->
+                    <div class="item">
+                        <div>B1</div>
+                        <div>B2</div>
+                        <div class="key-column">A long word: Supercalifragilisticexpialidocious</div>
+                        <div>B4</div>
+                    </div>
+                </div>
+            </section>
+            <hr />
+            <h4>Add-ons</h4>
+            <p>
+                This component can be extended with more functionality via add-ons:
+            </p>
+            <ul>
+                <li><a href="data-table-bulk-actions.html">Data table bulk actions</a></li>
+                <li><a href="data-table-bulk-details.html">Data table bulk details</a></li>
+            </ul>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="../index.html" class="image">
+            <img alt="Logotype"
+                 src="../images/logo.svg"
+                 style="height: 1.25rem; opacity: 0.6;" />
+            JM Admin
+        </a>
+        <span>Copyright &copy; 2026 <a href="https://github.com/JohnModig/">John Modig</a></span>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>
+    </footer>
+
+    <!--Component: Data table -->
+    <script src="../../dist/javascript/data-table.v1.0.min.js"></script>
+
+    <!-- Script: Help text for examples -->
+    <script>
+        const examples = {
+            timer: null,
+            writeResizeText: () => {
+                let els = document.querySelectorAll('main div.data.collapse');
+                for (var i = 0; i < els.length; i++) {
+                    let oldText = els[i].previousElementSibling && els[i].previousElementSibling.hasAttribute('data-resize');
+                    if (window.getComputedStyle(els[i]).display === 'block' && oldText === true) {
+                        els[i].previousElementSibling.remove();
+                    }
+                    else if (window.getComputedStyle(els[i]).display !== 'block' && oldText === false) {
+                        els[i].insertAdjacentHTML('beforebegin', '<p class="comment icon-lightbulb" data-resize>Resize the browser window smaller to see the collapsing effect.</p>');
+                    }
+                }
+            }
+        }
+        examples.writeResizeText();
+        window.addEventListener('resize', function () {
+            clearTimeout(examples.timer);
+            examples.timer = setTimeout(examples.writeResizeText, 100);
+        });
+    </script>
+
+    <!--Component: Horizontal tabs -->
+    <script src="../../dist/javascript/horizontal-tabs.v1.0.min.js"></script>
+
+    <!-- Syntax highlighting: Prism -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+
+</body>
+</html>

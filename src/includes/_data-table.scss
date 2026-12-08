@@ -12,11 +12,10 @@
 @use "../includes/breakpoints";
 
 /*
-
-    Future updates when supported: Use container style query for key column
-
-    Container style queries is not yet supported by FireFox. That's why this method is not in production. 
-    https://bugzilla.mozilla.org/show_bug.cgi?id=1795622
+    Alternative method to change key column: Using container style query.
+    - Pros: No need to use a class name (.change-key-column)
+    - Cons: Needs a new element. Container style applies to the parent element, not the data table itself. So, the data table must be wrapped in a container element (e.g., div or section).
+    - Solution: Use the class name method (.change-key-column) for now, as it is simpler and can be applied to the data table element directly. May be revisited in the future if container style queries can be used on the data table element itself.
 
 // Custom property: Key column
 @property --key-column {
@@ -146,10 +145,10 @@ div.data {
             }
         }
     }
-    // Sorted column (padding to align with icon in heading)
-    div.item > *.sorted {
-        padding-left: calc(1rem + var(--padding-buttons) + var(--padding-buttons))
-    }
+        // Sorted column (padding to align with icon in heading)
+        div.item > *.sorted {
+            padding-left: calc(1rem + var(--padding-buttons) + var(--padding-buttons))
+        }
     // Sorted column with small headings
     &:has(div.item.headings.small) div.item > *.sorted {
         padding-left: calc(.857rem + var(--padding-buttons) + var(--padding-buttons));
@@ -191,7 +190,6 @@ div.data {
                     padding-top: 0;
                     padding-bottom: 0.15em;
                     text-align: left !important;
-
                     // Sorted column: reset
                     &.sorted {
                         padding-left: var(--padding-buttons) !important;
@@ -324,10 +322,10 @@ div.data {
     }
 }
 
-// Pagination
-div.data + section.align.pagination {
-    padding-right: var(--padding-buttons);
-}
+    // Pagination
+    div.data + section.align.pagination {
+        padding-right: var(--padding-buttons);
+    }
 
 // Sorting
 section.align.sorting {
@@ -340,7 +338,7 @@ section.align.sorting {
     }
 
     a {
-        color: inherit; 
+        color: inherit;
     }
 }
 

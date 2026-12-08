@@ -1,0 +1,165 @@
+﻿/*---------------------------------------------------------------------------*\
+
+    XML editor
+
+    Optional component for the application.
+
+    Enchanced user interface for XML code.
+
+\*---------------------------------------------------------------------------*/
+div.data.xml-editor {
+  margin: 0;
+}
+div.data.xml-editor div.item.headings {
+  font-size: 0.75rem;
+}
+div.data.xml-editor div.item.headings details:has(summary:empty) {
+  line-height: 1;
+}
+div.data.xml-editor div.item.headings summary:empty {
+  font-weight: 400;
+  font-size: 0.875rem;
+}
+div.data.xml-editor div.item:not(.headings) > *:not(:last-child) {
+  padding: 0;
+}
+div.data.xml-editor div.item:not(.headings) > div:last-child {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+div.data.xml-editor div.item:not(.headings) > div:last-child a {
+  outline-offset: 1px;
+  z-index: -1;
+  margin: 0;
+}
+div.data.xml-editor div.item:not(.headings) > div:last-child a:before {
+  font-size: inherit;
+  line-height: inherit;
+}
+div.data.xml-editor div.item:not(.headings) > details * {
+  z-index: -1;
+}
+div.data.xml-editor div.item:not(.headings) > details summary {
+  position: relative;
+  margin: var(--padding-buttons) 0 0 0;
+}
+div.data.xml-editor div.item:not(.headings) > details nav {
+  right: 0;
+}
+div.data.xml-editor div.item:not(.headings) > details[open] nav {
+  z-index: 1;
+}
+div.data.xml-editor div.item:not(.headings):hover > div:last-child a, div.data.xml-editor div.item:not(.headings):focus-within > div:last-child a {
+  z-index: 0;
+}
+div.data.xml-editor div.item:not(.headings):hover > details *, div.data.xml-editor div.item:not(.headings):focus-within > details * {
+  z-index: 0;
+}
+div.data.xml-editor div.item:not(.headings) > div.merge {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+div.data.xml-editor div.item:not(.headings) > div.merge.text-right {
+  align-items: flex-end;
+}
+div.data.xml-editor div.item:not(.headings) > div.merge.text-right select {
+  text-align: right;
+}
+div.data.xml-editor div.item:not(.headings) > div.merge > *:not(:first-child) {
+  padding-top: 0;
+}
+div.data.xml-editor div.item:not(.headings) > div.merge > textarea:not(:first-child) {
+  min-height: calc(1.1rem + var(--padding-buttons));
+}
+div.data.xml-editor div.item.dragged > * {
+  opacity: 0.5;
+}
+div.data.xml-editor div.item.drop-before > * {
+  border-top: var(--border-light);
+  border-top-width: calc(var(--padding-buttons) - 1px);
+}
+div.data.xml-editor div.item.drop-after > * {
+  border-bottom: var(--border-light);
+  border-bottom-width: var(--padding-buttons);
+}
+div.data.xml-editor input, div.data.xml-editor textarea, div.data.xml-editor select {
+  border-radius: 0;
+  outline-offset: -2px;
+  border-width: 0;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+div.data.xml-editor input:focus, div.data.xml-editor textarea:focus {
+  background-color: white;
+}
+div.data.xml-editor textarea {
+  resize: none;
+}
+div.data.xml-editor input[type=number] {
+  text-align: right;
+  padding-right: var(--padding-buttons);
+  -moz-appearance: textfield;
+}
+div.data.xml-editor input::-webkit-outer-spin-button,
+div.data.xml-editor input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+div.data.xml-editor + textarea {
+  font-family: var(--font-monospace) !important;
+  font-size: 0.8125rem;
+  background-color: var(--color-header-background) !important;
+  color: var(--color-text-light);
+}
+div.data.xml-editor + textarea:not(.visible) {
+  position: absolute;
+  top: 0;
+  width: 50px;
+  z-index: -1;
+  visibility: hidden;
+}
+div.data.xml-editor + textarea.visible {
+  display: block;
+  border-top-width: 0;
+  border-top-right-radius: 0;
+  border-top-left-radius: 0;
+  outline-offset: -2px;
+  resize: vertical;
+}
+div.data.xml-editor + textarea.visible:hover {
+  box-shadow: none;
+}
+div.data.xml-editor:has(+ textarea.visible) > div.item:last-child > *:first-child {
+  border-bottom-left-radius: 0;
+}
+div.data.xml-editor:has(+ textarea.visible) > div.item:last-child > *:last-child {
+  border-bottom-right-radius: 0;
+}
+div.data.xml-editor div.item .hidden {
+  position: absolute;
+  z-index: -1;
+}
+
+div.xml-editor-fullscreen {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: white;
+  z-index: 10;
+  overflow: auto;
+  padding: 0;
+  margin: 0;
+}
+div.xml-editor-fullscreen div.data.xml-editor div.item > * {
+  border-radius: 0 !important;
+}
+
+html.xml-editor-fullscreen, html.xml-editor-fullscreen body {
+  overflow-y: hidden;
+  height: 100vh;
+  height: 100dvh;
+}

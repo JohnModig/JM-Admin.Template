@@ -1,0 +1,888 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="robots" content="noindex" />
+    <title>JM Admin - Component: Lookup editor</title>
+    <link href="../../dist/css/theme.v2.0.min.css" rel="stylesheet" />
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="mask-icon" href="../images/logo.svg" color="#000000">
+    <!-- Component: Lookup editor -->
+    <link href="../../dist/css/components/lookup-editor.v3.0.min.css" rel="stylesheet" />
+    <style>
+        /* Example: Details link */
+        /* - Position on top */
+        p:has(#component5) {
+            position: relative;
+            z-index: 3;
+        }
+        /* Example:  Details text */
+        /* - Margin for text element */
+        #component6 ~ p {
+            margin: var(--padding-buttons) 0 0 0;
+        } 
+    </style>
+    <!-- Component: Dialog -->
+    <link href="../../dist/css/components/dialog.v1.0.min.css" rel="stylesheet" />
+    <!-- Component: Tooltip -->
+    <link rel="stylesheet" href="../../dist/css/components/tooltip.v1.0.min.css" />
+    <!-- Syntax highlighting: Prism -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" />
+</head>
+<body>
+
+    <!-- Component: Side navigation -->
+    <input type="checkbox" id="side-navigation" onkeydown="if (event.keyCode == 13) this.click();" />
+    <nav>
+        <label for="side-navigation" role="button" class="icon-clear"></label>
+        <a class="icon-visibility current" href="../index.html">Documentation</a>
+        <hr />
+        <h5>GitHub</h5>
+        <a class="icon-launch" href="https://github.com/JohnModig/JM-Admin.Template">Repository</a>
+        <a class="icon-shield" href="https://github.com/JohnModig/">The creator</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <!-- Component: Side navigation (trigger button) -->
+            <label for="side-navigation" role="button" class="icon-menu"></label>
+
+            <a href="../index.html" class="image">
+                <img alt="Logotype"
+                     src="../images/logo.svg"
+                     style="height: 2rem;" />
+            </a>
+        </div>
+        <div>
+            <!-- Breadcrumbs -->
+            <a href="../index.html">JM Admin</a>
+            <span>/</span>
+            <a href="index.html">Components</a>
+            <span>/</span>
+            <a href="">Lookup editor</a>
+        </div>
+        <div>
+            <a href="" class="image">
+                <img alt="User" class="round"
+                     src="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32"
+                     srcset="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32 1x,
+                            https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=64 2x">
+            </a>
+        </div>
+        <!-- Component: Horizontal tabs -->
+        <div class="horizontal-tabs">
+            <nav>
+                <details>
+                    <summary class="icon-lightbulb">Example pages</summary>
+                    <nav>
+                        <a href="../example-pages/data.html">Data</a>
+                        <a href="../example-pages/login.html">Login</a>
+                        <a href="../example-pages/cards.html">Cards</a>
+                        <a href="../example-pages/headlines.html">Headlines</a>
+                    </nav>
+                </details>
+                <a href="index.html" class="icon-bookmark current">Components</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template/releases/latest" class="icon-download">Download</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template" class="icon-code">Source code</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+    <main class="navigation-content">
+        <aside>
+            <nav>
+
+                <a class="icon-help" href="index.html">Overview</a>
+
+                <hr />
+
+                <details>
+                    <summary><h5>Layout</h5></summary>
+                    <a class="icon-bookmark" href="layout.html">Main layout</a>
+                    <a class="icon-bookmark" href="align.html">Align</a>
+                    <a class="icon-bookmark" href="breakpoints.html">Breakpoints</a>
+                    <a class="icon-bookmark" href="flex-grid.html">Flex grid</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Typing and formatting</h5></summary>
+                    <a class="icon-bookmark" href="typography.html">Typography</a>
+                    <a class="icon-bookmark" href="icons.html">Icons</a>
+                    <a class="icon-bookmark" href="badge.html">Badge</a>
+                    <a class="icon-bookmark" href="tag.html">Tag</a>
+                    <a class="icon-bookmark" href="alert.html">Alert</a>
+                    <a class="icon-bookmark" href="loader.html">Loader</a>
+                    <a class="icon-bookmark" href="tooltip.html">Tooltip</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Containers</h5></summary>
+                    <a class="icon-bookmark" href="content-section.html">Content section</a>
+                    <a class="icon-bookmark" href="details.html">Details</a>
+                    <a class="icon-bookmark" href="dialog.html">Dialog</a>
+                    <a class="icon-bookmark" href="slider.html">Slider</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Data presentation</h5></summary>
+                    <a class="icon-bookmark" href="data-table.html">Data table</a>
+                    <a class="icon-bookmark" href="data-table-bulk-actions.html">Data table bulk actions</a>
+                    <a class="icon-bookmark" href="data-table-bulk-details.html">Data table bulk details</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Navigation</h5></summary>
+                    <a class="icon-bookmark" href="top-header.html">Top header</a>
+                    <a class="icon-bookmark" href="side-navigation.html">Side navigation</a>
+                    <a class="icon-bookmark" href="horizontal-tabs.html">Horizontal tabs</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form labels</h5></summary>
+                    <a class="icon-bookmark" href="vertical-labels.html">Vertical labels</a>
+                    <a class="icon-bookmark" href="horizontal-labels.html">Horizontal labels</a>
+                    <a class="icon-bookmark" href="overlay-labels.html">Overlay labels</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form feedback</h5></summary>
+                    <a class="icon-bookmark" href="validation.html">Validation</a>
+                    <a class="icon-bookmark" href="change.html">Change</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements</h5></summary>
+                    <a class="icon-bookmark" href="form.html">Basic form elements</a>
+                    <a class="icon-bookmark" href="extended-textareas.html">Extended textareas</a>
+                    <a class="icon-bookmark" href="number-textbox.html">Number textbox</a>
+                    <a class="icon-bookmark" href="advanced-input-box.html">Advanced input box</a>
+                    <a class="icon-bookmark" href="datetime-range.html">DateTime range</a>
+                    <a class="icon-bookmark" href="media-editor.html">Media editor</a>
+                    <a class="icon-bookmark" href="xml-editor.html">XML editor</a>
+                    <hr />
+                </details>
+
+                <details open>
+                    <summary><h5>Form elements for API</h5></summary>
+                    <a class="icon-bookmark current" href="lookup-editor.html">Lookup editor</a>
+                    <a class="icon-bookmark" href="calendar-selector.html">Calendar selector</a>
+                </details>
+            </nav>
+        </aside>
+        <article>
+            <h2>Lookup editor</h2>
+            <p>
+                Enhanced user interface for searching, displaying and selecting data from an API.
+            </p>
+            <section class="content">
+                <header class="align header"><h5 class="icon-info">Features</h5><h5><sup class="alert info" tabindex="0" data-tooltip="This component is optional and implemented via separate files." data-tooltip-options="wrap right">Optional</sup></h5></header>
+                <ul>
+                    <li>Get data from an API. <sup><a href="#api" onclick="document.getElementById('api').setAttribute('open', '');">Documentation</a></sup></li>
+                    <li>Bind selected result to a form field.</li>
+                    <li>Display related data instead of the selected value.</li>
+                    <li>Display the search result in a <a href="data-table.html">Data table</a> component.</li>
+                    <li>The data table can be created via template or automatically.</li>
+                    <li>Show related links and context menu.</li>
+                    <li>Has keyboard navigation.</li>
+                    <li>Supports autoload.</li>
+                    <li>Supports callback functions.</li>
+                    <li>Supports <a href="dialog.html">dialog</a> component.</li>
+                    <li>Supports <a href="change.html">change</a> component.</li>
+                    <li>Supports <a href="validation.html">validation</a> component.</li>
+                    <li>Supports grouped search results <span class="comment">(nested arrays)</span></li>
+                    <li>The elements are in sync; if the form field is updated, the displayed related data will be updated accordingly.</li>
+                    <li>Can be used for single or multiple selection.</li>
+                    <li>Supported input elements for single selection: <code class="language-html">&lt;input type="text"&gt;</code>, <code class="language-html">&lt;input type="search"&gt;</code>, <code class="language-html">&lt;input type="hidden"&gt;</code></li>
+                    <li>Supported input elements for multiple selection: <code class="language-html">&lt;select multiple&gt;</code></li>
+                    <li>
+                        <p class="half-margin-bottom">Supported callback functions:</p>
+                        <p class="small half-margin-bottom">Load (<code class="language-javascript">onLoad</code>)</p>
+                        <p class="small half-margin-bottom">Change (<code class="language-javascript">onChange</code>)</p>
+                    </li>
+                </ul>
+            </section>
+            <section class="content">   
+                <header class="align header"><h5 class="icon-check">Implementation</h5><h5><sup tabindex="0" data-tooltip="Version" data-tooltip-options="right">v3.0</sup></h5></header>
+                <ul>
+                    <li>Include the compiled css file in the Html: <code class="language-html">&lt;link href=&quot;/css/components/lookup-editor.v3.0.min.css&quot; rel=&quot;stylesheet&quot; /&gt;</code></li>
+                    <li>Include the compiled javascript file in the Html: <code class="language-html">&lt;script src=&quot;/javascript/lookup-editor.v3.0.min.js&quot;&gt;&lt;/script&gt;</code></li>
+                </ul>
+                <hr />
+                <h5>Basic</h5>
+                <p>Create a <code class="language-javascript">lookupEditor</code> object with default configuration:</p>
+                <p><code class="language-javascript">const myLookupEditor = new lookupEditor({
+    input: 'myData',
+    API: { url: '/my-api' }
+})</code></p>
+                <h5>Advanced</h5>
+                <p>Create a <code class="language-javascript">lookupEditor</code> object with detailed configuration:</p>
+                <p>
+                    <code class="language-javascript">const myLookupEditor = new lookupEditor({
+    input: document.getElementById('myData'),
+    API: {
+        url: '/my-api',
+        parameters: {
+            q: (component) => component.query()
+        },
+        parse: (record) => ({
+            value: record.id,
+            text: record.name
+        }),
+        group: (data) => ({
+            records: data.items,
+            text: data.label
+        }),
+        template: {
+            headings: (record) => `&lt;div&gt;Name&lt;/div&gt;&lt;div&gt;Id&lt;/div&gt;`,
+            items: (record) => `&lt;div&gt;${record.name}&lt;/div&gt;&lt;div class="small light"&gt;${record.id}&lt;/div&gt;`
+        }
+    },
+    text: {
+        title: 'Select',
+        search: 'Search',
+        noResult: 'No result',
+        select: 'Select',
+        clear: 'Clear',
+        empty: ''
+    }
+    onLoad: (component) => {
+        // Callback function
+    },
+    onChange: (component, data) => {
+        // Callback function
+    }
+});</code>
+                </p>
+            </section>
+
+            <h3>Examples</h3>
+
+            <!-- JavaScript alert -->
+            <noscript><section class="content alert warning"><header><h5 class="icon-warning">JavaScript is disabled</h5></header><p>Enable JavaScript to see this component.</p></section><div></div></noscript>
+
+            <p class="comment icon-info">View source for Html code.</p>
+
+            <p class="comment icon-lightbulb">The examples uses a mock-up API.</p>
+
+            <hr />
+
+            <h5>Single selection</h5>
+
+            <p>
+                Default:
+            </p>
+
+            <p><label><input type="text" id="component1" /></label></p>
+
+            <p>
+                Template <span class="comment">(show only name in search result)</span>:
+            </p>
+
+            <p><input type="text" id="component2" /></p>
+            
+            <p>
+                Template with multiple properties <span class="comment">(in search result)</span>:
+            </p>
+
+            <p><input type="text" id="component3" /></p>
+            
+            <p>
+                Display text with multiple properties <span class="comment">(name and type)</span>:
+            </p>
+
+            <p><input type="text" id="component4" /></p>
+
+            <p>
+                Details link <span class="comment">(via callback function)</span>:
+            </p>
+
+            <p><input type="text" id="component5" /></p>
+            
+            <p>
+                Details text <span class="comment">(via callback function)</span>:
+            </p>
+
+            <section><input type="text" id="component6" /></section>
+            
+            <p>
+                Grouped search result:
+            </p>
+
+            <p><input type="text" id="component7" /></p>
+
+            <p>
+                Input with <a href="validation.html">validation</a> <code class="language-csharp">[Required]</code>:
+            </p>
+
+            <section><input type="text" id="component8" name="component8" data-val="true" data-val-required="This field is required." /><span class="field-validation-valid" data-valmsg-for="component8" data-valmsg-replace="true"></span></section>
+            
+            <p>
+                Autoload <span class="comment">(lastest - via callback function)</span>:
+            </p>
+
+            <p><input type="text" id="component9" /></p>
+
+            <p>
+                Initial value <span class="comment">(the text is set via the </span><code><span class="small">data-text</span></code><span class="comment"> attribute)</span>:
+            </p>
+
+            <p><input type="hidden" id="component10" value="81" data-text="Atticus Mullins" /></p>
+
+            <p>
+                Different language (Swedish):
+            </p>
+
+            <p><input type="text" id="component11" /></p>
+
+            <h5>Multiple selection</h5>
+
+            <p>
+                Multiple select:
+            </p>
+
+            <p><select multiple id="component12"></select></p>
+
+            <p>
+                Multiple select with <a href="validation.html">validation</a> <code class="language-csharp">[Required]</code>:
+            </p>
+
+            <p><select multiple id="component13" name="component13" data-val="true" data-val-required="This field is required."></select><span class="field-validation-valid" data-valmsg-for="component13" data-valmsg-replace="true"></span></p>
+            
+            <p>
+                Multiple select with initial values <span class="comment">(selected options)</span>:
+            </p>
+
+            <p><select multiple id="component14"><option value="81" selected>Atticus Mullins</option><option value="24" selected>Violette Webb</option></select></p>
+
+            <hr />
+
+            <details id="api">
+                <summary><h3 class="icon-api">API documentation</h3></summary>
+
+                <h5>URL</h5>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 4;">
+                    <div class="item headings small">
+                        <div>Name</div>
+                        <div>Type</div>
+                        <div>Method</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>url</code></div>
+                        <div><code>string</code></div>
+                        <div><code>GET</code></div>
+                        <div>Absolute or relative URL to the API endpoint.</div>
+                    </div>
+                </div>
+
+                <p>The url is set in the configuration:</p>
+
+                <p><code class="language-javascript small">API: {
+    url: '/customer-api'
+}</code></p>
+
+                <h5>Parameters for endpoint</h5>
+
+                <p>
+                    The API endpoint should accept at least one parameter for filtering data: search.
+                </p>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 3;">
+                    <div class="item headings small">
+                        <div>Name <span data-tooltip="Can be changed" data-tooltip-options="left-for-small" tabindex="0"><span class="icon-info light"></span></span></div>
+                        <div>Type</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>q</code></div>
+                        <div><code>string</code></div>
+                        <div>Search term for filtering data.</div>
+                    </div>
+                </div>
+
+                <p>The parameter name can be changed after initialization using the <code>renameParameter</code> function:</p>
+
+                <p><code class="language-javascript small">myLookupEditor.API.renameParameter('q', 'query');</code></p>
+
+                <p>
+                    If more parameters are needed, you can add them after initialization:
+                </p>
+
+                <p><code class="language-javascript small">myLookupEditor.API.parameters.type = "Client"; // Static string
+myLookupEditor.API.parameters.category: () => document.getElementById('category').value; // Function
+myLookupEditor.API.parameters.display: (component) => component.UI.elements.display.value; // Function with reference to the component</code></p>
+
+                <p>
+                    ...or you can define all parameters in the configuration:
+                </p>
+
+                <p><code class="language-javascript small">API: {
+    parameters: {
+        q: (component) => component.query(),
+        t: "Client"
+    }
+}</code></p>
+
+                <h5>Parse function</h5>
+
+                <p>
+                    The API endpoint should return a JSON array of objects. The lookup editor has a function to parse information from the properties of each object. The function should return an object with two properties: a value (to add to the hidden form element) and a text (to display in the visible textbox).
+                </p>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 3;">
+                    <header><h5 class="small icon-function">Function</h5></header>
+                    <div class="item headings small">
+                        <div>Name</div>
+                        <div>Return type</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>parse</code></div>
+                        <div><code>object</code></div>
+                        <div>Extract data from an object in the API result.</div>
+                    </div>
+                </div>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 3;">
+                    <header><h5 class="small icon-data_object">Return object</h5></header>
+                    <div class="item headings small">
+                        <div>Property</div>
+                        <div>Type</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>value</code></div>
+                        <div><code>string</code></div>
+                        <div>Value for the hidden form element.</div>
+                    </div>
+                    <div class="item">
+                        <div><code>text</code></div>
+                        <div><code>string</code></div>
+                        <div>Text to display in the visible form element.</div>
+                    </div>
+                </div>
+
+                <p>The parse function can be changed in the configuration:</p>
+
+                <p><code class="language-javascript small">API: {
+    parse: (record) => ({
+        value: record.id,
+        text: record.name
+    })
+}</code></p>
+
+                <h5>Template <span class="comment">(for the search result)</span></h5>
+
+                <p>
+                    The search result from the API is displayed in a <a href="data-table.html">data table</a> component. The search result can be formatted with two template functions; one for <em>headings</em> and one for <em>items</em>. Each function should return a string of HTML code to display in the data table.
+                </p>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 3;">
+                    <header><h5 class="small icon-function">Function</h5></header>
+                    <div class="item headings small">
+                        <div>Name</div>
+                        <div>Return type</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>template</code></div>
+                        <div><code>object</code></div>
+                        <div>Scope for template functions.</div>
+                    </div>
+                </div>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 3;">
+                    <header><h5 class="small icon-data_object">Return object</h5></header>
+                    <div class="item headings small">
+                        <div>Property</div>
+                        <div>Type</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>headings</code></div>
+                        <div><code>function</code></div>
+                        <div>Function to format the headings in the data table.</div>
+                    </div>
+                    <div class="item">
+                        <div><code>items</code></div>
+                        <div><code>function</code></div>
+                        <div>Function to format the items in the data table.</div>
+                    </div>
+                </div>
+
+                <p>The template object can be changed in the configuration:</p>
+
+                <p><code class="language-javascript small">API: {
+    template: {
+        headings: (record) => "&lt;div&gt;Name&lt;/div&gt;&lt;div&gt;Id&lt;/div&gt;",
+        items: (record) => `&lt;div&gt;${record.name}&lt;/div&gt;&lt;div class="small light"&gt;${record.id}&lt;/div&gt;`
+    }
+}</code></p>
+
+                <h5>Group function <sup>Advanced</sup></h5>
+
+                <p>
+                    The component supports grouped search result, where the API endpoint returns a nested JSON array of objects. The lookup editor has a function to group the data from the properties of each object in the top level. The function should return an object with two properties: an array of records and a text (to show as a header for the group).
+                </p>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 3;">
+                    <header><h5 class="small icon-function">Function</h5></header>
+                    <div class="item headings small">
+                        <div>Name</div>
+                        <div>Return type</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>group</code></div>
+                        <div><code>object</code></div>
+                        <div>Extract data from an object in the top level of the API result array.</div>
+                    </div>
+                </div>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 3;">
+                    <header><h5 class="small icon-data_object">Return object</h5></header>
+                    <div class="item headings small">
+                        <div>Property</div>
+                        <div>Type</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>records</code></div>
+                        <div><code>array</code><span class="small thin"> (of objects)</span></div>
+                        <div>Data objects for the group.</div>
+                    </div>
+                    <div class="item">
+                        <div><code>text</code></div>
+                        <div><code>string</code></div>
+                        <div>Text to display in the header of the group data table.</div>
+                    </div>
+                </div>
+
+                <p>The group function can be set in the configuration:</p>
+
+                <p><code class="language-javascript small">API: {
+    group: (data) => ({
+        records: data.items,
+        text: data.label
+    })
+}</code></p>
+
+            </details>
+
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="../index.html" class="image">
+            <img alt="Logotype"
+                 src="../images/logo.svg"
+                 style="height: 1.25rem; opacity: 0.6;" />
+            JM Admin
+        </a>
+        <span>Copyright &copy; 2026 <a href="https://github.com/JohnModig/">John Modig</a></span>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>
+    </footer>
+
+    <!-- Component: Lookup editor -->
+    <script src="../../dist/javascript/lookup-editor.v3.0.min.js"></script>
+    <!-- Examples -->
+    <script>
+
+        // Example: Default
+        const component1 = new lookupEditor({
+            input: '#component1',
+            API: { url: 'https://test.johnmodig.com/api/persons?v=id,name' }
+        });
+
+        // Example: Data template
+        const component2 = new lookupEditor({
+            input: '#component2',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=id,name',
+                template: {
+                    headings: () => null,
+                    items: (obj) => `<div>${obj.name}</div>`
+                }
+            },
+            text: {
+                title: 'Select person'
+            }
+        });
+
+        // Example: Data template with multiple properties
+        const component3 = new lookupEditor({
+            input: '#component3',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=id,name,type',
+                parse: (record) => ({
+                    value: record.id,
+                    text: record.name
+                }),
+                template: {
+                    headings: (record) => '<div>Name</div><div>Type</div><div>Id</div>',
+                    items: (record) => `<div>${record.name}</div><div class="small light">${record.type}</div><div class="small light">${record.id}</div>`
+                }
+            }
+        });
+
+        // Example: Display text with multiple properties
+        const component4 = new lookupEditor({
+            input: '#component4',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=id,name,type',
+                parse: (record) => ({
+                    value: record.id,
+                    text: `${record.name} (${record.type})`
+                }),
+                template: {
+                    headings: (record) => '<div>Name</div><div>Type</div><div>Id</div>',
+                    items: (record) => `<div>${record.name}</div><div class="small light">${record.type}</div><div class="small light">${record.id}</div>`
+                }
+            }
+        });
+
+        // Example: Details link (via callback function)
+        const component5 = new lookupEditor({
+            input: '#component5',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=url',
+                parse: (record) => ({
+                    value: record.id,
+                    text: record.name
+                }),
+                template: {
+                    headings: (record) => '<div>Name</div><div>Type</div>',
+                    items: (record) => `<div>${record.name}</div><div class="small light">${record.type}</div>`
+                }
+            },
+            onChange: (component, data) => {
+                // Details link in context menu
+                const link = component.UI.elements.details.querySelector('a.icon-visibility');
+                if (link) {
+                    link.remove();
+                }
+                if (data && data.url) { 
+                    component.UI.elements.details.querySelector('nav').insertAdjacentHTML('beforeend', `<a href="${data.url}" class="icon-visibility">Details</a>`);
+                }
+            }
+        });
+
+        // Example: Details text (via callback function)
+        const component6 = new lookupEditor({
+            input: '#component6',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=id,name,type',
+                parse: (record) => ({
+                    value: record.id,
+                    text: record.name
+                }),
+                template: {
+                    headings: (record) => '<div>Name</div><div>Type</div><div>Id</div>',
+                    items: (record) => `<div>${record.name}</div><div class="small light">${record.type}</div><div class="small light">${record.id}</div>`
+                }
+            },
+            onChange: (component, data) => {
+                // Details link in context menu
+                const text = component.UI.elements.details.nextElementSibling;
+                if (text) {
+                    text.remove();
+                }
+                if (data) { 
+                    component.UI.elements.details.insertAdjacentHTML('afterend', `<p class="align comment"><span class="icon-person">Type: ${data.type}</span><span class="icon-check">Id: ${data.id}</span></p>`);
+                }
+            }
+        });
+
+        // Example: Grouped search result
+        const component7 = new lookupEditor({
+            input: '#component7',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=group',
+                parse: (record) => ({
+                    value: record.id,
+                    text: record.name
+                }),
+                group: (data) => ({
+                    records: data.items,
+                    text: `<span class="icon-person">${data.label}</span>`
+                }),
+                template: {
+                    headings: (record) => '<div>Name</div><div>Type</div><div>Id</div>',
+                    items: (record) => `<div>${record.name}</div><div class="small light">${record.type}</div><div class="small light">${record.id}</div>`
+                }   
+            }
+        });
+
+        // Example: Input with validation
+        const component8 = new lookupEditor({
+            input: '#component8',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=id,name',
+                template: {
+                    headings: () => null,
+                    items: (obj) => `<div>${obj.name}</div>`
+                }
+            },
+            text: {
+                title: 'Select person'
+            }
+        });
+
+        // Example: Autoload (lastest)
+        const component9 = new lookupEditor({
+            input: '#component9',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=id,name,type',
+                parse: (record) => ({
+                    value: record.id,
+                    text: record.name
+                }),
+                template: {
+                    headings: (record) => '<div>Name</div><div>Type</div>',
+                    items: (record) => `<div>${record.name}</div><div class="small light">${record.type}</div>`
+                }
+            },
+            onLoad: (component) => {
+                component.API.getData({
+                    url: 'https://test.johnmodig.com/api/persons?v=latest&q=%20',
+                    header: '<span class="icon-schedule">Latest</span>'
+                });
+            }
+        });
+
+        // Example: Initial value (via callback function)
+        const component10 = new lookupEditor({
+            input: '#component10',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=id,name,type',
+                parse: (record) => ({
+                    value: record.id,
+                    text: record.name
+                }),
+                template: {
+                    headings: (record) => '<div>Name</div><div>Type</div>',
+                    items: (record) => `<div>${record.name}</div><div class="small light">${record.type}</div>`
+                }
+            }
+        });
+
+        // Example: Different language (Swedish)
+        const component11 = new lookupEditor({
+            input: '#component11',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=id,namn',
+                parse: (record) => ({
+                    value: record.id,
+                    text: record.name
+                }),
+                template: {
+                    headings: (record) => '<div>Namn</div><div>Id</div>',
+                    items: (record) => `<div>${record.name}</div><div class="small light">${record.id}</div>`
+                }
+            },
+            text: {
+                title: 'Välj person',
+                search: 'Sök',
+                noResult: 'Inga resultat',
+                select: 'Välj',
+                clear: 'Rensa',
+                empty: '(ingen person)'
+            }
+        });
+
+        // Example: Multiple select
+        const component12 = new lookupEditor({
+            input: '#component12',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=id,name,type',
+                parse: (record) => ({
+                    value: record.id,
+                    text: record.name
+                }),
+                template: {
+                    headings: (record) => '<div>Name</div><div>Type</div>',
+                    items: (record) => `<div>${record.name}</div><div class="small light">${record.type}</div>`
+                }
+            },
+            text: {
+                empty: '(none)'
+            }
+        });
+
+        // Example: Multiple select with validation
+        const component13 = new lookupEditor({
+            input: '#component13',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=id,name',
+                template: {
+                    headings: () => null,
+                    items: (obj) => `<div>${obj.name}</div>`
+                }
+            },
+            text: {
+                title: 'Select person'
+            }
+        });
+
+        // Example: Multiple select with initial values (selected option)
+        const component14 = new lookupEditor({
+            input: '#component14',
+            API: {
+                url: 'https://test.johnmodig.com/api/persons?v=id,name',
+                template: {
+                    headings: () => null,
+                    items: (obj) => `<div>${obj.name}</div>`
+                }
+            },
+            text: {
+                title: 'Select person'
+            }
+        });
+
+    </script>
+
+    <!-- Component: Dialog -->
+    <script src="../../dist/javascript/dialog.v1.0.min.js"></script>
+    
+    <!-- Component: Validation -->
+    <script src="../../dist/javascript/validation.v1.0.min.js"></script>
+    <script>
+        window.addEventListener("load", (event) => {
+            let els = document.querySelectorAll(validation.settings.elementsSelector);
+            for (var el of els) {
+                validation.elements.validate(el);
+            }
+        });
+    </script>
+
+    <!-- Component: Horizontal tabs -->
+    <script src="../../dist/javascript/horizontal-tabs.v1.0.min.js"></script>
+
+    <!-- Syntax highlighting: Prism -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <!-- Syntax highlighting: Prism autoloader -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+</body>
+</html>

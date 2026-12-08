@@ -25,9 +25,9 @@
 @font-face {
   font-family: 'jm-admin';
   src:
-    url('../dist/fonts/jm-admin.ttf?hchne6') format('truetype'),
-    url('../dist/fonts/jm-admin.woff?hchne6') format('woff'),
-    url('../dist/fonts/jm-admin.svg?hchne6#jm-admin') format('svg');
+    url('../dist/fonts/jm-admin.ttf?5633yg') format('truetype'),
+    url('../dist/fonts/jm-admin.woff?5633yg') format('woff'),
+    url('../dist/fonts/jm-admin.svg?5633yg#jm-admin') format('svg');
   font-weight: normal;
   font-style: normal;
   font-display: block;
@@ -48,6 +48,34 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+.icon-do_not_disturb_on:before {
+  content: "\e644";
+  color: #5f6368;
+}
+.icon-image:before {
+  content: "\e3f4";
+}
+.icon-attach_file:before {
+  content: "\e226";
+}
+.icon-link:before {
+  content: "\e157";
+}
+.icon-upload:before {
+  content: "\f09b";
+}
+.icon-api:before {
+  content: "\f1b7";
+}
+.icon-function:before {
+  content: "\f866";
+}
+.icon-data_object:before {
+  content: "\ead3";
+}
+.icon-keyboard:before {
+  content: "\e312";
+}
 .icon-toggle_on:before {
   content: "\e9f6";
 }

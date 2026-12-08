@@ -1,50 +1,104 @@
 [
   {
-    "outputFileName": "dist/javascript/horizontal-tabs.min.js",
+    "outputFileName": "dist/javascript/horizontal-tabs.v1.0.min.js",
     "inputFiles": [
       "src/components/_horizontal-tabs.js"
     ]
   },
   {
-    "outputFileName": "dist/javascript/validation.min.js",
+    "outputFileName": "dist/javascript/validation.v1.0.min.js",
     "inputFiles": [
       "src/components/_validation.js"
     ]
   },
   {
-    "outputFileName": "dist/javascript/extended-textareas.min.js",
+    "outputFileName": "dist/javascript/extended-textareas.v1.0.min.js",
     "inputFiles": [
       "src/components/_extended-textareas.js"
     ]
   },
   {
-    "outputFileName": "dist/javascript/dialog.min.js",
+    "outputFileName": "dist/javascript/dialog.v1.0.min.js",
     "inputFiles": [
       "src/components/_dialog.js"
     ]
   },
   {
-    "outputFileName": "dist/javascript/data-table.min.js",
+    "outputFileName": "dist/javascript/data-table.v1.0.min.js",
     "inputFiles": [
       "src/components/_data-table.js"
     ]
   },
   {
-    "outputFileName": "dist/javascript/slider.min.js",
+    "outputFileName": "dist/javascript/slider.v1.0.min.js",
     "inputFiles": [
       "src/components/_slider.js"
     ]
   },
   {
-    "outputFileName": "dist/javascript/alert.min.js",
+    "outputFileName": "dist/javascript/alert.v1.0.min.js",
     "inputFiles": [
       "src/components/_alert.js"
     ]
   },
   {
-    "outputFileName": "dist/javascript/data-table.bulk-actions.min.js",
+    "outputFileName": "dist/javascript/data-table.bulk-actions.v1.0.min.js",
     "inputFiles": [
       "src/components/_data-table.bulk-actions.js"
+    ]
+  },
+  {
+    "outputFileName": "dist/javascript/data-table.bulk-details.v1.1.min.js",
+    "inputFiles": [
+      "src/components/_data-table.bulk-details.js"
+    ]
+  },
+  {
+    "outputFileName": "dist/javascript/change.v1.0.min.js",
+    "inputFiles": [
+      "src/components/_change.js"
+    ]
+  },
+  {
+    "outputFileName": "dist/javascript/datetime.v1.0.min.js",
+    "inputFiles": [
+      "src/components/_change.js"
+    ]
+  },
+  {
+    "outputFileName": "dist/javascript/datetime-range.v2.0.min.js",
+    "inputFiles": [
+      "src/components/_datetime-range.js"
+    ]
+  },
+  {
+    "outputFileName": "dist/javascript/number-textbox.v2.0.min.js",
+    "inputFiles": [
+      "src/components/_number-textbox.js"
+    ]
+  },
+  {
+    "outputFileName": "dist/javascript/media-editor.v1.1.min.js",
+    "inputFiles": [
+      "src/components/_media-editor.js"
+    ]
+  },
+  {
+    "outputFileName": "dist/javascript/xml-editor.v1.1.min.js",
+    "inputFiles": [
+      "src/components/_xml-editor.js"
+    ]
+  },
+  {
+    "outputFileName": "dist/javascript/calendar-selector.v3.0.min.js",
+    "inputFiles": [
+      "src/components/_calendar-selector.js"
+    ]
+  },
+  {
+    "outputFileName": "dist/javascript/lookup-editor.v3.0.min.js",
+    "inputFiles": [
+      "src/components/_lookup-editor.js"
     ]
   }
 ]

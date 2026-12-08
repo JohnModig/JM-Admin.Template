@@ -1,0 +1,339 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="robots" content="noindex" />
+    <title>JM Admin - Component: Number textbox</title>
+    <link href="../../dist/css/theme.v2.0.min.css" rel="stylesheet" />
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="mask-icon" href="../images/logo.svg" color="#000000">
+    <!-- Component: Tooltip -->
+    <link rel="stylesheet" href="../../dist/css/components/tooltip.v1.0.min.css" />
+    <!-- Syntax highlighting: Prism -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" />
+</head>
+<body>
+
+    <!-- Component: Side navigation -->
+    <input type="checkbox" id="side-navigation" onkeydown="if (event.keyCode == 13) this.click();" />
+    <nav>
+        <label for="side-navigation" role="button" class="icon-clear"></label>
+        <a class="icon-visibility current" href="../index.html">Documentation</a>
+        <hr />
+        <h5>GitHub</h5>
+        <a class="icon-launch" href="https://github.com/JohnModig/JM-Admin.Template">Repository</a>
+        <a class="icon-shield" href="https://github.com/JohnModig/">The creator</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <!-- Component: Side navigation (trigger button) -->
+            <label for="side-navigation" role="button" class="icon-menu"></label>
+
+            <a href="../index.html" class="image">
+                <img alt="Logotype"
+                     src="../images/logo.svg"
+                     style="height: 2rem;" />
+            </a>
+        </div>
+        <div>
+            <!-- Breadcrumbs -->
+            <a href="../index.html">JM Admin</a>
+            <span>/</span>
+            <a href="index.html">Components</a>
+            <span>/</span>
+            <a href="">Number textbox</a>
+        </div>
+        <div>
+            <a href="" class="image">
+                <img alt="User" class="round"
+                     src="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32"
+                     srcset="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32 1x,
+                            https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=64 2x">
+            </a>
+        </div>
+        <!-- Component: Horizontal tabs -->
+        <div class="horizontal-tabs">
+            <nav>
+                <details>
+                    <summary class="icon-lightbulb">Example pages</summary>
+                    <nav>
+                        <a href="../example-pages/data.html">Data</a>
+                        <a href="../example-pages/login.html">Login</a>
+                        <a href="../example-pages/cards.html">Cards</a>
+                        <a href="../example-pages/headlines.html">Headlines</a>
+                    </nav>
+                </details>
+                <a href="index.html" class="icon-bookmark current">Components</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template/releases/latest" class="icon-download">Download</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template" class="icon-code">Source code</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+    <main class="navigation-content">
+        <aside>
+            <nav>
+
+                <a class="icon-help" href="index.html">Overview</a>
+
+                <hr />
+
+                <details>
+                    <summary><h5>Layout</h5></summary>
+                    <a class="icon-bookmark" href="layout.html">Main layout</a>
+                    <a class="icon-bookmark" href="align.html">Align</a>
+                    <a class="icon-bookmark" href="breakpoints.html">Breakpoints</a>
+                    <a class="icon-bookmark" href="flex-grid.html">Flex grid</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Typing and formatting</h5></summary>
+                    <a class="icon-bookmark" href="typography.html">Typography</a>
+                    <a class="icon-bookmark" href="icons.html">Icons</a>
+                    <a class="icon-bookmark" href="badge.html">Badge</a>
+                    <a class="icon-bookmark" href="tag.html">Tag</a>
+                    <a class="icon-bookmark" href="alert.html">Alert</a>
+                    <a class="icon-bookmark" href="loader.html">Loader</a>
+                    <a class="icon-bookmark" href="tooltip.html">Tooltip</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Containers</h5></summary>
+                    <a class="icon-bookmark" href="content-section.html">Content section</a>
+                    <a class="icon-bookmark" href="details.html">Details</a>
+                    <a class="icon-bookmark" href="dialog.html">Dialog</a>
+                    <a class="icon-bookmark" href="slider.html">Slider</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Data presentation</h5></summary>
+                    <a class="icon-bookmark" href="data-table.html">Data table</a>
+                    <a class="icon-bookmark" href="data-table-bulk-actions.html">Data table bulk actions</a>
+                    <a class="icon-bookmark" href="data-table-bulk-details.html">Data table bulk details</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Navigation</h5></summary>
+                    <a class="icon-bookmark" href="top-header.html">Top header</a>
+                    <a class="icon-bookmark" href="side-navigation.html">Side navigation</a>
+                    <a class="icon-bookmark" href="horizontal-tabs.html">Horizontal tabs</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form labels</h5></summary>
+                    <a class="icon-bookmark" href="vertical-labels.html">Vertical labels</a>
+                    <a class="icon-bookmark" href="horizontal-labels.html">Horizontal labels</a>
+                    <a class="icon-bookmark" href="overlay-labels.html">Overlay labels</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form feedback</h5></summary>
+                    <a class="icon-bookmark" href="validation.html">Validation</a>
+                    <a class="icon-bookmark" href="change.html">Change</a>
+                    <hr />
+                </details>
+
+                <details open>
+                    <summary><h5>Form elements</h5></summary>
+                    <a class="icon-bookmark" href="form.html">Basic form elements</a>
+                    <a class="icon-bookmark" href="extended-textareas.html">Extended textareas</a>
+                    <a class="icon-bookmark current" href="number-textbox.html">Number textbox</a>
+                    <a class="icon-bookmark" href="advanced-input-box.html">Advanced input box</a>
+                    <a class="icon-bookmark" href="datetime-range.html">DateTime range</a>
+                    <a class="icon-bookmark" href="media-editor.html">Media editor</a>
+                    <a class="icon-bookmark" href="xml-editor.html">XML editor</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements for API</h5></summary>
+                    <a class="icon-bookmark" href="lookup-editor.html">Lookup editor</a>
+					<a class="icon-bookmark" href="calendar-selector.html">Calendar selector</a>
+                </details>
+            </nav>
+        </aside>
+        <article>
+            <h2>Number textbox</h2>
+            <p>
+                Progressive enhancement for display of numbers in form fields.
+            </p>
+            <section class="content">
+                <header class="align header"><h5 class="icon-info">Features</h5><h5><sup class="alert info" tabindex="0" data-tooltip="The style for this component is included in the theme stylesheet. The functionality is implemented via a separate script file." data-tooltip-options="wrap right">Style included</sup></h5></header>
+                <ul>
+                    <li>Display numbers as readable text according to culture &ndash; with localized characters for thousand separator, decimal separator and minus sign <span class="comment">(where applicable)</span>.</li>
+                    <li>Revert text to numbers upon form submission.</li>
+                    <li>For display purposes only, not validation <span class="comment">(validation should be handled separately)</span>.</li>
+                    <li>Uses <a href="https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/NumberFormat">Intl.NumberFormat</a> object for formatting.</li>
+                    <li>Supported input types: <code>text</code></li>
+                    <li>Supports negative numbers.</li>
+                    <li>Supports floats (any number of decimals).</li>
+                    <li>Supports a separate server locale (may be different from the UI locale).</li>
+                </ul>
+            </section>
+            <section class="content">
+                <header class="align header"><h5 class="icon-check">Implementation</h5><h5><sup tabindex="0" data-tooltip="Version" data-tooltip-options="right">v2.0</sup></h5></header>
+                <ul>
+                    <li>Use a textbox with the attribute <code class="language-html">&lt;input type=&quot;text&quot; data-number /&gt;</code>.</li>
+                    <li>Include the compiled javascript file in the Html: <code class="language-html">&lt;script src=&quot;/javascript/number-textbox.v2.0.min.js&quot;&gt;&lt;/script&gt;</code></li>
+                </ul>
+                <hr />
+                <h5>Advanced</h5>
+                <p>
+                    Set globalization format:
+                </p>
+                <p>
+                    <code class="language-javascript">numberTextBox.settings.locale = "en-US";
+numberTextBox.settings.selector: "input[type=text][data-number]";
+numberTextBox.settings.maximumFractionDigits = 4;
+numberTextBox.settings.serverDecimalSeparator = ".";</code>
+                </p>
+                <p class="comment icon-lightbulb">The <code>locale</code> variable is a string for the <a href="https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/NumberFormat">Intl.NumberFormat</a> object.</p>
+            </section>
+
+            <h3>Examples</h3>
+            
+            <!-- JavaScript alert -->
+            <noscript><section class="content alert warning"><header><h5 class="icon-warning">JavaScript is disabled</h5></header><p>Enable JavaScript to see this component.</p></section><div></div></noscript>
+            
+            <p class="comment icon-info">View source for Html code.</p>
+            
+            <hr />
+            <p>
+                Empty textbox:
+            </p>
+
+            <p>
+                <input type="text" data-number />
+            </p>
+
+            <p>
+                Big number:
+            </p>
+
+            <p>
+                <input type="text" value="1234567.89" data-number />
+            </p>
+
+            <p>
+                Form:
+            </p>
+
+            <form method="get" id="component1">
+                <p class="align vertical-center">
+                    <input type="text" name="component1" value="" maxlength="15" data-number />
+                    <button class="icon-send"></button>
+                </p>
+            </form>
+
+            <hr />
+
+            <h4>Language examples <span class="comment">(with character codes)</span></h4>
+
+            <!-- Data table -->
+            <div class="data list" id="language-examples">
+                <!-- Headings -->
+                <div class="item headings small">
+                    <div></div>
+                    <div>Language</div>
+                    <div>Thousand separator</div>
+                    <div>Decimal separator</div>
+                    <div>Minus sign</div>
+                </div>
+            </div>
+
+            <p class="comment icon-lightbulb">The globalization settings applies to all component elements.</p>
+
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="../index.html" class="image">
+            <img alt="Logotype"
+                 src="../images/logo.svg"
+                 style="height: 1.25rem; opacity: 0.6;" />
+            JM Admin
+        </a>
+        <span>Copyright &copy; 2026 <a href="https://github.com/JohnModig/">John Modig</a></span>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>
+    </footer>
+
+    <!--Component: Number textbox -->
+    <script src="../../dist/javascript/number-textbox.v2.0.min.js"></script>
+    <!-- Examples -->
+    <script>
+
+        // Settings according to the selected language
+        const languages = [{ code: 'en-GB', name: 'English' }, { code: 'en-US', name: 'US English' }, { code: 'sv-SE', name: 'Swedish' }, { code: 'de-DE', name: 'German' }, { code: 'fr-FR', name: 'French' }, { code: 'es-ES', name: 'Spanish' }];
+        let qs = new URL(location.href).searchParams.get('language');
+        let language;
+        if (qs) {
+            language = languages.find(l => l.code === qs);
+        }
+        if (!language) {
+            language = languages[0];
+        };
+        numberTextBox.setLocale(language.code);
+
+        (() => {
+
+            // Big number example
+            // Format decimal number according to the selected language. 
+            // Normally, this is done server side, but since this is a static example, we do it here in the browser.
+            const bigNumber = document.querySelector('main article input[value="1234567.89"]');
+            bigNumber.value = bigNumber.value.replace('.', numberTextBox.formatting.decimalSeparator);
+
+            // Language examples
+            // Populate data table with characters
+            const dataTable = document.getElementById('language-examples');
+            languages.forEach((l, i) => {
+                const parts = new Intl.NumberFormat(l.code).formatToParts(-10000.1);
+                dataTable.insertAdjacentHTML('beforeend', `<div class="item small">
+                    <div${!language && i === 0 || language === l ? ' class="icon-check"' : ''}></div>
+                    <div><a href="?language=${l.code}">${l.name}</a>${i === 0 ? ' <span class="comment">(default)</span>' : ''}</div>
+                    <div>${parts.find(p => p.type === 'group').value} <span class="comment">(${parts.find(p => p.type === 'group').value.charCodeAt(0)})</span></div>
+                    <div>${parts.find(p => p.type === 'decimal').value} <span class="comment">(${parts.find(p => p.type === 'decimal').value.charCodeAt(0)})</span></div>
+                    <div>${parts.find(p => p.type === 'minusSign').value} <span class="comment">(${parts.find(p => p.type === 'minusSign').value.charCodeAt(0)})</span></div>
+                </div>`);
+            });
+        })();
+
+        // Form example
+        document.addEventListener("DOMContentLoaded", (event) => {
+            (function () {
+                const form = document.getElementById('component1');
+                form.insertAdjacentHTML('beforeend', `<input type="hidden" name="language" value="${language.code}" />`);
+                const qs = new URL(location.href).searchParams.get('component1');
+                if (qs) {
+                    if (isNaN(qs)) {
+                        form.querySelector('input').value = qs;
+                        form.insertAdjacentHTML('beforeend', `<p class="small icon-error"> Posted value was not a valid number.</p>`);
+                    }
+                    else {
+                        form.querySelector('input').value = numberTextBox.encode(parseFloat(qs));
+                        form.insertAdjacentHTML('beforeend', `<p class="small icon-check"> Posted value was a valid number: <code>${qs}</code></p>`);
+                    }
+                }
+            })();
+        });
+    </script>
+
+    <!-- Component: Horizontal tabs -->
+    <script src="../../dist/javascript/horizontal-tabs.v1.0.min.js"></script>
+
+    <!-- Syntax highlighting: Prism -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+</body>
+</html>

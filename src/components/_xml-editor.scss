@@ -1,0 +1,215 @@
+/*---------------------------------------------------------------------------*\
+    
+    XML editor
+
+    Optional component for the application.
+
+    Enchanced user interface for XML code.
+
+\*---------------------------------------------------------------------------*/
+
+// Data table
+div.data.xml-editor {
+    margin: 0;
+    // Headings
+    div.item.headings {
+        font-size: .75rem;
+        // Context menu
+        details:has(summary:empty) {
+            line-height: 1;
+        }
+
+        summary:empty {
+            font-weight: 400;
+            font-size: .875rem;
+        }
+    }
+    // Cell
+    div.item:not(.headings) {
+        // All child elements - except for the last (close button)
+        & > *:not(:last-child) {
+            padding: 0;
+        }
+        // Close button
+        & > div:last-child {
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+
+            a {
+                outline-offset: 1px;
+                z-index: -1; // Hide (but focusable)
+                margin: 0;
+
+                &:before {
+                    font-size: inherit;
+                    line-height: inherit;
+                }
+            }
+        }
+        // Context menu
+        & > details {
+            * {
+                z-index: -1; // Hide (but focusable)
+            }
+
+            summary {
+                position: relative;
+                margin: var(--padding-buttons) 0 0 0;
+            }
+
+            nav {
+                right: 0;
+            }
+
+            &[open] nav {
+                z-index: 1; // Place context menu above other elements
+            }
+        }
+        // Hover and focus within
+        &:hover, &:focus-within {
+            // Close button
+            & > div:last-child a {
+                z-index: 0; // Show
+            }
+            // Context menu
+            & > details * {
+                z-index: 0; // Show
+            }
+        }
+        // Merge
+        & > div.merge {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+
+            &.text-right {
+                align-items: flex-end;
+
+                select {
+                    text-align: right;
+                }
+            }
+
+            & > *:not(:first-child) {
+                padding-top: 0;
+            }
+
+            & > textarea:not(:first-child) {
+                min-height: calc(1.1rem + var(--padding-buttons));
+            }
+        }
+    }
+    // Dragging
+    div.item {
+        &.dragged > * {
+            opacity: 0.5;
+        }
+
+        &.drop-before > * {
+            border-top: var(--border-light);
+            border-top-width: calc(var(--padding-buttons) - 1px);
+        }
+
+        &.drop-after > * {
+            border-bottom: var(--border-light);
+            border-bottom-width: var(--padding-buttons);
+        }
+    }
+    // Input
+    input, textarea, select {
+        border-radius: 0;
+        outline-offset: -2px;
+        border-width: 0;
+        background-color: transparent !important;
+        box-shadow: none !important;
+    }
+
+    input:focus, textarea:focus {
+        background-color: white;
+    }
+
+    textarea {
+        resize: none;
+    }
+    // Input type="number" - remove buttons
+    input[type=number] {
+        text-align: right;
+        padding-right: var(--padding-buttons);
+        // ... on Firefox
+        -moz-appearance: textfield;
+    }
+    // ... on Chrome, Safari, Edge, Opera
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+    // XML input element
+    & + textarea {
+        font-family: var(--font-monospace) !important;
+        font-size: 0.8125rem;
+        background-color: var(--color-header-background) !important;
+        color: var(--color-text-light);
+
+        &:not(.visible) {
+            position: absolute;
+            top: 0;
+            width: 50px;
+            z-index: -1;
+            visibility: hidden;
+        }
+
+        &.visible {
+            display: block;
+            border-top-width: 0;
+            border-top-right-radius: 0;
+            border-top-left-radius: 0;
+            outline-offset: -2px;
+            resize: vertical;
+
+            &:hover {
+                box-shadow: none;
+            }
+        }
+    }
+
+    &:has(+textarea.visible) > div.item:last-child {
+        & > *:first-child {
+            border-bottom-left-radius: 0;
+        }
+
+        & > *:last-child {
+            border-bottom-right-radius: 0;
+        }
+    }
+    // Hidden cells and inputs
+    div.item .hidden {
+        position: absolute;
+        z-index: -1;
+    }
+}
+// Fullscreen
+div.xml-editor-fullscreen {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: white;
+    z-index: 10;
+    overflow: auto;
+    padding: 0;
+    margin: 0;
+    
+    div.data.xml-editor {
+        div.item > * {
+            border-radius: 0 !important;
+        }
+    }
+}
+html.xml-editor-fullscreen, html.xml-editor-fullscreen body {
+    overflow-y: hidden;
+    height: 100vh;
+    height: 100dvh;
+}

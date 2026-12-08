@@ -1,0 +1,322 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="robots" content="noindex" />
+    <title>JM Admin - Component: Form validation</title>
+    <link href="../../dist/css/theme.v2.0.min.css" rel="stylesheet" />
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="mask-icon" href="../images/logo.svg" color="#000000">
+    <!-- Component: Tooltip -->
+    <link rel="stylesheet" href="../../dist/css/components/tooltip.v1.1.min.css" />
+    <!-- Component: Advanced input box -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js@10.2.0/public/assets/styles/choices.min.css" />
+    <link rel="stylesheet" href="../../dist/css/components/choices.v1.1.min.css" />
+    <!-- Syntax highlighting: Prism -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" />
+</head>
+<body>
+
+    <!-- Component: Side navigation -->
+    <input type="checkbox" id="side-navigation" onkeydown="if (event.keyCode == 13) this.click();" />
+    <nav>
+        <label for="side-navigation" role="button" class="icon-clear"></label>
+        <a class="icon-visibility current" href="../index.html">Documentation</a>
+        <hr />
+        <h5>GitHub</h5>
+        <a class="icon-launch" href="https://github.com/JohnModig/JM-Admin.Template">Repository</a>
+        <a class="icon-shield" href="https://github.com/JohnModig/">The creator</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <!-- Component: Side navigation (trigger button) -->
+            <label for="side-navigation" role="button" class="icon-menu"></label>
+
+            <a href="../index.html" class="image">
+                <img alt="Logotype"
+                     src="../images/logo.svg"
+                     style="height: 2rem;" />
+            </a>
+        </div>
+        <div>
+            <!-- Breadcrumbs -->
+            <a href="../index.html">JM Admin</a>
+            <span>/</span>
+            <a href="index.html">Components</a>
+            <span>/</span>
+            <a href="">Form validation</a>
+        </div>
+        <div>
+            <a href="" class="image">
+                <img alt="User" class="round"
+                     src="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32"
+                     srcset="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32 1x,
+                            https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=64 2x">
+            </a>
+        </div>
+        <!-- Component: Horizontal tabs -->
+        <div class="horizontal-tabs">
+            <nav>
+                <details>
+                    <summary class="icon-lightbulb">Example pages</summary>
+                    <nav>
+                        <a href="../example-pages/data.html">Data</a>
+                        <a href="../example-pages/login.html">Login</a>
+                        <a href="../example-pages/cards.html">Cards</a>
+                        <a href="../example-pages/headlines.html">Headlines</a>
+                    </nav>
+                </details>
+                <a href="index.html" class="icon-bookmark current">Components</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template/releases/latest" class="icon-download">Download</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template" class="icon-code">Source code</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+    <main class="navigation-content">
+        <aside>
+            <nav>
+
+                <a class="icon-help" href="index.html">Overview</a>
+
+                <hr />
+
+                <details>
+                    <summary><h5>Layout</h5></summary>
+                    <a class="icon-bookmark" href="layout.html">Main layout</a>
+                    <a class="icon-bookmark" href="align.html">Align</a>
+                    <a class="icon-bookmark" href="breakpoints.html">Breakpoints</a>
+                    <a class="icon-bookmark" href="flex-grid.html">Flex grid</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Typing and formatting</h5></summary>
+                    <a class="icon-bookmark" href="typography.html">Typography</a>
+                    <a class="icon-bookmark" href="icons.html">Icons</a>
+                    <a class="icon-bookmark" href="badge.html">Badge</a>
+                    <a class="icon-bookmark" href="tag.html">Tag</a>
+                    <a class="icon-bookmark" href="alert.html">Alert</a>
+                    <a class="icon-bookmark" href="loader.html">Loader</a>
+                    <a class="icon-bookmark" href="tooltip.html">Tooltip</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Containers</h5></summary>
+                    <a class="icon-bookmark" href="content-section.html">Content section</a>
+                    <a class="icon-bookmark" href="details.html">Details</a>
+                    <a class="icon-bookmark" href="dialog.html">Dialog</a>
+                    <a class="icon-bookmark" href="slider.html">Slider</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Data presentation</h5></summary>
+                    <a class="icon-bookmark" href="data-table.html">Data table</a>
+                    <a class="icon-bookmark" href="data-table-bulk-actions.html">Data table bulk actions</a>
+                    <a class="icon-bookmark" href="data-table-bulk-details.html">Data table bulk details</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Navigation</h5></summary>
+                    <a class="icon-bookmark" href="top-header.html">Top header</a>
+                    <a class="icon-bookmark" href="side-navigation.html">Side navigation</a>
+                    <a class="icon-bookmark" href="horizontal-tabs.html">Horizontal tabs</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form labels</h5></summary>
+                    <a class="icon-bookmark" href="vertical-labels.html">Vertical labels</a>
+                    <a class="icon-bookmark" href="horizontal-labels.html">Horizontal labels</a>
+                    <a class="icon-bookmark" href="overlay-labels.html">Overlay labels</a>
+                    <hr />
+                </details>
+
+                <details open>
+                    <summary><h5>Form feedback</h5></summary>
+                    <a class="icon-bookmark current" href="validation.html">Validation</a>
+                    <a class="icon-bookmark" href="change.html">Change</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements</h5></summary>
+                    <a class="icon-bookmark" href="form.html">Basic form elements</a>
+                    <a class="icon-bookmark" href="extended-textareas.html">Extended textareas</a>
+                    <a class="icon-bookmark" href="number-textbox.html">Number textbox</a>
+                    <a class="icon-bookmark" href="advanced-input-box.html">Advanced input box</a>
+                    <a class="icon-bookmark" href="datetime-range.html">DateTime range</a>
+                    <a class="icon-bookmark" href="media-editor.html">Media editor</a>
+                    <a class="icon-bookmark" href="xml-editor.html">XML editor</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements for API</h5></summary>
+                    <a class="icon-bookmark" href="lookup-editor.html">Lookup editor</a>
+					<a class="icon-bookmark" href="calendar-selector.html">Calendar selector</a>
+                </details>
+            </nav>
+        </aside>
+        <article>
+            <h2>Form validation</h2>
+            <p>
+                Styles and script for validation of form elements. Forms should always be validated server side. This components add client side validation (via javascript) for an enhanced user experience.
+            </p>
+
+            <section class="content">
+                <header clas700s="align header"><h5 class="icon-info">Features</h5><h5><sup class="alert info" tabindex="0" data-tooltip="The style for this component is included in the theme stylesheet. The functionality is implemented via a separate script file." data-tooltip-options="wrap right">Style included</sup></h5></header>
+                <ul>
+                    <li>Supported server side validation: <a href="https://msdn.microsoft.com/en-us/library/system.componentmodel.dataannotations(v=vs.110).aspx">.NET DataAnnotation</a> attributes <code class="language-csharp">[Required]</code> and <code class="language-csharp">[RegularExpression]</code>.</li>
+                    <li>Supported form elements: <code class="language-html">&lt;input&gt;</code>, <code class="language-html">&lt;textarea&gt;</code> and <code class="language-html">&lt;select&gt;</code>.</li>
+                    <li>Supports <a href="advanced-input-box.html">advanced input box</a> component.</li>
+                </ul>
+            </section>
+            <section class="content">
+                <header class="align header"><h5 class="icon-check">Implementation</h5><h5><sup tabindex="0" data-tooltip="Version" data-tooltip-options="right">v1.0</sup></h5></header>
+                <ul>
+                    <li>Include the compiled javascript file in the Html: <code class="language-html">&lt;script src=&quot;/javascript/validation.v1.0.min.js&quot;&gt;&lt;/script&gt;</code></li>
+                    <li>Use .NET method or assign the attributes manually to the Html elements.</li>
+                </ul>
+            </section>
+
+            <h3>Examples</h3>
+
+            <!-- JavaScript alert -->
+            <noscript><section class="content alert warning"><header><h5 class="icon-warning">JavaScript is disabled</h5></header><p>Enable JavaScript to see this component.</p></section><div></div></noscript>
+            
+            <p class="comment icon-info">View source for Html code.</p>
+            <hr />
+            <p>
+                Text input <code class="language-csharp">[Required]</code>:
+            </p>
+            <p>
+                <input type="text" id="inputValidationTest1" name="inputValidationTest1" data-val="true" data-val-required="This field is required." />
+                <span class="field-validation-valid" data-valmsg-for="inputValidationTest1" data-valmsg-replace="true"></span>
+            </p>
+            <p>
+                Text input <code class="language-csharp">[Required]</code> with inline positioned validation message:
+            </p>
+            <p class="validation-inline">
+                <input type="text" id="inputValidationTest6" name="inputValidationTest6" data-val="true" data-val-required="This field is required." />
+                <span class="field-validation-valid" data-valmsg-for="inputValidationTest6" data-valmsg-replace="true"></span>
+            </p>
+            <p>
+                Text input with icon label <code class="language-csharp">[Required]</code>:
+            </p>
+            <p>
+                <label class="icon-mail"><input type="text" id="inputValidationTest5" name="inputValidationTest5" data-val="true" data-val-required="This field is required." /></label>
+                <span class="field-validation-valid" data-valmsg-for="inputValidationTest5" data-valmsg-replace="true"></span>
+            </p>
+            <p>
+                Select <code class="language-csharp">[Required]</code>:
+            </p>
+            <p>
+                <select id="inputValidationTest2" name="inputValidationTest2" data-val="true" data-val-required="This field is required."><option value="">(none)</option><option>Option 1</option><option>Option 2</option><option>Option 3</option></select>
+                <span class="field-validation-valid" data-valmsg-for="inputValidationTest2" data-valmsg-replace="true"></span>
+            </p>
+            <p>
+                Textarea <code class="language-csharp">[Required]</code>:
+            </p>
+            <p>
+                <textarea cols="40" rows="4" id="inputValidationTest4" name="inputValidationTest4" data-val="true" data-val-required="This field is required."></textarea>
+                <span class="field-validation-valid" data-valmsg-for="inputValidationTest4" data-valmsg-replace="true"></span>
+            </p>
+            <p>
+                Text input <code class="language-csharp">[Required]</code> <code class="language-csharp">[RegularExpression]</code>:
+            </p>
+            <p>
+                <label class="icon-mail"><input type="text" id="inputValidationTest3" name="inputValidationTest3" data-val-regex="Use a valid email address." data-val-regex-pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}$" data-val-required="This field is required." value="test@test" /></label>
+                <span class="field-validation-valid" data-valmsg-for="inputValidationTest3" data-valmsg-replace="true"></span>
+            </p>
+            <p>
+                Tag list <code class="language-csharp">[Required]</code> <a class="small" href="advanced-input-box.html" title="Advanced input box component">(advanced input box)</a>:
+            </p>
+            <p>
+                <label class="icon-sell">
+                    <input id="advancedInputBox1" name="advancedInputBox1" type="text" data-val="true" data-val-required="This field is required." />
+                </label>
+                <span class="field-validation-valid" data-valmsg-for="advancedInputBox1" data-valmsg-replace="true"></span>
+            </p>
+            <p>
+                Multiple select <a class="small" href="advanced-input-box.html" title="Advanced input box component">(advanced input box)</a>:
+            </p>
+            <p>
+                <label class="icon-filter_list">
+                    <select id="advancedInputBox2" name="advancedInputBox2" data-val="true" data-val-required="This field is required." multiple><option>Option 1</option><option>Option 2</option><option>Option 3</option><option>Option 4</option></select>
+                </label>
+                <span class="field-validation-valid" data-valmsg-for="advancedInputBox2" data-valmsg-replace="true"></span>
+            </p>
+            <hr />
+            <h5>Required <sup>.NET</sup></h5>
+            <p>Model <span class="small">(C#)</span>:</p>
+            <code class="language-csharp">[Required(ErrorMessage = "This field is required.")]
+public String Field { get; set; }</code>
+            <p>View <span class="small">(Razor)</span>:</p>
+            <code class="language-cshtml">@Html.TextBoxFor(m => m.Field)
+@Html.ValidationMessageFor(m => m.Field)</code>
+            <hr />
+            <h5>Regular expression <sup>.NET</sup></h5>
+            <p>Model <span class="small">(C#)</span>:</p>
+            <code class="language-csharp">[RegularExpression(@"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,4}$", ErrorMessage = "Use a valid email address.")]
+public String Email { get; set; }</code>
+            <p>View <span class="small">(Razor)</span>:</p>
+            <code class="language-cshtml">@Html.TextBoxFor(m => m.Email)
+@Html.ValidationMessageFor(m => m.Email)</code>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="../index.html" class="image">
+            <img alt="Logotype"
+                 src="../images/logo.svg"
+                 style="height: 1.25rem; opacity: 0.6;" />
+            JM Admin
+        </a>
+        <span>Copyright &copy; 2026 <a href="https://github.com/JohnModig/">John Modig</a></span>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>
+    </footer>
+
+    <!--Component: Advanced input box -->
+    <script src="https://cdn.jsdelivr.net/npm/choices.js@10.2.0/public/assets/scripts/choices.min.js"></script>
+    <script>
+        const advancedInputBox1 = new Choices('#advancedInputBox1', {
+            duplicateItemsAllowed: false,
+            removeItemButton: true
+        });
+        const advancedInputBox2 = new Choices('#advancedInputBox2', {
+            removeItemButton: true
+        });
+    </script>
+
+    <!-- Component: Validation -->
+    <script src="../../dist/javascript/validation.v1.0.min.js"></script>
+    <script>
+        window.addEventListener("load", (event) => {
+            let els = document.querySelectorAll(validation.settings.elementsSelector);
+            for (var el of els) {
+                validation.elements.validate(el);
+            }
+        });
+    </script>
+
+    <!--Component: Horizontal tabs -->
+    <script src="../../dist/javascript/horizontal-tabs.v1.0.min.js"></script>
+
+    <!-- Syntax highlighting: Prism -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <!-- Syntax highlighting: Prism autoloader -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+
+</body>
+</html>

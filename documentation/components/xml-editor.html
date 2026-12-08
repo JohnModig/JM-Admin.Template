@@ -1,0 +1,944 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="robots" content="noindex" />
+    <title>JM Admin - Component: XML editor</title>
+    <link href="../../dist/css/theme.v2.0.min.css" rel="stylesheet" />
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="mask-icon" href="../images/logo.svg" color="#000000">
+    <!-- Component: XML editor -->
+    <link href="../../dist/css/components/xml-editor.v1.1.min.css" rel="stylesheet" />
+    <!-- Style for examples -->
+    <style>
+        /* Example: Text formatting */
+        textarea[data-format="highlight"] {
+            font-weight: 500;
+            color: var(--color-info);
+        }
+        textarea[data-format="delete"] {
+            color: var(--color-error);
+            text-decoration: line-through;
+        }
+    </style>
+    <!-- Component: Dialog -->
+    <link href="../../dist/css/components/dialog.v1.0.min.css" rel="stylesheet" />
+    <!-- Component: Tooltip -->
+    <link rel="stylesheet" href="../../dist/css/components/tooltip.v1.0.min.css" />
+    <!-- Syntax highlighting: Prism -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" />
+</head>
+<body>
+
+    <!-- Component: Side navigation -->
+    <input type="checkbox" id="side-navigation" onkeydown="if (event.keyCode == 13) this.click();" />
+    <nav>
+        <label for="side-navigation" role="button" class="icon-clear"></label>
+        <a class="icon-visibility current" href="../index.html">Documentation</a>
+        <hr />
+        <h5>GitHub</h5>
+        <a class="icon-launch" href="https://github.com/JohnModig/JM-Admin.Template">Repository</a>
+        <a class="icon-shield" href="https://github.com/JohnModig/">The creator</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <!-- Component: Side navigation (trigger button) -->
+            <label for="side-navigation" role="button" class="icon-menu"></label>
+
+            <a href="../index.html" class="image">
+                <img alt="Logotype"
+                     src="../images/logo.svg"
+                     style="height: 2rem;" />
+            </a>
+        </div>
+        <div>
+            <!-- Breadcrumbs -->
+            <a href="../index.html">JM Admin</a>
+            <span>/</span>
+            <a href="index.html">Components</a>
+            <span>/</span>
+            <a href="">XML editor</a>
+        </div>
+        <div>
+            <a href="" class="image">
+                <img alt="User" class="round"
+                     src="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32"
+                     srcset="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32 1x,
+                            https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=64 2x">
+            </a>
+        </div>
+        <!-- Component: Horizontal tabs -->
+        <div class="horizontal-tabs">
+            <nav>
+                <details>
+                    <summary class="icon-lightbulb">Example pages</summary>
+                    <nav>
+                        <a href="../example-pages/data.html">Data</a>
+                        <a href="../example-pages/login.html">Login</a>
+                        <a href="../example-pages/cards.html">Cards</a>
+                        <a href="../example-pages/headlines.html">Headlines</a>
+                    </nav>
+                </details>
+                <a href="index.html" class="icon-bookmark current">Components</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template/releases/latest" class="icon-download">Download</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template" class="icon-code">Source code</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+    <main class="navigation-content">
+        <aside>
+            <nav>
+
+                <a class="icon-help" href="index.html">Overview</a>
+
+                <hr />
+
+                <details>
+                    <summary><h5>Layout</h5></summary>
+                    <a class="icon-bookmark" href="layout.html">Main layout</a>
+                    <a class="icon-bookmark" href="align.html">Align</a>
+                    <a class="icon-bookmark" href="breakpoints.html">Breakpoints</a>
+                    <a class="icon-bookmark" href="flex-grid.html">Flex grid</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Typing and formatting</h5></summary>
+                    <a class="icon-bookmark" href="typography.html">Typography</a>
+                    <a class="icon-bookmark" href="icons.html">Icons</a>
+                    <a class="icon-bookmark" href="badge.html">Badge</a>
+                    <a class="icon-bookmark" href="tag.html">Tag</a>
+                    <a class="icon-bookmark" href="alert.html">Alert</a>
+                    <a class="icon-bookmark" href="loader.html">Loader</a>
+                    <a class="icon-bookmark" href="tooltip.html">Tooltip</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Containers</h5></summary>
+                    <a class="icon-bookmark" href="content-section.html">Content section</a>
+                    <a class="icon-bookmark" href="details.html">Details</a>
+                    <a class="icon-bookmark" href="dialog.html">Dialog</a>
+                    <a class="icon-bookmark" href="slider.html">Slider</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Data presentation</h5></summary>
+                    <a class="icon-bookmark" href="data-table.html">Data table</a>
+                    <a class="icon-bookmark" href="data-table-bulk-actions.html">Data table bulk actions</a>
+                    <a class="icon-bookmark" href="data-table-bulk-details.html">Data table bulk details</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Navigation</h5></summary>
+                    <a class="icon-bookmark" href="top-header.html">Top header</a>
+                    <a class="icon-bookmark" href="side-navigation.html">Side navigation</a>
+                    <a class="icon-bookmark" href="horizontal-tabs.html">Horizontal tabs</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form labels</h5></summary>
+                    <a class="icon-bookmark" href="vertical-labels.html">Vertical labels</a>
+                    <a class="icon-bookmark" href="horizontal-labels.html">Horizontal labels</a>
+                    <a class="icon-bookmark" href="overlay-labels.html">Overlay labels</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form feedback</h5></summary>
+                    <a class="icon-bookmark" href="validation.html">Validation</a>
+                    <a class="icon-bookmark" href="change.html">Change</a>
+                    <hr />
+                </details>
+
+                <details open>
+                    <summary><h5>Form elements</h5></summary>
+                    <a class="icon-bookmark" href="form.html">Basic form elements</a>
+                    <a class="icon-bookmark" href="extended-textareas.html">Extended textareas</a>
+                    <a class="icon-bookmark" href="number-textbox.html">Number textbox</a>
+                    <a class="icon-bookmark" href="advanced-input-box.html">Advanced input box</a>
+                    <a class="icon-bookmark" href="datetime-range.html">DateTime range</a>
+                    <a class="icon-bookmark" href="media-editor.html">Media editor</a>
+                    <a class="icon-bookmark current" href="xml-editor.html">XML editor</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements for API</h5></summary>
+                    <a class="icon-bookmark" href="lookup-editor.html">Lookup editor</a>
+					<a class="icon-bookmark" href="calendar-selector.html">Calendar selector</a>
+                </details>
+            </nav>
+        </aside>
+        <article>
+            <h2>XML editor</h2>
+            <p>
+                Enchanced user interface for XML code. Handles formatting and converting.
+            </p>
+            <hr />
+            <p class="small icon-lightbulb"><a href="https://en.wikipedia.org/wiki/XML" target="_blank" title="Wikipedia">XML (Extensible Markup Language)</a> is a markup language and file format for storing, transmitting, and reconstructing data. Many relational databases (<a href="https://learn.microsoft.com/en-us/sql/relational-databases/xml/xml-schema-collections-sql-server" target="_blank">SQL Server</a>, <a href="https://www.postgresql.org/docs/current/datatype-xml.html" target="_blank">Postgre SQL</a>, <a href="http://docs.oracle.com/cd/B19306_01/appdev.102/b14259/xdb05sto.htm" target="_blank">Oracle</a> and <a href="https://en.wikipedia.org/wiki/XML_database" target="_blank">others</a>) supports XML as a native data type, with querying methods.</p>
+            <p class="small">
+                This editor lets you edit the XML through a visual interface, while still giving you the option to edit the code manually (if needed).
+            </p>
+            <section class="content">
+                <header class="align header"><h5 class="icon-info">Features</h5><h5><sup class="alert info" tabindex="0" data-tooltip="This component is optional and implemented via separate files." data-tooltip-options="wrap right">Optional</sup></h5></header>
+                <ul>
+                    <li>Generates a user interface for XML code.</li>
+                    <li>
+                        <p class="half-margin-bottom">Can be used to create a UI for the following input elements:</p>
+                        <p class="half-margin-bottom"><code class="language-html">&lt;textarea&gt;</code> <span class="small icon-edit">Xml can be viewed and edited</span></p>
+                        <p><code class="language-html">&lt;input type=&quot;hidden&quot;&gt;</code> <span class="small icon-do_not_disturb_on">Xml can not be viewed or edited</span></p>
+                    </li>
+                    <li>Supports text formatting via context menues (generated) or via <a href="https://en.wikipedia.org/wiki/Markdown" target="_blank" title="Wikipedia">markdown</a> inspired input.</li>
+                    <li>Advanced keyboard navigation: Navigate via <code>Arrow</code> keys and <code>Enter</code> key, create new rows at current position via <code>Ctrl + Enter</code> and more.</li>
+                    <li>Re-order nodes via drag-and-drop.</li>
+                    <li>Configure saving order of nodes (for xml).</li>
+                    <li>Configure number of decimals for numeric properties.</li>
+                    <li>Configure required for numeric properties (0 instead of empty).</li>
+                    <li>Configure toggeable hidden input elements.</li>
+                    <li>Creates help text and dialog.</li>
+                    <li>Append html content to help dialog.</li>
+                    <li>Supports <a href="dialog.html">dialog</a> component.</li>
+                    <li>Supports <a href="change.html">change</a> component.</li>
+                    <li>
+                        <p class="half-margin-bottom">Supported callback functions:</p>
+                        <p class="small half-margin-bottom">Load (<code class="language-javascript">onLoad</code>)</p>
+                        <p class="small half-margin-bottom">Change (<code class="language-javascript">onChange</code>)</p>
+                        <p class="small">Delete row (<code class="language-javascript">onDeleteRow</code>)</p>
+                    </li>
+                    <li>Fullscreen view function.</li>
+                    <li>Create layout with merge cells.</li>
+                    <li>Create data table with key column.</li>
+                    <li>Style input elements with css classes.</li>
+                </ul>
+            </section>
+            <section class="content">
+                <header class="align header"><h5 class="icon-check">Implementation</h5><h5><sup tabindex="0" data-tooltip="Version" data-tooltip-options="right">v1.1</sup></h5></header>
+                <ul>
+                    <li>Include the compiled css file in the Html: <code class="language-html">&lt;link href=&quot;/css/components/xml-editor.v1.1.min.css&quot; rel=&quot;stylesheet&quot; /&gt;</code></li>
+                    <li>Include the compiled javascript file in the Html: <code class="language-html">&lt;script src=&quot;/javascript/xml-editor.v1.1.min.js&quot;&gt;&lt;/script&gt;</code></li>
+                </ul>
+                <hr />
+                <h5>Basic</h5>
+                <p>Create a <code class="language-javascript">xmlEditor</code> object with default configuration:</p>
+                <p><code class="language-javascript">const myXmlEditor = new xmlEditor({
+    input: '#myCode',
+    nodes: {
+        root: 'contacts',
+        items: {
+            name: 'person',
+            properties: [
+                {
+                    node: 'name',
+                    type: 'text'
+                }
+            ]
+        }
+    }
+});</code></p>
+                <h5>Advanced</h5>
+                <p>Create a <code class="language-javascript">xmlEditor</code> object with detailed configuration:</p>
+                <p><code class="language-javascript">const myXmlEditor = new xmlEditor({
+    input: document.getElementById('myCode'),
+    title: 'Contacts',
+    text: 'sv',
+    help: '&lt;details&gt;&lt;summary&gt;&lt;h4&gt;Additional help text&lt;/h4&gt;&lt;/summary&gt;&lt;p&gt;Text&lt;/p&gt;&lt;/details&gt;',
+    nodes: {
+        root: 'contacts',
+        items: {
+            name: 'person',
+            properties: [
+                {
+                    node: 'name',
+                    type: 'text',
+                    label: 'Name',
+                    placeholder: 'First and last name',
+                    format: {
+                        options: [
+                            {
+                                text: 'Heading 1',
+                                value: 'h1',
+                                markdown: '#'
+                            },
+                            {
+                                text: 'Heading 2',
+                                value: 'h2',
+                                markdown: '##'
+                            }
+                        ]
+                    }
+                },
+                {
+                    node: 'id',
+                    type: 'number',
+                    label: 'ID',
+                    decimals: 0,
+                    required: true,
+                    order: 2,
+                    key: true,
+                    class: 'small'
+                },
+                {
+                    node: 'type',
+                    type: 'select',
+                    label: 'Type',
+                    class: ['small', 'light'],
+                    merged: true,
+                    options: [
+                        {
+                            text: '(not set)',
+                            value: ''
+                        },
+                        {
+                            text: 'Lead',
+                            value: '0'
+                        },
+                        {
+                            text: 'Client',
+                            value: '1'
+                        },
+                        {
+                            group: 'Internal',
+                            options: [
+                                {
+                                    text: 'Employee',
+                                    value: '2'
+                                },
+                                {
+                                    text: 'Partner',
+                                    value: '3'
+                                },
+                                {
+                                    text: 'Supplier',
+                                    value: '4'
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    onLoad: (component) => {
+        // Callback function
+    },
+    onChange: () => { 
+        // Callback function
+    },
+    onDeleteRow: () => { 
+        // Callback function
+    }
+});</code></p>
+            </section>
+
+            <h3>Examples</h3>
+
+            <!-- JavaScript alert -->
+            <noscript><section class="content alert warning"><header><h5 class="icon-warning">JavaScript is disabled</h5></header><p>Enable JavaScript to see this component.</p></section><div></div></noscript>
+
+            <p class="comment icon-info">View source for Html code.</p>
+
+            <p class="comment icon-lightbulb">Click <code>Xml</code> in the context menu to view the generated code.</p>
+
+            <hr />
+
+            <p>
+                Three nodes of different types <span class="comment">(text, number, select)</span>:
+            </p>
+
+            <section class="readability-width">
+                <textarea id="component1"><contacts><person><name><![CDATA[John Stone]]></name><id>1</id><type>0</type></person><person><name><![CDATA[Mia Wong]]></name><id>2</id><type>1</type></person><person><name><![CDATA[Kim Lee-Walsh]]></name><id>3</id></person></contacts></textarea>
+            </section>
+
+            <p>
+                Rearrange nodes <span class="comment">(ID appears first in editor, but second in xml)</span>:
+            </p>
+
+            <section class="readability-width">
+                <textarea id="component2"><contacts><person><name><![CDATA[John Stone]]></name><id>1</id><type>0</type></person><person><name><![CDATA[Mia Wong]]></name><id>2</id><type>1</type></person><person><name><![CDATA[Kim Lee-Walsh]]></name><id>3</id></person></contacts></textarea>
+            </section>
+
+            <p>
+                Merged cells <span class="comment">(address)</span>:
+            </p>
+
+            <section class="readability-width">
+                <textarea id="component3"><group><person><name><![CDATA[John Stone]]></name><id>1</id><street><![CDATA[23 Business Lane]]></street><city><![CDATA[New York, USA]]></city></person><person><name><![CDATA[Mia Wong]]></name><id>2</id><street><![CDATA[11 Main Street]]></street><city><![CDATA[London, UK]]></city></person><person><name><![CDATA[Kim Lee-Walsh]]></name><id>3</id></person></group></textarea>
+            </section>
+
+            <p>
+                Text formatting <span class="comment">(name)</span>:
+            </p>
+
+            <section class="readability-width">
+                <textarea id="component4"><contacts><person><name format="delete"><![CDATA[John Stone]]></name><id>1</id><type>0</type></person><person><name><![CDATA[Mia Wong]]></name><id>2</id><type>1</type></person><person><name format="highlight"><![CDATA[Kim Lee-Walsh]]></name><id>3</id></person></contacts></textarea>
+            </section>
+
+            <p>
+                Swedish language:
+            </p>
+
+            <section class="readability-width">
+                <textarea id="component5"><contacts><person><name><![CDATA[John Stone]]></name><id>1</id><type>0</type></person><person><name><![CDATA[Mia Wong]]></name><id>2</id><type>1</type></person><person><name><![CDATA[Kim Lee-Walsh]]></name><id>3</id></person></contacts></textarea>
+            </section>
+
+            <p>
+                Additional help text:
+            </p>
+
+            <section class="readability-width">
+                <textarea id="component6"><contacts><person><name><![CDATA[John Stone]]></name><id>1</id><type>0</type></person><person><name><![CDATA[Mia Wong]]></name><id>2</id><type>1</type></person><person><name><![CDATA[Kim Lee-Walsh]]></name><id>3</id></person></contacts></textarea>
+            </section>
+
+            <p>
+                Callback functions <span class="comment">(summary text below data table)</span>:
+            </p>
+
+            <section class="readability-width">
+                <textarea id="component7"><contacts><person><name format="delete"><![CDATA[John Stone]]></name><id>1</id><type>0</type></person><person><name><![CDATA[Mia Wong]]></name><id>2</id><type>1</type></person><person><name format="highlight"><![CDATA[Kim Lee-Walsh]]></name><id>3</id></person></contacts></textarea>
+            </section>
+            
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="../index.html" class="image">
+            <img alt="Logotype"
+                 src="../images/logo.svg"
+                 style="height: 1.25rem; opacity: 0.6;" />
+            JM Admin
+        </a>
+        <span>Copyright &copy; 2026 <a href="https://github.com/JohnModig/">John Modig</a></span>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>
+    </footer>
+
+    <!--Component: Dialog -->
+    <script src="../../dist/javascript/dialog.v1.0.min.js"></script>
+
+    <!--Component: XML editor -->
+    <script src="../../dist/javascript/xml-editor.v1.1.min.js"></script>
+    <!-- Examples -->
+    <script>
+        // Example: Three nodes of different types
+        const component1 = new xmlEditor({
+            input: '#component1',
+            title: 'Contacts',
+            nodes: {
+                root: 'contacts',
+                items: {
+                    name: 'person',
+                    properties: [
+                        {
+                            node: 'name',
+                            type: 'text',
+                            label: 'Name'
+                        },
+                        {
+                            node: 'id',
+                            type: 'number',
+                            label: 'ID',
+                            decimals: 0
+                        },
+                        {
+                            node: 'type',
+                            type: 'select',
+                            label: 'Type',
+                            class: 'small',
+                            options: [
+                                {
+                                    text: '(not set)',
+                                    value: ''
+                                },
+                                {
+                                    text: 'Lead',
+                                    value: '0'
+                                },
+                                {
+                                    text: 'Client',
+                                    value: '1'
+                                },
+                                {
+                                    group: 'Internal',
+                                    options: [
+                                        {
+                                            text: 'Employee',
+                                            value: '2'
+                                        },
+                                        {
+                                            text: 'Partner',
+                                            value: '3'
+                                        },
+                                        {
+                                            text: 'Supplier',
+                                            value: '4'
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        });
+
+        // Example: Rearrange nodes
+        const component2 = new xmlEditor({
+            input: '#component2',
+            title: 'Contacts',
+            nodes: {
+                root: 'contacts',
+                items: {
+                    name: 'person',
+                    properties: [
+                        {
+                            node: 'id',
+                            type: 'number',
+                            label: 'ID',
+                            decimals: 0,
+                            order: 1
+                        },
+                        {
+                            node: 'name',
+                            type: 'text',
+                            label: 'Name',
+                            key: true
+                        },
+                        {
+                            node: 'type',
+                            type: 'select',
+                            label: 'Type',
+                            class: 'small',
+                            options: [
+                                {
+                                    text: '(not set)',
+                                    value: ''
+                                },
+                                {
+                                    text: 'Lead',
+                                    value: '0'
+                                },
+                                {
+                                    text: 'Client',
+                                    value: '1'
+                                },
+                                {
+                                    group: 'Internal',
+                                    options: [
+                                        {
+                                            text: 'Employee',
+                                            value: '2'
+                                        },
+                                        {
+                                            text: 'Partner',
+                                            value: '3'
+                                        },
+                                        {
+                                            text: 'Supplier',
+                                            value: '4'
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        });
+
+        // Example: Merged cells
+        const component3 = new xmlEditor({
+            input: '#component3',
+            title: 'Contacts',
+            nodes: {
+                root: 'contacts',
+                items: {
+                    name: 'person',
+                    properties: [
+                        {
+                            node: 'id',
+                            type: 'number',
+                            label: 'ID',
+                            decimals: 0,
+                            order: 1
+                        },
+                        {
+                            node: 'name',
+                            type: 'text',
+                            label: 'Name',
+                            placeholder: 'Name'
+                        },
+                        {
+                            node: 'street',
+                            type: 'text',
+                            label: 'Address',
+                            class: 'small',
+                            placeholder: 'Street',
+                            key: true
+                        },
+                        {
+                            node: 'city',
+                            type: 'text',
+                            class: ['small', 'light'],
+                            placeholder: 'City, Country',
+                            merge: true
+                        }
+                    ]
+                }
+            }
+        });
+
+        // Example: Text formatting
+        const component4 = new xmlEditor({
+            input: '#component4',
+            title: 'Contacts',
+            nodes: {
+                root: 'contacts',
+                items: {
+                    name: 'person',
+                    properties: [
+                        {
+                            node: 'name',
+                            type: 'text',
+                            label: 'Name',
+                            format: {
+                                options: [
+                                    {
+                                        text: 'Highlight',
+                                        value: 'highlight',
+                                        markdown: '#'
+                                    },
+                                    {
+                                        text: 'Mark for deletion',
+                                        value: 'delete',
+                                        markdown: '-'
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            node: 'id',
+                            type: 'number',
+                            label: 'ID',
+                            decimals: 0
+                        },
+                        {
+                            node: 'type',
+                            type: 'select',
+                            label: 'Type',
+                            class: 'small',
+                            options: [
+                                {
+                                    text: '(not set)',
+                                    value: ''
+                                },
+                                {
+                                    text: 'Lead',
+                                    value: '0'
+                                },
+                                {
+                                    text: 'Client',
+                                    value: '1'
+                                },
+                                {
+                                    group: 'Internal',
+                                    options: [
+                                        {
+                                            text: 'Employee',
+                                            value: '2'
+                                        },
+                                        {
+                                            text: 'Partner',
+                                            value: '3'
+                                        },
+                                        {
+                                            text: 'Supplier',
+                                            value: '4'
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        });
+
+        // Example: Swedish language
+        const component5 = new xmlEditor({
+            input: '#component5',
+            title: 'Kontakter',
+            text: 'sv',
+            nodes: {
+                root: 'contacts',
+                items: {
+                    name: 'person',
+                    properties: [
+                        {
+                            node: 'name',
+                            type: 'text',
+                            label: 'Namn',
+                            format: {
+                                options: [
+                                    {
+                                        text: 'Fet blå stil',
+                                        value: 'highlight',
+                                        markdown: '#'
+                                    },
+                                    {
+                                        text: 'Markera för radering',
+                                        value: 'delete',
+                                        markdown: '-'
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            node: 'id',
+                            type: 'number',
+                            label: 'ID',
+                            decimals: 0
+                        },
+                        {
+                            node: 'type',
+                            type: 'select',
+                            label: 'Typ',
+                            class: 'small',
+                            options: [
+                                {
+                                    text: '(oklart)',
+                                    value: ''
+                                },
+                                {
+                                    text: 'Prospekt',
+                                    value: '0'
+                                },
+                                {
+                                    text: 'Kund',
+                                    value: '1'
+                                },
+                                {
+                                    group: 'Internt',
+                                    options: [
+                                        {
+                                            text: 'Medarbetare',
+                                            value: '2'
+                                        },
+                                        {
+                                            text: 'Delägare',
+                                            value: '3'
+                                        },
+                                        {
+                                            text: 'Leverantör',
+                                            value: '4'
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        });
+
+        // Example: Additional help text
+        const component6 = new xmlEditor({
+            input: '#component6',
+            title: 'Contacts',
+            help: '<details><summary><h4>Additional help text</h4></summary><p>This text is added via the configuration. View the source code of the example to see how.</p></details>',
+            nodes: {
+                root: 'contacts',
+                items: {
+                    name: 'person',
+                    properties: [
+                        {
+                            node: 'name',
+                            type: 'text',
+                            label: 'Name',
+                            format: {
+                                options: [
+                                    {
+                                        text: 'Highlight',
+                                        value: 'highlight',
+                                        markdown: '#'
+                                    },
+                                    {
+                                        text: 'Mark for deletion',
+                                        value: 'delete',
+                                        markdown: '-'
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            node: 'id',
+                            type: 'number',
+                            label: 'ID',
+                            decimals: 0
+                        },
+                        {
+                            node: 'type',
+                            type: 'select',
+                            label: 'Type',
+                            class: 'small',
+                            options: [
+                                {
+                                    text: '(not set)',
+                                    value: ''
+                                },
+                                {
+                                    text: 'Lead',
+                                    value: '0'
+                                },
+                                {
+                                    text: 'Client',
+                                    value: '1'
+                                },
+                                {
+                                    group: 'Internal',
+                                    options: [
+                                        {
+                                            text: 'Employee',
+                                            value: '2'
+                                        },
+                                        {
+                                            text: 'Partner',
+                                            value: '3'
+                                        },
+                                        {
+                                            text: 'Supplier',
+                                            value: '4'
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            }
+        });
+
+        // Example: Callback functions
+        const component7 = new xmlEditor({
+            input: '#component7',
+            title: 'Contacts',
+            nodes: {
+                root: 'contacts',
+                items: {
+                    name: 'person',
+                    properties: [
+                        {
+                            node: 'name',
+                            type: 'text',
+                            label: 'Name',
+                            format: {
+                                options: [
+                                    {
+                                        text: 'Highlight',
+                                        value: 'highlight',
+                                        markdown: '#'
+                                    },
+                                    {
+                                        text: 'Mark for deletion',
+                                        value: 'delete',
+                                        markdown: '-'
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            node: 'id',
+                            type: 'number',
+                            label: 'ID',
+                            decimals: 0
+                        },
+                        {
+                            node: 'type',
+                            type: 'select',
+                            label: 'Type',
+                            class: 'small',
+                            options: [
+                                {
+                                    text: '(not set)',
+                                    value: ''
+                                },
+                                {
+                                    text: 'Lead',
+                                    value: '0'
+                                },
+                                {
+                                    text: 'Client',
+                                    value: '1'
+                                },
+                                {
+                                    group: 'Internal',
+                                    options: [
+                                        {
+                                            text: 'Employee',
+                                            value: '2'
+                                        },
+                                        {
+                                            text: 'Partner',
+                                            value: '3'
+                                        },
+                                        {
+                                            text: 'Supplier',
+                                            value: '4'
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            },
+            onLoad: (component) => {
+                component.input.parentElement.insertAdjacentHTML('afterend', `<p class="comment"></p>`);
+                countPersons(component);
+            },
+            onChange: () => { countPersons(component7) }
+        });
+        const countPersons = (component) => {
+            const count = component.UI.element.querySelectorAll('div.item:not(.headings)').length;
+            if (count < 1) {
+                component.input.parentElement.nextElementSibling.innerHTML = `<span class="icon-warning">No persons</span>`;
+            }
+            else {
+                const highlighted = component.UI.element.querySelectorAll('div.item textarea[data-format="highlight"]').length;
+                const deleted = component.UI.element.querySelectorAll('div.item textarea[data-format="delete"]').length;
+                let html = `<span class="icon-check"><strong>${count}</strong></span> person${count === 1 ? '' : 's'}`;
+                if (highlighted > 0 || deleted > 0) {
+                    html += ' (';
+                    if (highlighted > 0) {
+                        html += `${highlighted} highlighted`;
+                    }
+                    if (deleted > 0) {
+                        html += `${highlighted > 0 ? ', ' : ''}${deleted} marked for deletion`;
+                    }
+                    html += ')';
+                }
+                component.input.parentElement.nextElementSibling.innerHTML = html;
+            }
+        }
+        
+    </script>
+
+    <!-- Component: Horizontal tabs -->
+    <script src="../../dist/javascript/horizontal-tabs.v1.0.min.js"></script>
+
+    <!-- Syntax highlighting: Prism -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <!-- Syntax highlighting: Prism autoloader -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+</body>
+</html>

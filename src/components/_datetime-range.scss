@@ -1,0 +1,38 @@
+﻿/*---------------------------------------------------------------------------*\
+    
+    Datetime range editor
+
+    Optional component.
+
+    Progressive enhancement for a range of two datetime input fields.
+
+\*---------------------------------------------------------------------------*/
+
+.datetime-range {
+    // Hide elements
+    input.hidden {
+        position: absolute;
+        z-index: -1;
+        visibility: hidden;
+    }
+}
+// Component: Align shorthand
+.align.datetime-range {
+    align-items: stretch; // Position input elements and validation messages
+    & > * {
+        flex-basis: min-content; // Prevent validation messages to overflow
+    }
+
+    & > a.icon-arrow_forward {
+        align-self: flex-start; // Position arrow top top
+        padding-top: calc(var(--padding-buttons) * .8571); // Arrow padding (to fit input elements)
+    }
+
+    &:has(+section.display) {
+        margin-bottom: 0;
+    }
+
+    & + section.display > p {
+        margin: var(--padding-buttons) 0 0 .5em; // Display section margin (right margin is same as validation message)
+    }
+}

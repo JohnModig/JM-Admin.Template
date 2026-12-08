@@ -82,7 +82,7 @@ html, body {
 
         & > a, & > details {
             position: static;
-            margin: 2px 0 0 var(--padding-buttons);
+            margin: 2px 0 0 var(--padding-buttons) !important;
             vertical-align: bottom;
             scroll-snap-align: start;
 
@@ -143,7 +143,7 @@ html, body {
         // Current bottom border: A better bottom border using css contain (keep border-radius on background and more)
         @supports (contain: layout) {
             & > a, & > details {
-                margin-bottom: 2px;
+                margin-bottom: 2px !important;
             }
 
             & > a, & > details summary {

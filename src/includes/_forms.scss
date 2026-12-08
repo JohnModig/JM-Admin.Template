@@ -56,6 +56,14 @@ input, textarea, select {
     &:read-only:focus {
         background-color: var(--color-header-background);
     }
+
+    // Hidden form fields - position the elements so it's not visible, but can still be submitted
+    &.hidden {
+        position: absolute;
+        z-index: -10;
+        top: 0;
+        left: 100vw;
+    }
 }
 a.button {
     text-decoration: none;
@@ -485,6 +493,43 @@ label {
         &:has(+a[class^="icon-"]:empty, +a[class*=" icon-"]:empty) {
             padding-right: calc(var(--padding-buttons) * 2 + 1rem);
         }
+        // Loader
+        & + a.loading {
+            display: inline-flex;
+            position: absolute;
+            right: calc(var(--padding-buttons) + 1px);
+            margin: 0;
+            text-decoration: none;
+
+            &:after {
+                margin: 0;
+            }
+        }
+
+        &:has(+a.loading:empty) {
+            padding-right: calc(var(--padding-buttons) * 2 + 1em);
+        }
+    }
+    // Details "context menu"
+    &:has(> input, > textarea, > select) + details {
+        position: absolute;
+        font-size: .875rem; // Same as input
+        line-height: 1.1rem; // Same as input
+        margin: 0;
+        transform: translate(calc(-100% - var(--padding-buttons)), var(--padding-buttons));
+        z-index: 2;
+
+        & > nav {
+            right: calc(var(--padding-buttons)*-1);
+        }
+
+        & summary:empty:after {
+            content: none;
+        }
+    }
+
+    &:has(+details) > input, &:has(+details) > textarea, &:has(+details) > select {
+        padding-right: calc(var(--padding-buttons) * 2 + 1em);
     }
 
     & > textarea {
@@ -546,7 +591,7 @@ span.field-validation-error {
 }
 // Validation: Icon label (left)
 label:not([for])[class^="icon-"], label:not([for])[class*=" icon-"] {
-    &:has(> input.input-validation-error, > textarea.input-validation-error, > select.input-validation-error) {
+    &:has(input.input-validation-error, textarea.input-validation-error, select.input-validation-error) {
         &:before {
             color: transparentize($color-error, 0.2);
         }

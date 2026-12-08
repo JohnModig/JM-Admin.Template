@@ -199,3 +199,31 @@ section.content.dark {
         background-color: white !important;
     }
 }
+// Component in content section
+section.content {
+    & > header + .choices:last-child {
+        width: auto;
+        margin: calc(var(--margin-paragraph-bottom) * -1) calc(var(--padding-buttons) * -1);
+        border-top-right-radius: 0;
+        border-top-left-radius: 0;
+
+        .choices__inner {
+            border-top-right-radius: 0;
+            border-top-left-radius: 0;
+            border: none;
+        }
+
+        &.is-open {
+            border-radius: 0;
+
+            .choices__inner {
+                border-radius: 0;
+            }
+        }
+    }
+
+    &:has(> header + .choices.is-open:last-child) {
+        border-bottom-right-radius: 0;
+        border-bottom-left-radius: 0;
+    }
+}

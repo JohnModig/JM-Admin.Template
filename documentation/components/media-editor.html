@@ -1,0 +1,586 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="robots" content="noindex" />
+    <title>JM Admin - Component: Media editor</title>
+    <link href="../../dist/css/theme.v2.0.min.css" rel="stylesheet" />
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="mask-icon" href="../images/logo.svg" color="#000000">
+    <!-- Component: Media editor -->
+    <link href="../../dist/css/components/media-editor.v1.1.min.css" rel="stylesheet" />
+    <!-- Component: Dialog -->
+    <link href="../../dist/css/components/dialog.v1.0.min.css" rel="stylesheet" />
+    <!-- Component: Tooltip -->
+    <link rel="stylesheet" href="../../dist/css/components/tooltip.v1.0.min.css" />
+    <!-- Syntax highlighting: Prism -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" />
+</head>
+<body>
+
+    <!-- Component: Side navigation -->
+    <input type="checkbox" id="side-navigation" onkeydown="if (event.keyCode == 13) this.click();" />
+    <nav>
+        <label for="side-navigation" role="button" class="icon-clear"></label>
+        <a class="icon-visibility current" href="../index.html">Documentation</a>
+        <hr />
+        <h5>GitHub</h5>
+        <a class="icon-launch" href="https://github.com/JohnModig/JM-Admin.Template">Repository</a>
+        <a class="icon-shield" href="https://github.com/JohnModig/">The creator</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <!-- Component: Side navigation (trigger button) -->
+            <label for="side-navigation" role="button" class="icon-menu"></label>
+
+            <a href="../index.html" class="image">
+                <img alt="Logotype"
+                     src="../images/logo.svg"
+                     style="height: 2rem;" />
+            </a>
+        </div>
+        <div>
+            <!-- Breadcrumbs -->
+            <a href="../index.html">JM Admin</a>
+            <span>/</span>
+            <a href="index.html">Components</a>
+            <span>/</span>
+            <a href="">Media editor</a>
+        </div>
+        <div>
+            <a href="" class="image">
+                <img alt="User" class="round"
+                     src="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32"
+                     srcset="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32 1x,
+                            https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=64 2x">
+            </a>
+        </div>
+        <!-- Component: Horizontal tabs -->
+        <div class="horizontal-tabs">
+            <nav>
+                <details>
+                    <summary class="icon-lightbulb">Example pages</summary>
+                    <nav>
+                        <a href="../example-pages/data.html">Data</a>
+                        <a href="../example-pages/login.html">Login</a>
+                        <a href="../example-pages/cards.html">Cards</a>
+                        <a href="../example-pages/headlines.html">Headlines</a>
+                    </nav>
+                </details>
+                <a href="index.html" class="icon-bookmark current">Components</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template/releases/latest" class="icon-download">Download</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template" class="icon-code">Source code</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+    <main class="navigation-content">
+        <aside>
+            <nav>
+
+                <a class="icon-help" href="index.html">Overview</a>
+
+                <hr />
+
+                <details>
+                    <summary><h5>Layout</h5></summary>
+                    <a class="icon-bookmark" href="layout.html">Main layout</a>
+                    <a class="icon-bookmark" href="align.html">Align</a>
+                    <a class="icon-bookmark" href="breakpoints.html">Breakpoints</a>
+                    <a class="icon-bookmark" href="flex-grid.html">Flex grid</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Typing and formatting</h5></summary>
+                    <a class="icon-bookmark" href="typography.html">Typography</a>
+                    <a class="icon-bookmark" href="icons.html">Icons</a>
+                    <a class="icon-bookmark" href="badge.html">Badge</a>
+                    <a class="icon-bookmark" href="tag.html">Tag</a>
+                    <a class="icon-bookmark" href="alert.html">Alert</a>
+                    <a class="icon-bookmark" href="loader.html">Loader</a>
+                    <a class="icon-bookmark" href="tooltip.html">Tooltip</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Containers</h5></summary>
+                    <a class="icon-bookmark" href="content-section.html">Content section</a>
+                    <a class="icon-bookmark" href="details.html">Details</a>
+                    <a class="icon-bookmark" href="dialog.html">Dialog</a>
+                    <a class="icon-bookmark" href="slider.html">Slider</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Data presentation</h5></summary>
+                    <a class="icon-bookmark" href="data-table.html">Data table</a>
+                    <a class="icon-bookmark" href="data-table-bulk-actions.html">Data table bulk actions</a>
+                    <a class="icon-bookmark" href="data-table-bulk-details.html">Data table bulk details</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Navigation</h5></summary>
+                    <a class="icon-bookmark" href="top-header.html">Top header</a>
+                    <a class="icon-bookmark" href="side-navigation.html">Side navigation</a>
+                    <a class="icon-bookmark" href="horizontal-tabs.html">Horizontal tabs</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form labels</h5></summary>
+                    <a class="icon-bookmark" href="vertical-labels.html">Vertical labels</a>
+                    <a class="icon-bookmark" href="horizontal-labels.html">Horizontal labels</a>
+                    <a class="icon-bookmark" href="overlay-labels.html">Overlay labels</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form feedback</h5></summary>
+                    <a class="icon-bookmark" href="validation.html">Validation</a>
+                    <a class="icon-bookmark" href="change.html">Change</a>
+                    <hr />
+                </details>
+
+                <details open>
+                    <summary><h5>Form elements</h5></summary>
+                    <a class="icon-bookmark" href="form.html">Basic form elements</a>
+                    <a class="icon-bookmark" href="extended-textareas.html">Extended textareas</a>
+                    <a class="icon-bookmark" href="number-textbox.html">Number textbox</a>
+                    <a class="icon-bookmark" href="advanced-input-box.html">Advanced input box</a>
+                    <a class="icon-bookmark" href="datetime-range.html">DateTime range</a>
+                    <a class="icon-bookmark current" href="media-editor.html">Media editor</a>
+                    <a class="icon-bookmark" href="xml-editor.html">XML editor</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements for API</h5></summary>
+                    <a class="icon-bookmark" href="lookup-editor.html">Lookup editor</a>
+					<a class="icon-bookmark" href="calendar-selector.html">Calendar selector</a>
+                </details>
+            </nav>
+        </aside>
+        <article>
+            <h2>Media editor</h2>
+            <p>
+                Enhanced file input. Handles uploading and previewing of media files such as images, video and documents.
+            </p>
+            <section class="content">
+                <header class="align header"><h5 class="icon-info">Features</h5><h5><sup class="alert info" tabindex="0" data-tooltip="This component is optional and implemented via separate files." data-tooltip-options="wrap right">Optional</sup></h5></header>
+                <ul>
+                    <li>Generates preview for images and videos.</li>
+                    <li>Support for server side processing of media <span class="comment">(validation, resize, cropping etc)</span>: <code class="language-javascript">{ previewUrl: '(url)' }</code></li>
+                    <li>Client side validation <span class="comment">(file type and size)</span>.</li>
+                    <li>Support for validation message.</li>
+                    <li>Saving data as url (<code class="language-csharp">string</code>) or length (<code class="language-csharp">int</code>) &ndash; either via .NET <code class="language-csharp">int</code> datatype or explicitly: <code class="language-javascript">{ saveAs: 'length' }</code></li>
+                    <li>Support for updating url as an alternative to uploading a file.</li>
+                    <li>Supports <a href="dialog.html">dialog</a> component.</li>
+                    <li>Targets a hidden field (<code class="language-html">&lt;input type=&quot;hidden&quot; /&gt;</code>).</li>
+                </ul>
+            </section>
+            <section class="content">
+                <header class="align header"><h5 class="icon-check">Implementation</h5><h5><sup tabindex="0" data-tooltip="Version" data-tooltip-options="right">v1.1</sup></h5></header>
+                <ul>
+                    <li>Include the compiled css file in the Html: <code class="language-html">&lt;link href=&quot;/css/components/media-editor.v1.1.min.css&quot; rel=&quot;stylesheet&quot; /&gt;</code></li>
+                    <li>Include the compiled javascript file in the Html: <code class="language-html">&lt;script src=&quot;/javascript/media-editor.v1.1.min.js&quot;&gt;&lt;/script&gt;</code></li>
+                </ul>
+                <hr />
+                <h5>Basic</h5>
+                <p>Create a <code class="language-javascript">mediaEditor</code> object with default configuration:</p>
+                <p><code class="language-javascript">const myMediaEditor = new mediaEditor({ input: document.getElementById('myMedia') });</code></p>
+                <h5>Advanced</h5>
+                <p>Create a <code class="language-javascript">mediaEditor</code> object with detailed configuration:</p>
+                <p>
+                    <code class="language-javascript">const myMediaEditor = new mediaEditor({
+    input: document.getElementById('myMedia'),
+    fileInputName: 'myMediaFileInput',
+    previewUrl: '/preview',
+    saveAs: 'url',
+    maxSize: 10,
+    defaultMedia: 'image.jpg',
+    help: '#helpDialog',
+    urlEditor: '#urlDialog',
+    accept: '.jpg, .png, .mp4, .webm',
+    videoAttributes: 'autoplay controls',
+    text: {
+        errorBrowser: 'Sorry, your browser does not support this function.',
+        errorFileType: () => { return `File type not allowed (accepted type${this.fileInput.getAttribute('accept').indexOf(',') > -1 ? 's' : ''}: ${this.fileInput.getAttribute('accept').replace(/,/g, ', ')}).`; },
+        errorFileSize: () => { return `File size is too big (max ${this.fileInput.getAttribute('data-max-size')} mb).`; },
+        errorUploading: 'Error uploading media.',
+        invalidUrl: 'Invalid url.',
+        unknownFile: 'Unknown file',
+        add: 'Add',
+        change: 'Change',
+        restore: 'Restore',
+        delete: 'Delete',
+        help: 'Help',
+        url: 'Url',
+        file: 'file'
+    }
+});</code>
+                </p>
+            </section>
+
+            <h3>Examples</h3>
+
+            <!-- JavaScript alert -->
+            <noscript><section class="content alert warning"><header><h5 class="icon-warning">JavaScript is disabled</h5></header><p>Enable JavaScript to see this component.</p></section><div></div></noscript>
+
+            <p class="comment icon-info">View source for Html code.</p>
+
+            <hr />
+
+            <h5>File formats</h5>
+
+            <!-- Layout: Flex grid -->
+            <section class="flex-grid no-orphan-columns">
+
+                <div>
+                    <p>
+                        Default <span class="comment">(any file)</span>:
+                    </p>
+
+                    <p><input type="hidden" id="component1" /></p>
+                </div>
+
+                <div>
+                    <p>
+                        Only images:
+                    </p>
+
+                    <p><input type="hidden" id="component2" /></p>
+                </div>
+
+                <div>
+                    <p>
+                        Images and video:
+                    </p>
+
+                    <p><input type="hidden" id="component3" /></p>
+                </div>
+
+            </section>
+
+            <hr />
+
+            <h5>Dialog</h5>
+
+            <!-- Layout: Flex grid -->
+            <section class="flex-grid no-orphan-columns">
+
+                <div>
+                    <p>
+                        Help dialog:
+                    </p>
+
+                    <p><input type="hidden" id="component4" /></p>
+                </div>
+
+                <div>
+                    <p>
+                        Url dialog:
+                    </p>
+
+                    <p><input type="hidden" id="component5" /></p>
+                </div>
+
+                <div>
+                    <p>
+                        Different language (Swedish):
+                    </p>
+
+                    <p><input type="hidden" id="component6" /></p>
+                </div>
+
+            </section>
+
+            <hr />
+
+            <h5>Initial value</h5>
+
+            <!-- Layout: Flex grid -->
+            <section class="flex-grid no-orphan-columns">
+
+                <div>
+                    <p>
+                        External url:
+                    </p>
+
+                    <p><input type="hidden" id="component7" value="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=400" /></p>
+                </div>
+
+                <div>
+                    <p>
+                        File, saved as url:
+                    </p>
+
+                    <p><input type="hidden" id="component8" value="examples/example.jpg?v=30551" /></p>
+                </div>
+
+                <div>
+                    <p>
+                        File, saved as length:
+                    </p>
+
+                    <p><input type="hidden" id="component9" value="30551" /></p>
+                </div>
+
+            </section>
+
+            <hr />
+
+            <h4>Server side processing</h4>
+
+            <p>
+                The editor can be configured to send the file to a server for processing. This enables the user to preview the result before saving. Typical examples of server side processing include:
+            </p>
+            <ul>
+                <li>Cropping images to a specific size or aspect ratio</li>
+                <li>Resizing images to reduce file size</li>
+                <li>Converting image, video or document formats</li>
+                <li>Validate the content of the uploaded files</li>
+            </ul>
+            <p class="icon-check">Implement server side processing: <code class="language-javascript">{ previewUrl: '(url)' }</code></p>
+            <p class="comment icon-lightbulb">This is a static website, so it cannot demonstrate server side processing.</p>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="../index.html" class="image">
+            <img alt="Logotype"
+                 src="../images/logo.svg"
+                 style="height: 1.25rem; opacity: 0.6;" />
+            JM Admin
+        </a>
+        <span>Copyright &copy; 2026 <a href="https://github.com/JohnModig/">John Modig</a></span>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>
+    </footer>
+
+    <!-- Example dialog: Help -->
+    <dialog id="helpDialog">
+        <section class="readability-width">
+            <h3>Image help</h3>
+            <p>
+                The image will be saved in the application.
+            </p>
+            <p>
+                This is a help dialog. It should contain text providing help about the media &ndash; such as accepted formats, recommendations and restrictions.
+            </p>
+            <hr />
+            <h5 class="small icon-lightbulb no-margin-bottom">Tip</h5>
+            <p class="small">Does your application processes images (e.g. cropping or resizing)? If so, this is a good place to tell the users about it.</p>
+        </section>
+    </dialog>
+
+    <!-- Example dialog: Help for component 5, 7 and 8 -->
+    <dialog id="helpDialogForComponent578">
+        <section class="readability-width">
+            <h3>Image help</h3>
+            <p>
+                The image will be saved in the application. You can choose to upload an image or provide a link to an image from the web.
+            </p>
+            <hr />
+            <p class="comment icon-lightbulb no-margin-bottom strong">Note</p>
+            <p class="comment">This in an example text. If your applications have any restrictions or recommendations, describe them here.</p>
+        </section>
+    </dialog>
+
+    <!-- Example dialog: Help for component 6 -->
+    <dialog id="helpDialogForComponent6">
+        <section class="readability-width">
+            <h3 class="no-margin-bottom">Hjälp</h3>
+            <h4 class="thin">Bild</h4>
+            <p>
+                Bilden sparas i appen. Du kan välja att ladda upp en bild eller ange en länk till en bild från webben.
+            </p>
+            <hr />
+            <p class="comment icon-lightbulb no-margin-bottom strong">Notera</p>
+            <p class="comment">Detta är en exempeltext. Om din applikation har några begränsningar eller rekommendationer för bilden, beskriv dem här.</p>
+        </section>
+    </dialog>
+
+    <!-- Example dialog: Help for component 9 -->
+    <dialog id="helpDialogForComponent9">
+        <section class="readability-width">
+            <h3>Image help</h3>
+            <p>
+                The image will be saved in the application.
+            </p>
+            <hr />
+            <p class="comment icon-lightbulb no-margin-bottom strong">Note</p>
+            <p class="comment">This in an example text. If your applications have any restrictions or recommendations, describe them here.</p>
+        </section>
+    </dialog>
+
+    <!-- Example dialog: Url for component 5 -->
+    <dialog id="urlDialogForComponent5">
+        <section class="readability-width">
+            <h3>Edit url</h3>
+            <p><label class="icon-link"><input type="text" class="full-width" /></label></p>
+            <p class="small">
+                Provide a link to an image from the web.
+            </p>
+            <p class="small">
+                <a href="#" class="icon-arrow_upward" onclick="this.closest('dialog').close(); component5.fileInput.click(); return false;">Upload an image instead</a>
+            </p>
+            <hr />
+            <h5 class="small icon-lightbulb no-margin-bottom">Note</h5>
+            <p class="small">You need to configure the back end to handle the use of url in addition to file uploads.</p>
+        </section>
+    </dialog>
+
+    <!-- Example dialog: Url for component 6 -->
+    <dialog id="urlDialogForComponent6">
+        <section class="readability-width">
+            <h3 class="no-margin-bottom">Url</h3>
+            <h4 class="thin">Bild</h4>
+            <p><label class="icon-link"><input type="text" class="full-width" /></label></p>
+            <p class="small">
+                Det här fältet kan användas som ett alternativ till att ladda upp en bild från din enhet. Bilden hämtas då från den här adressen och visas som den är.
+            </p>
+            <p class="small">
+                <a href="#" class="icon-arrow_upward" onclick="this.closest('dialog').close(); component6.fileInput.click(); return false;">Ladda upp en bild istället</a>
+            </p>
+        </section>
+    </dialog>
+
+    <!-- Example dialog: Url for component 7 -->
+    <dialog id="urlDialogForComponent7">
+        <section class="readability-width">
+            <h3>Edit url</h3>
+            <p><label class="icon-link"><input type="text" class="full-width" /></label></p>
+            <p class="small">
+                Provide a link to an image from the web.
+            </p>
+            <p class="small">
+                <a href="#" class="icon-arrow_upward" onclick="this.closest('dialog').close(); component7.fileInput.click(); return false;">Upload an image instead</a>
+            </p>
+        </section>
+    </dialog>
+
+    <!-- Example dialog: Url for component 8 -->
+    <dialog id="urlDialogForComponent8">
+        <section class="readability-width">
+            <h3>Edit url</h3>
+            <p><label class="icon-link"><input type="text" class="full-width" /></label></p>
+            <p class="small">
+                Provide a link to an image from the web.
+            </p>
+            <p class="small">
+                <a href="#" class="icon-arrow_upward" onclick="this.closest('dialog').close(); component8.fileInput.click(); return false;">Upload an image instead</a>
+            </p>
+        </section>
+    </dialog>
+
+    <!--Component: Dialog -->
+    <script src="../../dist/javascript/dialog.v1.0.min.js"></script>
+
+    <!--Component: Media editor -->
+    <script src="../../dist/javascript/media-editor.v1.1.min.js"></script>
+    <!-- Examples -->
+    <script>
+        // Example: Default
+        const component1 = new mediaEditor({ input: document.getElementById('component1') });
+
+        // Example: Only images
+        const component2 = new mediaEditor({
+            input: document.getElementById('component2'),
+            fileInputName: 'component2File',
+            accept: '.jpg, .png, .webp'
+        });
+
+        // Example: Images and video
+        const component3 = new mediaEditor({
+            input: document.getElementById('component3'),
+            fileInputName: 'component3File',
+            accept: '.jpg, .png, .webp, .mp4, .webm'
+        });
+
+        // Example: Help dialog
+        const component4 = new mediaEditor({
+            input: document.getElementById('component4'),
+            fileInputName: 'component4File',
+            accept: '.jpg, .png, .webp',
+            help: '#helpDialog'
+        });
+
+        // Example: Url dialog
+        const component5 = new mediaEditor({
+            input: document.getElementById('component5'),
+            fileInputName: 'component5File',
+            accept: '.jpg, .png, .webp',
+            help: '#helpDialogForComponent578',
+            urlEditor: '#urlDialogForComponent5'
+        });
+
+        // Example: Globalization, Swedish language
+        const component6 = new mediaEditor({
+            input: document.getElementById('component6'),
+            fileInputName: 'component6File',
+            accept: '.jpg, .png',
+            help: '#helpDialogForComponent6',
+            urlEditor: '#urlDialogForComponent6',
+            text: {
+                errorBrowser: 'Din webbläsare stödjer inte den här funktionen.',
+                errorFileType: () => { return `Otillåten filtyp (tillåtna typ${this.fileInput.getAttribute('accept').indexOf(',') > -1 ? 'er' : ''}: ${this.fileInput.getAttribute('accept').replace(/,/g, ', ')}).`; },
+                errorFileSize: () => { return `Filen är för stor (max ${this.fileInput.getAttribute('data-max-size')} mb).`; },
+                errorUploading: 'Uppladdningen misslyckades.',
+                invalidUrl: 'Ogiltig url.',
+                unknownFile: 'Okänd fil',
+                add: 'Ny',
+                change: 'Ändra',
+                restore: 'Återställ',
+                delete: 'Ta bort',
+                help: 'Hjälp',
+                url: 'Url',
+                file: 'fil'
+            }
+        });
+
+        // Example: Initial value, image from external url
+        const component7 = new mediaEditor({
+            input: document.getElementById('component7'),
+            fileInputName: 'component7File',
+            accept: '.jpg, .png, .webp',
+            help: '#helpDialogForComponent578',
+            urlEditor: '#urlDialogForComponent7'
+        });
+
+        // Example: Initial value, image from file, saved as url
+        const component8 = new mediaEditor({
+            input: document.getElementById('component8'),
+            fileInputName: 'component8File',
+            accept: '.jpg, .png, .webp',
+            help: '#helpDialogForComponent578',
+            urlEditor: '#urlDialogForComponent8'
+        });
+
+        // Example: Initial value, image from file, saved as length
+        const component9 = new mediaEditor({
+            input: document.getElementById('component9'),
+            fileInputName: 'component9File',
+            accept: '.jpg, .png, .webp',
+            help: '#helpDialogForComponent9',
+            saveAs: 'length',
+            defaultMedia: 'examples/example.jpg?v=30551'
+        });
+    </script>
+
+    <!-- Component: Horizontal tabs -->
+    <script src="../../dist/javascript/horizontal-tabs.v1.0.min.js"></script>
+
+    <!-- Syntax highlighting: Prism -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <!-- Syntax highlighting: Prism autoloader -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+</body>
+</html>

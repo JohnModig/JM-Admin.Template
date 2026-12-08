@@ -1,0 +1,590 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="robots" content="noindex" />
+    <title>JM Admin - Component: Calendar selector</title>
+    <link href="../../dist/css/theme.v2.0.min.css" rel="stylesheet" />
+    <link rel="icon" href="../images/logo.svg">
+    <link rel="mask-icon" href="../images/logo.svg" color="#000000">
+    <!-- Component: Calendar selector -->
+    <link href="../../dist/css/components/calendar-selector.v3.0.min.css" rel="stylesheet" />
+    <!-- Component: Dialog -->
+    <link href="../../dist/css/components/dialog.v1.0.min.css" rel="stylesheet" />
+    <!-- Component: Tooltip -->
+    <link rel="stylesheet" href="../../dist/css/components/tooltip.v1.0.min.css" />
+    <!-- Syntax highlighting: Prism -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism.min.css" />
+</head>
+<body>
+
+    <!-- Component: Side navigation -->
+    <input type="checkbox" id="side-navigation" onkeydown="if (event.keyCode == 13) this.click();" />
+    <nav>
+        <label for="side-navigation" role="button" class="icon-clear"></label>
+        <a class="icon-visibility current" href="../index.html">Documentation</a>
+        <hr />
+        <h5>GitHub</h5>
+        <a class="icon-launch" href="https://github.com/JohnModig/JM-Admin.Template">Repository</a>
+        <a class="icon-shield" href="https://github.com/JohnModig/">The creator</a>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <div>
+            <!-- Component: Side navigation (trigger button) -->
+            <label for="side-navigation" role="button" class="icon-menu"></label>
+
+            <a href="../index.html" class="image">
+                <img alt="Logotype"
+                     src="../images/logo.svg"
+                     style="height: 2rem;" />
+            </a>
+        </div>
+        <div>
+            <!-- Breadcrumbs -->
+            <a href="../index.html">JM Admin</a>
+            <span>/</span>
+            <a href="index.html">Components</a>
+            <span>/</span>
+            <a href="">Calendar selector</a>
+        </div>
+        <div>
+            <a href="" class="image">
+                <img alt="User" class="round"
+                     src="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32"
+                     srcset="https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=32 1x,
+                            https://2.gravatar.com/avatar/9e324ffafdb1c51b2af3ccf98d1661859efd87a6d073db3df0c77e1490727bb5?size=64 2x">
+            </a>
+        </div>
+        <!-- Component: Horizontal tabs -->
+        <div class="horizontal-tabs">
+            <nav>
+                <details>
+                    <summary class="icon-lightbulb">Example pages</summary>
+                    <nav>
+                        <a href="../example-pages/data.html">Data</a>
+                        <a href="../example-pages/login.html">Login</a>
+                        <a href="../example-pages/cards.html">Cards</a>
+                        <a href="../example-pages/headlines.html">Headlines</a>
+                    </nav>
+                </details>
+                <a href="index.html" class="icon-bookmark current">Components</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template/releases/latest" class="icon-download">Download</a>
+                <a href="https://github.com/JohnModig/JM-Admin.Template" class="icon-code">Source code</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <!-- Main -->
+    <main class="navigation-content">
+        <aside>
+            <nav>
+
+                <a class="icon-help" href="index.html">Overview</a>
+
+                <hr />
+
+                <details>
+                    <summary><h5>Layout</h5></summary>
+                    <a class="icon-bookmark" href="layout.html">Main layout</a>
+                    <a class="icon-bookmark" href="align.html">Align</a>
+                    <a class="icon-bookmark" href="breakpoints.html">Breakpoints</a>
+                    <a class="icon-bookmark" href="flex-grid.html">Flex grid</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Typing and formatting</h5></summary>
+                    <a class="icon-bookmark" href="typography.html">Typography</a>
+                    <a class="icon-bookmark" href="icons.html">Icons</a>
+                    <a class="icon-bookmark" href="badge.html">Badge</a>
+                    <a class="icon-bookmark" href="tag.html">Tag</a>
+                    <a class="icon-bookmark" href="alert.html">Alert</a>
+                    <a class="icon-bookmark" href="loader.html">Loader</a>
+                    <a class="icon-bookmark" href="tooltip.html">Tooltip</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Containers</h5></summary>
+                    <a class="icon-bookmark" href="content-section.html">Content section</a>
+                    <a class="icon-bookmark" href="details.html">Details</a>
+                    <a class="icon-bookmark" href="dialog.html">Dialog</a>
+                    <a class="icon-bookmark" href="slider.html">Slider</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Data presentation</h5></summary>
+                    <a class="icon-bookmark" href="data-table.html">Data table</a>
+                    <a class="icon-bookmark" href="data-table-bulk-actions.html">Data table bulk actions</a>
+                    <a class="icon-bookmark" href="data-table-bulk-details.html">Data table bulk details</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Navigation</h5></summary>
+                    <a class="icon-bookmark" href="top-header.html">Top header</a>
+                    <a class="icon-bookmark" href="side-navigation.html">Side navigation</a>
+                    <a class="icon-bookmark" href="horizontal-tabs.html">Horizontal tabs</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form labels</h5></summary>
+                    <a class="icon-bookmark" href="vertical-labels.html">Vertical labels</a>
+                    <a class="icon-bookmark" href="horizontal-labels.html">Horizontal labels</a>
+                    <a class="icon-bookmark" href="overlay-labels.html">Overlay labels</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form feedback</h5></summary>
+                    <a class="icon-bookmark" href="validation.html">Validation</a>
+                    <a class="icon-bookmark" href="change.html">Change</a>
+                    <hr />
+                </details>
+
+                <details>
+                    <summary><h5>Form elements</h5></summary>
+                    <a class="icon-bookmark" href="form.html">Basic form elements</a>
+                    <a class="icon-bookmark" href="extended-textareas.html">Extended textareas</a>
+                    <a class="icon-bookmark" href="number-textbox.html">Number textbox</a>
+                    <a class="icon-bookmark" href="advanced-input-box.html">Advanced input box</a>
+                    <a class="icon-bookmark" href="datetime-range.html">DateTime range</a>
+                    <a class="icon-bookmark" href="media-editor.html">Media editor</a>
+                    <a class="icon-bookmark" href="xml-editor.html">XML editor</a>
+                    <hr />
+                </details>
+
+                <details open>
+                    <summary><h5>Form elements for API</h5></summary>
+                    <a class="icon-bookmark" href="lookup-editor.html">Lookup editor</a>
+                    <a class="icon-bookmark current" href="calendar-selector.html">Calendar selector</a>
+                </details>
+            </nav>
+        </aside>
+        <article>
+            <h2>Calendar selector</h2>
+            <p>
+                Enchanced user interface for selecting a range of dates in a monthly calendar.
+            </p>
+            <section class="content">
+                <header class="align header"><h5 class="icon-info">Features</h5><h5><sup class="alert info" tabindex="0" data-tooltip="This component is optional and implemented via separate files." data-tooltip-options="wrap right">Optional</sup></h5></header>
+                <ul>
+                    <li>Generates a calendar user interface for visualizing and selecting a range of dates (start and end).</li>
+                    <li>Connects to two <code class="language-html">&lt;input&gt;</code> fields; start and end (<code class="language-html">&lt;input type=&quot;hidden&quot;&gt;</code> or <code class="language-html">&lt;input type=&quot;date&quot;&gt;</code>).</li>
+                    <li>Can be used to select days, weeks or months.</li>
+                    <li>Navigation to browse dates in the calendar.</li>
+                    <li>Add text to the dates with values from an API. <sup><a href="#api" onclick="document.getElementById('api').setAttribute('open', '');">Documentation</a></sup></li>
+                    <li>Keeps display state between page loads <span class="comment">(in session storage)</span>, for form submits.</li>
+                    <li>Supports <a href="tooltip.html">tooltip</a> component.</li>
+                    <li>
+                        <p class="half-margin-bottom">Supported callback functions:</p>
+                        <p class="small half-margin-bottom">Load (<code class="language-javascript">onLoad</code>)</p>
+                        <p class="small half-margin-bottom">Change (<code class="language-javascript">onChange</code>)</p>
+                    </li>
+                </ul>
+            </section>
+            <section class="content">
+                <header class="align header"><h5 class="icon-check">Implementation</h5><h5><sup tabindex="0" data-tooltip="Version" data-tooltip-options="right">v3.0</sup></h5></header>
+                <ul>
+                    <li>Include the compiled css file in the Html: <code class="language-html">&lt;link href=&quot;/css/components/calendar-selector.v3.0.min.css&quot; rel=&quot;stylesheet&quot; /&gt;</code></li>
+                    <li>Include the compiled javascript file in the Html: <code class="language-html">&lt;script src=&quot;/javascript/calendar-selector.v3.0.min.js&quot;&gt;&lt;/script&gt;</code></li>
+                </ul>
+                <hr />
+                <h5>Basic</h5>
+                <p>Create a <code class="language-javascript">calendarSelector</code> object with default configuration:</p>
+                <p>
+                    <code class="language-javascript">const myCalendarSelector = new calendarSelector({
+    target: document.getElementById('myCalendar'),
+    start: document.getElementById('start'),
+    end: document.getElementById('end'),
+});</code>
+                </p>
+                <h5>Advanced</h5>
+                <p>Create a <code class="language-javascript">calendarSelector</code> object with detailed configuration:</p>
+                <p>
+                    <code class="language-javascript">const myCalendarSelector = new calendarSelector({
+    target: document.getElementById('myCalendar'),
+    start: document.getElementById('start'),
+    end: document.getElementById('end'),
+    locale: 'en-GB',
+    API: {
+        url: '/calendar-api',
+        parameters: {
+            year: 'y',
+            month: 'm'
+        },
+        parse: (record) => ({
+            date: record.date, // Format: yyyy-MM-dd (string)
+            text: typeof record.count === 'number' && record.count > 0 ? record.count === 1 ? `${record.count} record` : `${record.count} records` : null
+        })
+    },
+    text: {
+        week: 'week',
+        month: 'month',
+        year: 'year',
+        reset: 'reset',
+        next: 'next',
+        previous: 'previous',
+        select: 'select',
+        today: 'today',
+        tomorrow: 'tomorrow',
+        yesterday: 'yesterday',
+        thisWeekend: 'this weekend',
+        nextWeekend: 'next weekend',
+        lastWeekend: 'last weekend',
+        thisWeek: 'this week',
+        nextWeek: 'next week',
+        lastWeek: 'last week',
+        thisMonth: 'this month',
+        nextMonth: 'next month',
+        lastMonth: 'last month',
+        all: 'all'
+    }
+    onLoad: (component) => {
+        // Callback function
+    },
+    onChange: (component) => {
+        // Callback function
+    }
+});</code>
+                </p>
+            </section>
+
+            <h3>Examples</h3>
+
+            <!-- JavaScript alert -->
+            <noscript><section class="content alert warning"><header><h5 class="icon-warning">JavaScript is disabled</h5></header><p>Enable JavaScript to see this component.</p></section><div></div></noscript>
+
+            <p class="comment icon-info">View source for Html code.</p>
+
+            <p class="comment icon-lightbulb">The examples uses a mock-up API.</p>
+
+            <hr />
+
+            <p>
+                Default <span class="comment">(no API)</span>:
+            </p>
+
+            <section id="component1"><input type="date" id="start1" name="start1" /> <input type="date" id="end1" name="end1" /></section>
+
+            <p>
+                API:
+            </p>
+
+            <section id="component2"><input type="date" id="start2" name="start2" /> <input type="date" id="end2" name="end2" /></section>
+
+            <p>
+                Callback functions <span class="comment">(summary text below calendar)</span>:
+            </p>
+
+            <section id="component3"><input type="date" id="start3" name="start3" /> <input type="date" id="end3" name="end3" /></section>
+
+            <p>
+                Swedish language:
+            </p>
+
+            <section id="component4"><input type="date" id="start4" name="start4" /> <input type="date" id="end4" name="end4" /></section>
+
+            <form method="get" action="#component5">
+
+                <p>
+                    Auto-submit form <span class="comment">(via callback function)</span>:
+                </p>
+
+                <section id="component5"><input type="date" id="start5" name="start5" /> <input type="date" id="end5" name="end5" /></section>
+
+            </form>
+
+            <hr />
+
+            <details id="api">
+                <summary><h3 class="icon-api">API documentation</h3></summary>
+
+                <h5>URL</h5>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 4;">
+                    <div class="item headings small">
+                        <div>Name</div>
+                        <div>Type</div>
+                        <div>Method</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>url</code></div>
+                        <div><code>string</code></div>
+                        <div><code>GET</code></div>
+                        <div>Absolute or relative URL to the API endpoint.</div>
+                    </div>
+                </div>
+
+                <p>The url is set in the configuration:</p>
+
+                <p>
+                    <code class="language-javascript small">API: {
+    url: '/calendar-api'
+}</code>
+                </p>
+
+                <h5>Parameters for endpoint</h5>
+
+                <p>
+                    The API endpoint should accept at least two parameters for filtering data: year and month.
+                </p>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 3;">
+                    <div class="item headings small">
+                        <div>Name <span data-tooltip="Can be changed" data-tooltip-options="left-for-small" tabindex="0"><span class="icon-info light"></span></span></div>
+                        <div>Type</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>year</code></div>
+                        <div><code>number</code></div>
+                        <div>Filter data per year. Gets the current visible year from the component.</div>
+                    </div>
+                    <div class="item">
+                        <div><code>month</code></div>
+                        <div><code>number</code></div>
+                        <div>Filter data per month. Gets the current visible month from the component.</div>
+                    </div>
+                </div>
+
+                <p>The parameter names can be changed after initialization using the <code>renameParameter</code> function:</p>
+
+                <p>
+                    <code class="language-javascript small">myCalendarSelector.API.renameParameter('year', 'y');
+myCalendarSelector.API.renameParameter('month', 'm');</code>
+                </p>
+
+                <p>
+                    If more parameters are needed, you can add them after initialization:
+                </p>
+
+                <p>
+                    <code class="language-javascript small">myCalendarSelector.API.parameters.country = "GB"; // Static string
+myCalendarSelector.API.parameters.category: () => document.getElementById('category').value; // Function
+myCalendarSelector.API.parameters.start: (component) => component.selection.start; // Function with reference to the component</code>
+                </p>
+
+                <p>
+                    ...or you can define all parameters in the configuration:
+                </p>
+
+                <p>
+                    <code class="language-javascript small">API: {
+    parameters: {
+        y: (component) => component.year,
+        m: (component) => component.month,
+        c: "GB"
+    }
+}</code>
+                </p>
+
+                <h5>Parse function</h5>
+
+                <p>
+                    The API endpoint should return a JSON array of objects. The calendar selector has a function to parse information from the properties of each object. The function should return an object with two properties: a date (to match the calendar entry) and a text (to display in the entry).
+                </p>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 3;">
+                    <header><h5 class="small icon-function">Function</h5></header>
+                    <div class="item headings small">
+                        <div>Name</div>
+                        <div>Return type</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>parse</code></div>
+                        <div><code>object</code></div>
+                        <div>Extract data from an object in the API result.</div>
+                    </div>
+                </div>
+
+                <!-- Data table -->
+                <div class="data list" style="--columns: 3;">
+                    <header><h5 class="small icon-data_object">Return object</h5></header>
+                    <div class="item headings small">
+                        <div>Property</div>
+                        <div>Type</div>
+                        <div>Description</div>
+                    </div>
+                    <div class="item">
+                        <div><code>date</code></div>
+                        <div><code>string</code></div>
+                        <div>Date in the format <code>yyyy-MM-dd</code>.</div>
+                    </div>
+                    <div class="item">
+                        <div><code>text</code></div>
+                        <div><code>string</code></div>
+                        <div>Text for the calendar entry.</div>
+                    </div>
+                </div>
+
+                <p>The parse function can be changed in the configuration:</p>
+
+                <p><code class="language-javascript small">API: {
+    parse: (record) => ({
+        date: record.date, // Format: yyyy-MM-dd (string)
+        text: typeof record.count === 'number' && record.count > 0 ? `${record.count} record${record.count === 1 ? "" : "s"}` : null
+    })
+}</code></p>
+            </details>
+
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="../index.html" class="image">
+            <img alt="Logotype"
+                 src="../images/logo.svg"
+                 style="height: 1.25rem; opacity: 0.6;" />
+            JM Admin
+        </a>
+        <span>Copyright &copy; 2026 <a href="https://github.com/JohnModig/">John Modig</a></span>
+        <a href="https://www.gnu.org/licenses/gpl-3.0.html">GNU General Public License</a>
+    </footer>
+
+    <!-- Component: Calendar selector -->
+    <script src="../../dist/javascript/calendar-selector.v3.0.min.js"></script>
+    <!-- Examples -->
+    <script>
+
+        // Date values according to the parameters in the query string (if any)
+        // Normally, this is done server side, but since this is a static example, we do it here via javascript.
+        (() => {
+            const params = new URL(location.href).searchParams;
+            let p;
+            for (let i = 1; i <= 5; i++) {
+                p = params.get(`start${i}`);
+                if (p) { 
+                    document.getElementById(`start${i}`).value = p;
+                }
+                p = params.get(`end${i}`);
+                if (p) {
+                    document.getElementById(`end${i}`).value = p;
+                }
+            }
+        })();
+
+        // Example: Default
+        const component1 = new calendarSelector({
+            target: document.getElementById('component1'),
+            start: document.getElementById('start1'),
+            end: document.getElementById('end1')
+        });
+
+        // Example: API
+        const component2 = new calendarSelector({
+            target: document.getElementById('component2'),
+            start: document.getElementById('start2'),
+            end: document.getElementById('end2'),
+            API: {
+                url: 'https://test.johnmodig.com/api/dates'
+            }
+        });
+        // Rename parameters using the renameParameter function
+        component2.API.renameParameter('month', 'm');
+        component2.API.renameParameter('year', 'y');
+
+        // Example: Callback functions
+        const component3 = new calendarSelector({
+            target: document.getElementById('component3'),
+            start: document.getElementById('start3'),
+            end: document.getElementById('end3'),
+            API: {
+                url: 'https://test.johnmodig.com/api/dates',
+                parameters: {
+                    y: (component) => component.year,
+                    m: (component) => component.month
+                }
+            },
+            onLoad: function (component) {
+                // Create a placeholder for summary text
+                component.elements.target.closest('section').insertAdjacentHTML('beforeend', '<p id="component3_summary"></p>');
+                // Fire the onChange event to populate the summary text
+                this.onChange(component);
+            },
+            onChange: (component) => {
+                // Populate the summary text
+                const el = document.getElementById('component3_summary');
+                if (component.selection.start === null && component.selection.end === null) {
+                    el.className = 'icon-warning comment'
+                    el.textContent = 'No dates selected.';
+                }
+                else if (component.selection.start !== null && component.selection.end !== null && component.selection.start !== component.selection.end) {
+                    el.className = 'icon-check comment'
+                    if (component.selection.start) {
+                        el.textContent = `Selected dates: from ${component.selection.start} to ${component.selection.end}.`;
+                    }
+                }
+                else { 
+                    el.className = 'icon-check comment'
+                    el.textContent = `Selected date: ${component.selection.start ?? component.selection.end}`;
+                }
+            }
+        });
+
+        // Example: Swedish language
+        const component4 = new calendarSelector({
+            target: document.getElementById('component4'),
+            start: document.getElementById('start4'),
+            end: document.getElementById('end4'),
+            locale: 'sv-SE',
+            API: {
+                url: 'https://test.johnmodig.com/api/dates',
+                parse: (record) => ({
+                    date: record.date, // Format: yyyy-MM-dd (string)
+                    text: typeof record.count === 'number' && record.count > 0 ? `${record.count} händelse${record.count === 1 ? "" : "r"}` : null
+                }),
+                parameters: {
+                    y: (component) => component.year,
+                    m: (component) => component.month
+                }
+            }
+        });
+
+        // Example: Auto-submit form (via callback function)
+        const component5 = new calendarSelector({
+            target: document.getElementById('component5'),
+            start: document.getElementById('start5'),
+            end: document.getElementById('end5'),
+            API: {
+                url: 'https://test.johnmodig.com/api/dates',
+                parameters: {
+                    y: (component) => component.year,
+                    m: (component) => component.month
+                }
+            },
+            onChange: (component) => {
+                // Submit the closest form
+                if ((component.selection.start !== null && component.selection.end !== null) || (component.selection.start === null && component.selection.end === null)) {
+                    const form = component.elements.target.closest('form').submit();
+                    if (form) {
+                        form.submit();
+                    }
+                }
+            }
+        });
+
+    </script>
+
+    <!-- Component: Horizontal tabs -->
+    <script src="../../dist/javascript/horizontal-tabs.v1.0.min.js"></script>
+
+    <!-- Syntax highlighting: Prism -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <!-- Syntax highlighting: Prism autoloader -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+</body>
+</html>
